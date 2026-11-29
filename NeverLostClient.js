@@ -224688,10 +224688,8 @@ Actual: `,
         var sa = Object.keys(s4);
         var st = Object.keys(s5);
         return sa.length === st.length && sa.every(function (sQ) {
-          if (C.WrSLs(C.FARcl, "yOCpQ")) {
+          {
             return E2(s4[sQ], s5[sQ]);
-          } else {
-            return Q.classList.add(S);
           }
         });
       } catch {
@@ -224720,79 +224718,14 @@ Actual: `,
       return s5 === 36 || s5 === 95;
     }
     function s2(s4, s5, s6, s7) {
-      if (C.rGEdM === "kYyXW") {
+      {var sa,st,sQ;{
         Object.defineProperty(s4, s5, {
           value: s6,
           enumerable: !!s7,
           writable: true,
           configurable: true
         });
-      } else {
-        if (C.WrSLs(false, s2)) {
-          return 0;
-        }
-        if (x2("color=16m") || G2("color=full") || c2("color=truecolor")) {
-          return 3;
-        }
-        if (e2("color=256")) {
-          return 2;
-        }
-        if (T2 && !Z2.isTTY && g2 !== true) {
-          return 0;
-        }
-        var sa = l2 ? 1 : 0;
-        if (j2.platform === "win32") {
-          var st = a6.release().split(".");
-          if (a7(a8.versions.node.split(".")[0]) >= 8 && a9(st[0]) >= 10 && aa2(st[2]) >= 10586) {
-            if (at2(st[2]) >= 14931) {
-              return 3;
-            } else {
-              return 2;
-            }
-          } else {
-            return 1;
-          }
-        }
-        if ("CI" in Y2) {
-          if (["TRAVIS", "CIRCLECI", "APPVEYOR", "GITLAB_CI"].some(function (sS) {
-            return sS in aQ2;
-          }) || D2.CI_NAME === "codeship") {
-            return 1;
-          } else {
-            return sa;
-          }
-        }
-        if ("TEAMCITY_VERSION" in J2) {
-          if (/^(9\.(0*[1-9]\d*)\.|\d{2,}\.)/.test(i2.TEAMCITY_VERSION)) {
-            return 1;
-          } else {
-            return 0;
-          }
-        }
-        if ("TERM_PROGRAM" in U2) {
-          var sQ = aQ2((aS2.TERM_PROGRAM_VERSION || "").split(".")[0], 10);
-          switch (aB2.TERM_PROGRAM) {
-            case "iTerm.app":
-              if (sQ >= 3) {
-                return 3;
-              } else {
-                return 2;
-              }
-            case "Hyper":
-              return 3;
-            case "Apple_Terminal":
-              return 2;
-          }
-        }
-        if (/-256(color)?$/i.test(a22.TERM)) {
-          return 2;
-        } else if (/^screen|^xterm|^vt100|^rxvt|color|ansi|cygwin|linux/i.test(a32.TERM) || "COLORTERM" in a4) {
-          return 1;
-        } else {
-          a5.TERM;
-          return sa;
-        }
-      }
+      }}
     }
     function x2(s4) {
       return typeof s4 == "function" && /native code/.test(s4.toString());
@@ -224806,9 +224739,7 @@ Actual: `,
       vQ.target = vS[vS.length - 1];
     }
     function e2(s4) {
-      if (C.JzvsA("iKdvb", "iKdvb")) {
-        return this._paused;
-      } else {
+      {
         return new vB(undefined, undefined, undefined, String(s4));
       }
     }
@@ -224875,19 +224806,7 @@ Actual: `,
               },
               bAjlF: C.VEXTA
             };
-            if (C.lxkyQ("Athck", "Athck")) {
-              if (!sv.KEusA(this, C)) {
-                throw new v("Promises must be constructed via new");
-              }
-              if (sv.bAjlF != typeof f2) {
-                throw new V("not a function");
-              }
-              this._state = 0;
-              this._handled = false;
-              this._value = undefined;
-              this._deferreds = [];
-              d(A, this);
-            } else {
+            {
               var sf = st ? st.call(s4) : s6;
               if (sC !== sf && (sC == sC || sf == sf) && (!st || !!sQ)) {
                 if (sQ) {
@@ -225362,7 +225281,7 @@ Actual: `,
     }
     function aa2(s4, s5, s6, s7, s8) {
       if (f2(s5)) {
-        if (C.UPNid("IjXrv", "TYWhM")) {
+        {var sa;{
           if (p2(s5, s6)) {
             s4[s6] = s5[s6];
             if (!s8) {
@@ -225377,12 +225296,7 @@ Actual: `,
             }
             return true;
           }
-        } else {
-          var sa = {}.toString;
-          Q.exports = S.isArray || function (st) {
-            return sa.call(st) == "[object Array]";
-          };
-        }
+        }}
       }
       return false;
     }
@@ -225401,9 +225315,7 @@ Actual: `,
       }(s4.isComment);
     }
     function aS2(s4, s5) {
-      if (C.vtnor !== "iBDVY") {
-        Q.buffer.update(S);
-      } else {
+      {
         var s6;
         var s7;
         var s8;
@@ -225493,7 +225405,7 @@ Actual: `,
       return s6;
     }
     function aC2(s4) {
-      if (C.GYtiU !== "guKdx") {
+      {
         return s4.isComment && !s4.asyncFactory || s4.text === " ";
       }
       if (n2.EOsRlO) {
@@ -225874,42 +225786,7 @@ Actual: `,
               return sC.loadingComp;
             }
             if (sV && !f2(sC.owners)) {
-              if (C.zegzX === "GvYcl") {
-                var sp;
-                var su = (sp = A[r]).position.x + k[sp.line] * (this._align === "justify" ? sp.prevSpaces : 1);
-                if (this._roundPixels) {
-                  su = R.round(su);
-                }
-                var sN;
-                var sI = su * P;
-                var sm = sp.position.y * M2;
-                var sq = n2[(sN = sp.texture).baseTexture.uid];
-                var sE = sN.frame;
-                var sw = sN._uvs;
-                var sh = sq.index++;
-                sq.indices[sh * 6 + 0] = 0 + sh * 4;
-                sq.indices[sh * 6 + 1] = C.tntXL(1, sh * 4);
-                sq.indices[sh * 6 + 2] = 2 + sh * 4;
-                sq.indices[sh * 6 + 3] = 0 + sh * 4;
-                sq.indices[sh * 6 + 4] = 2 + sh * 4;
-                sq.indices[sh * 6 + 5] = 3 + sh * 4;
-                sq.vertices[sh * 8 + 0] = sI;
-                sq.vertices[sh * 8 + 1] = sm;
-                sq.vertices[sh * 8 + 2] = sI + sE.width * X;
-                sq.vertices[sh * 8 + 3] = sm;
-                sq.vertices[sh * 8 + 4] = sI + sE.width * p2;
-                sq.vertices[sh * 8 + 5] = sm + sE.height * u;
-                sq.vertices[sh * 8 + 6] = sI;
-                sq.vertices[sh * 8 + 7] = sm + sE.height * N;
-                sq.uvs[sh * 8 + 0] = sw.x0;
-                sq.uvs[sh * 8 + 1] = sw.y0;
-                sq.uvs[sh * 8 + 2] = sw.x1;
-                sq.uvs[sh * 8 + 3] = sw.y1;
-                sq.uvs[sh * 8 + 4] = sw.x2;
-                sq.uvs[sh * 8 + 5] = sw.y2;
-                sq.uvs[C.nVeiG(sh * 8, 6)] = sw.x3;
-                sq.uvs[sh * 8 + 7] = sw.y3;
-              } else {
+              {var sp,su,sN,sI,sm,sq,sE,sw,sh;{
                 var sd = sC.owners = [sV];
                 var sA = true;
                 var sr = null;
@@ -225988,7 +225865,7 @@ Actual: `,
                 } else {
                   return sC.resolved;
                 }
-              }
+              }}
             }
           }(st = s4, sa), s4 === undefined)) {
             return function (sC, sv, sf, sV, sd) {
@@ -226062,19 +225939,12 @@ Actual: `,
                 return ah(sM, sf, sP.parent, sA);
               }
               if (Array.isArray(sM)) {
-                if (C.HTmxk !== C.Ugjew) {
+                {var sI;{
                   for (var sn = at2(sM) || [], sX = new Array(sn.length), sp = 0; C.ZnDGJ(sp, sn.length); sp++) {
                     sX[sp] = ah(sn[sp], sf, sP.parent, sA);
                   }
                   return sX;
-                } else {
-                  if (d && A.isObject(r) && k instanceof R) {
-                    return P;
-                  }
-                  var sI = new M2();
-                  sI.parse(n2, X, p2);
-                  return sI;
-                }
+                }}
               }
             }(s4, sQ, s5, s6, s7);
           }
@@ -226203,7 +226073,7 @@ Actual: `,
       }
     }
     function ae(s4, s5) {
-      if (C.NPvGu === "sOLnJ") {
+      {
         if (s4.__esModule || v9 && s4[Symbol.toStringTag] === "Module") {
           s4 = s4.default;
         }
@@ -226212,8 +226082,6 @@ Actual: `,
         } else {
           return s4;
         }
-      } else {
-        return "   " + t;
       }
     }
     function aT2(s4) {
@@ -226475,9 +226343,7 @@ Actual: `,
       }
     }
     function t6(s4) {
-      if (C.cRfuO !== "Vxwhz") {
-        return this._height;
-      } else if (Array.isArray(s4)) {
+      if (Array.isArray(s4)) {
         return function (s7) {
           var s8;
           var s9 = "";
@@ -226520,9 +226386,7 @@ Actual: `,
       }
     }
     function t8(s4) {
-      if (C.qKxkC("ipdUr", "ipdUr")) {
-        return new t.Circle(0, 0, 0);
-      } else if (typeof s4 == "string") {
+      if (typeof s4 == "string") {
         return document.querySelector(s4) || document.createElement("div");
       } else {
         return s4;
@@ -226870,13 +226734,7 @@ Actual: `,
     }
     function tr(s4, s5) {}
     function tk(s4, s5) {
-      if (C.BIgjy === "wOKFj") {
-        if (S & 8) {
-          return B & 15;
-        } else {
-          return -H & 7;
-        }
-      } else if (s4) {
+      if (s4) {
         return s4.map(function (s7) {
           return s7[s5];
         }).filter(function (s7) {
@@ -226910,17 +226768,7 @@ Actual: `,
       }, s7));
     }
     function tn(s4, s5, s6, s7, s8, s9, sa, st) {
-      if (C.WSLBF !== "RPjKy") {
-        C.Stats = v;
-        this.stats = new f2();
-        this.stats.showPanel(1);
-        this.kdaoyT.view.parentElement.appendChild(this.stats.dom);
-        var sS = new V.NfrQus({
-          kdaoyT: this.kdaoyT
-        });
-        this.gstats = new d.StatsJSAdapter(sS, this.stats);
-        A.body.appendChild(this.gstats.stats.dom || this.gstats.stats.domElement);
-      } else {
+      {var sS;{
         (s4.directives ||= []).push(tm({
           name: s5,
           rawName: s6,
@@ -226930,7 +226778,7 @@ Actual: `,
           modifiers: sa
         }, st));
         s4.plain = false;
-      }
+      }}
     }
     function tX(s4, s5, s6) {
       if (s6) {
@@ -227060,7 +226908,7 @@ Actual: `,
     }
     function tE(s4, s5) {
       var s6 = function (s7) {
-        if (C.HKqDq !== "dOvAe") {
+        {
           s7 = s7.trim();
           vi = s7.length;
           if (s7.indexOf("[") < 0 || s7.lastIndexOf("]") < C.VjodG(vi, 1)) {
@@ -227089,8 +226937,6 @@ Actual: `,
             exp: s7.slice(0, f1),
             key: s7.slice(f1 + 1, f22)
           };
-        } else {
-          return !!Q && !!S.__CANCEL__;
         }
       }(s4);
       if (s6.key === null) {
@@ -227154,10 +227000,8 @@ Actual: `,
       } : s6);
     }
     function te(s4, s5, s6, s7) {
-      if (C.EEmjP === C.EEmjP) {
+      {
         (s7 || f3).removeEventListener(s4, s5._wrapper || s5, s6);
-      } else {
-        return this._height;
       }
     }
     function tT(s4, s5) {
@@ -227167,12 +227011,10 @@ Actual: `,
         f3 = s5.elm;
         (function (sa) {
           if (f2(sa[fm])) {
-            if (C.WrSLs("eQFhu", "eQFhu")) {
+            {
               var st = CU ? "change" : "input";
               sa[st] = [].concat(sa[fm], sa[st] || []);
               delete sa[fm];
-            } else {
-              this.emit("refresh");
             }
           }
           if (f2(sa[fq])) {
@@ -227742,22 +227584,14 @@ Actual: `,
       }
     }
     function Qt(s4) {
-      if (C.xrNzy !== "ECLac") {
+      {var s7;{
         var s5 = s4 && s4.componentOptions;
         if (s5 && s5.Ctor.options.abstract) {
           return Qt(aT2(s5.children));
         } else {
           return s4;
         }
-      } else {
-        var s7 = new d(A, typeof r == "function" ? k : R);
-        if (P) {
-          M2._tasks.unshift(s7);
-        } else {
-          n2._tasks.push(s7);
-        }
-        X(p2.process, 1);
-      }
+      }}
     }
     function QQ(s4) {
       var s5 = {};
@@ -227808,21 +227642,7 @@ Actual: `,
       });
     }
     function Qf(s4, s5, s6) {
-      if (C.SXzXM === "FmpRf") {
-        if (f2.data.moved) {
-          var s8 = M2.elm;
-          var s9 = s8.style;
-          n2(s8, X);
-          s9.transform = s9.WebkitTransform = s9.transitionDuration = "";
-          s8.addEventListener(p2, s8._moveCb = function sa(st) {
-            if ((!st || st.target === s8) && (!st || !!/transform$/.test(st.propertyName))) {
-              s8.removeEventListener(s8, sa);
-              s8._moveCb = null;
-              s9(s8, sa);
-            }
-          });
-        }
-      } else {
+      {var s8,s9;{
         return {
           type: 1,
           tag: s4,
@@ -227832,7 +227652,7 @@ Actual: `,
           parent: s6,
           children: []
         };
-      }
+      }}
     }
     function QV(s4, s5) {
       var s7;
@@ -228286,7 +228106,7 @@ Actual: `,
       return Qc(s4, s5) || "void 0";
     }
     function Qq(s4, s5) {
-      if (C.AHkqf === "PyRAV") {
+      {
         s4.staticProcessed = true;
         var s6 = s5.pre;
         if (s4.pre) {
@@ -228295,8 +228115,6 @@ Actual: `,
         s5.staticRenderFns.push("with(this){return " + Qm(s4, s5) + "}");
         s5.pre = s6;
         return C.hObqK("_m(" + (s5.staticRenderFns.length - 1), s4.staticInFor ? ",true" : "") + ")";
-      } else {
-        return new S(undefined, undefined, undefined, B(H));
       }
     }
     function QE(s4, s5) {
@@ -228432,7 +228250,7 @@ Actual: `,
           var sv = !!sQ.if;
           if (!sC) {
             for (var sf = sQ.parent; sf;) {
-              if (C.QpVRf("RCLyp", C.jmZKC)) {
+              {
                 if (sf.slotScope && sf.slotScope !== VD || sf.for) {
                   sC = true;
                   break;
@@ -228441,12 +228259,6 @@ Actual: `,
                   sv = true;
                 }
                 sf = sf.parent;
-              } else {
-                this.config = S.assign({}, B);
-                this.eventObject = H.addEventObject(this);
-                this.isInitiated = false;
-                this.postMessage = null;
-                this.childWindow = null;
               }
             }
           }
@@ -228469,46 +228281,12 @@ Actual: `,
         var sa = function (sQ, sS) {
           var sH = sQ.children[0];
           if (sH && sH.type === 1) {
-            if (C.qKxkC("mRSwV", C.PjGdk)) {
-              if (this.hasEnoughCurrency) {
-                this.$loading(true);
-                var sf = this;
-                var sV = this.selectedItem.priceCoins ? M2().COINS : n2().GEMS;
-                var sd = this.selectedItem.priceCoins ? this.selectedItem.priceCoins : this.selectedItem.priceGems;
-                X()({
-                  method: "POST",
-                  url: (p2.DG_GAMETYPE == 2 ? u.gameServiceIpRoyaleDudes : N.gameServiceIp) + "/user/buyShopItem",
-                  headers: {
-                    "Content-Type": "application/x-www-form-urlencoded"
-                  },
-                  data: I2.stringify({
-                    itemId: sf.selectedItem.id,
-                    itemType: sf.selectedItem.type,
-                    currency: sV,
-                    price: sd,
-                    gameIdToken: sf.$store.state.XehGHX,
-                    UKjsAh: m2.DG_GAMETYPE
-                  })
-                }).then(sA => {
-                  this.$loading(false);
-                  if (sA.status === 200) {
-                    this.onSuccessfulPurchase(sA.data);
-                  } else {
-                    this.onFailPurchase(sA);
-                  }
-                }, sA => {
-                  this.$loading(false);
-                  this.onFailPurchase(sA.response);
-                });
-              } else {
-                this.$globalEventBus.$emit("open-gems-shop");
-              }
-            } else {
+            {var sf,sV,sd;{
               var sC = QI(sH, sS.options);
               return C.xBMMM + sC.render + "},staticRenderFns:[" + sC.staticRenderFns.map(function (sf2) {
                 return "function(){" + sf2 + "}";
               }).join(",") + "]}";
-            }
+            }}
           }
         }(s4, s5);
         if (sa) {
@@ -228560,16 +228338,10 @@ Actual: `,
       }
     }
     function Qc(s4, s5, s6, s7, s8) {
-      if (C.UPNid("NuGft", "NuGft")) {
-        this._group = t;
-        return this;
-      }
+      ;
       var sa = s4.children;
       if (sa.length) {
-        if (C.kSpHW === "GoUXQ") {
-          S.prototype.resize.call(this, B, H);
-          this.runners.resize.emit(this.screen.height, this.screen.width);
-        } else {
+        {
           var st = sa[0];
           if (C.bUijw(1, sa.length) && st.for && st.tag !== "template" && st.tag !== "slot") {
             var sQ = s6 ? s5.maybeComponent(st) ? ",1" : ",0" : "";
@@ -228603,7 +228375,7 @@ Actual: `,
       }
     }
     function Qe(s4) {
-      if (C.IUpry(C.rUQER, "iCrSQ")) {
+      {
         return C.tunnK(undefined, s4.for) || C.lzLis("template", s4.tag) || s4.tag === "slot";
       }
       this._height = t;
@@ -228624,7 +228396,7 @@ Actual: `,
       var s5 = "";
       var s6 = "";
       for (var s7 = 0; s7 < s4.length; s7++) {
-        if (C.HnBCI === C.HnBCI) {
+        {
           var s8 = s4[s7];
           var s9 = Qg(s8.value);
           if (s8.dynamic) {
@@ -228632,8 +228404,6 @@ Actual: `,
           } else {
             s5 += C.Qokeg("\"" + s8.name + "\":", s9) + ",";
           }
-        } else {
-          Q.exports = S(1609);
         }
       }
       s5 = "{" + s5.slice(0, -1) + "}";
@@ -228884,9 +228654,7 @@ Actual: `,
         s8.pop();
       }
       for (var s9 = s4.replace(/^\//, "").split("/"), sa = 0; sa < s9.length; sa++) {
-        if (C.PpWrm === "RzMFu") {
-          return H !== undefined && C.platform === "MacIntel" && typeof v.maxTouchPoints == "number" && f2.maxTouchPoints > 1 && typeof V === "undefined";
-        }
+        ;
         var st = s9[sa];
         if (C.HwnsS("..", st)) {
           s8.pop();
@@ -228900,7 +228668,7 @@ Actual: `,
       return s8.join("/");
     }
     function S1(s4) {
-      if (C.bCDNH !== "MIFOi") {
+      {
         return s4.replace(/\/(?:\s*\/)+/g, "/");
       }
       C.XInEn(V, d.fullPath);
@@ -229069,10 +228837,7 @@ Actual: `,
       return S8(new RegExp("^" + s9, S9(s6)), s5);
     }
     function St(s4, s5, s6) {
-      if (C.agVBm === "ncITb") {
-        B.graphicsQuality = H;
-        C("graphicsQuality", v);
-      } else {
+      {
         s5 = s5 || {};
         try {
           var s7 = dE[s4] ||= dX.compile(s4);
@@ -229083,7 +228848,7 @@ Actual: `,
             pretty: true
           });
         } catch {
-          if (C.ayXck === C.ayXck) {
+          {
             return "";
           }
           var st = new Q(S);
@@ -229168,23 +228933,19 @@ Actual: `,
     }
     function SS(s4) {
       if (!s4.metaKey && !s4.altKey && !s4.ctrlKey && !s4.shiftKey && !s4.defaultPrevented && (s4.button === undefined || s4.button === 0)) {
-        if (C.rfRct("gTpVq", "NCCWO")) {
+        {
           if (s4.currentTarget && s4.currentTarget.getAttribute) {
-            if (C.IUoef("xKYKc", "DZiXU")) {
+            {
               var s5 = s4.currentTarget.getAttribute("target");
               if (/\b_blank\b/i.test(s5)) {
                 return;
               }
-            } else {
-              return C.object(v) && f2.string(V) && C.RCWiF(d, A);
             }
           }
           if (s4.preventDefault) {
             s4.preventDefault();
           }
           return true;
-        } else {
-          this.TILE_TEXTURE_DIMEN = t;
         }
       }
     }
@@ -229203,10 +228964,8 @@ Actual: `,
       var sa = s6 || /* @__PURE__ */Object.create(null);
       var st = s7 || /* @__PURE__ */Object.create(null);
       s4.forEach(function (sB) {
-        if (C.qKxkC("XcMtF", "idCec")) {
+        {
           SC(s9, sa, st, sB, s8);
-        } else {
-          Q._onComplete(S);
         }
       });
       for (var sQ = 0, sS = s9.length; C.LfWGU(sQ, sS); sQ++) {
@@ -229223,7 +228982,7 @@ Actual: `,
       };
     }
     function SC(s4, s5, s6, s7, s8, s9) {
-      if (C.tunnK("GhkLj", "bynPU")) {
+      {
         var st = s7.path;
         var sQ = s7.name;
         var sS = s7.pathToRegexpOptions || {};
@@ -229281,8 +229040,6 @@ Actual: `,
         if (sQ) {
           s6[sQ] ||= sH;
         }
-      } else {
-        return (this[S] || B[H]).apply(this, arguments);
       }
     }
     function Sv(s4, s5) {
@@ -229362,14 +229119,11 @@ Actual: `,
       }
     }
     function SP(s4) {
-      if (C.wBsMj === "aeZsg") {
+      {
         SR();
         if (s4.state && s4.state.key) {
           SA(s4.state.key);
         }
-      } else {
-        this._rightWidth = t;
-        this._refresh();
       }
     }
     function SM(s4) {
@@ -229382,7 +229136,7 @@ Actual: `,
       };
     }
     function SX(s4) {
-      if (C.BSnbi("mbcdz", "eGnAe")) {
+      {
         return typeof s4 == "number";
       }
       this.constructor = t;
@@ -229428,14 +229182,10 @@ Actual: `,
       var s6 = window.history;
       try {
         if (s5) {
-          if (C.MQqki === "tXAmd") {
+          {
             var s7 = Qb({}, s6.state);
             s7.key = Sd();
             s6.replaceState(s7, "", s4);
-          } else if (typeof S === "undefined") {
-            return B;
-          } else {
-            return H;
           }
         } else {
           s6.pushState({
@@ -229468,12 +229218,7 @@ Actual: `,
     }
     function Sw(s4, s5, s6) {
       var s8 = function (s9) {
-        if (C.OrARB === "nbkAS") {
-          if (a22.x >= a32 && a4.x <= a5 && a6.y >= a7 && a8.y <= a9 && aa2 !== at2 && aQ2 !== aS2 && aB2(aH2, aC2, av2, af2, aV2, ad2, aA2.x, ar2.y) && ak2(aR2.prev, aP2, aM2.next) >= 0 || (an2 = aX2.prevZ, ap2.x >= au2 && aN2.x <= aI2 && am2.y >= aq2 && aE2.y <= aw2 && ah !== ao && as !== ax && aG(ac, ae, aT2, aZ2, ag2, al2, aj2.x, aL2.y) && ab2(aK2.prev, aF, az.next) >= 0)) {
-            return false;
-          }
-          ay = aY.nextZ;
-        } else if (s9 >= s4.length) {
+        if (s9 >= s4.length) {
           s6();
         } else if (s4[s9]) {
           s5(s4[s9], function () {
@@ -229529,17 +229274,11 @@ Actual: `,
       return So(s7 ? s9.reverse() : s9);
     }
     function SG(s4, s5) {
-      if (C.uojBW !== "fBgqR") {
+      {
         if (s5) {
           return function () {
             return s4.apply(s5, arguments);
           };
-        }
-      } else {
-        try {
-          return !f2(V) && (d.call(A), true);
-        } catch {
-          return false;
         }
       }
     }
@@ -229787,13 +229526,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         if (s8 = (s8 = s9) === undefined ? 10 : s8) {
           clearTimeout(AK);
           AK = C.EurQD(setTimeout, function () {
-            if (C.mFESq === C.yMhHr) {
-              if (typeof C == "string") {
-                return v;
-              } else {
-                return f2(V, d, A);
-              }
-            }
+            ;
             C.hMlCp(s7);
           }, s8);
         } else {
@@ -229851,16 +229584,12 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return B4(C.UPMFa(AF, st.join(", "), s4));
     }
     function B8(s4, s5) {
-      if (C.uUjiM("aZPzB", "kgjzs")) {
-        S.LOW = "lowp";
-        B.MEDIUM = "mediump";
-        H.HIGH = "highp";
-      } else {
+      {
         s4.removeAttribute(s5);
       }
     }
     function B9(s4) {
-      if (C.tunnK(C.qRvXe, "yvKVd")) {
+      {
         return (s4 = s4 || this) && (s4[Ao] === true || C.PbOvE(SU, s4[Ao]));
       }
       V.SvxEej = d;
@@ -229891,51 +229620,13 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           sa();
         });
         s6.afterEach(function () {
-          if (C.femIa === C.femIa) {
+          {
             s4.$nextTick(function () {
               var s8 = Bt(s4).metaInfo;
               if (s8 && B0(s8.afterNavigation)) {
                 s8.afterNavigation(s8);
               }
             });
-          } else {
-            if (!h2(o2)) {
-              s2 = x2 || G2;
-              c2 = [];
-            }
-            e2 = T2 || {};
-            if (Z2 instanceof g2) {
-              return function (sa, st) {
-                var sQ = sa.source.match(/\((?!\?)/g);
-                if (sQ) {
-                  for (var sS = 0; sS < sQ.length; sS++) {
-                    st.push({
-                      name: sS,
-                      prefix: null,
-                      delimiter: null,
-                      optional: false,
-                      repeat: false,
-                      partial: false,
-                      asterisk: false,
-                      pattern: null
-                    });
-                  }
-                }
-                return a22(sa, st);
-              }(j2, L2);
-            } else if (b2(K2)) {
-              return function (sa, st, sQ) {
-                var sS = [];
-                for (var sB = 0; sB < sa.length; sB++) {
-                  sS.push(a22(sa[sB], st, sQ).source);
-                }
-                return a32(new a4("(?:" + sS.join("|") + ")", a5(sQ)), st);
-              }(W2, D2, J2);
-            } else {
-              return function (sa, st, sQ) {
-                return a22(a32(sa, sQ), st, sQ);
-              }(O2, a02, a12);
-            }
           }
         });
       }
@@ -229983,23 +229674,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         var sB = s4[sS];
         if (C.WmYub(B5, Ac, sS)) {
           sQ[sS] = sB;
-        } else if (C.AegtZ("eEDMS", "ClMvk")) {
-          if (A) {
-            if (typeof I2 == "object") {
-              var sd = {};
-              if (c2.css !== false) {
-                e2(sd, T2(Z2.name || "v"));
-              }
-              g2(sd, l2);
-              return sd;
-            }
-            if (s8.PDrAB(s8.huFxG, typeof s2)) {
-              return x2(G2);
-            } else {
-              return undefined;
-            }
-          }
-        } else {
+        } else {var sd;{
           var sH = AG[0];
           if (s6[sH] && B5(s6[sH], sS)) {
             sQ[sS] = sB;
@@ -230024,243 +229699,17 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
                 sQ[sS] = sB;
               }
               if (s7) {
-                if (C.EYaAE("RJYpF", "RJYpF")) {
+                {var sA,sr,sk,sR;{
                   var sv = st(sS);
                   if (sS !== sv) {
                     sQ[sv] = sQ[sS];
                     delete sQ[sS];
                   }
-                } else {
-                  V.r(d);
-                  A.d(r, {
-                    default: () => sP
-                  });
-                  var sA = k(8081);
-                  var sr = R.n(sA);
-                  var sk = P(3645);
-                  var sR = M2.n(sk)()(sr());
-                  sR.push([n2.id, `
-.exit_menu_button[data-v-2791abae] {
-    position: absolute;
-    bottom: 3%;
-    left: 50%;
-    transform: translate(-50%);
-
-    width: 16vw;
-    height: 3vw;
-    font-size: 1.2vw;
-}
-.graphics_quality_button[data-v-2791abae] {
-    flex: 1;
-    margin: 0.3vw;
-    height: 2vw;
-    font-size: 0.9vw;
-}
-.option_text[data-v-2791abae] {
-    flex: 1;
-    margin-left: 1em;
-    font-size: 1.1vw;
-}
-.checkbox_item[data-v-2791abae] {
-    flex: 0.7;
-    width: 1.5vw;
-    height: 1.5vw;
-
-    cursor: pointer;
-}
-.key_binding_value[data-v-2791abae] {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    font-size: 1.3vw;
-}
-.key_bindings_button[data-v-2791abae] {
-    flex: 1;
-    margin: 0.5vw;
-    height: 2.6vw;
-    font-size: 1vw;
-}
-.selecting_binding[data-v-2791abae] {
-    animation: pulse_animation-data-v-2791abae 1.5s ease-in-out infinite both;
-
-    color: rgb(250, 253, 54);
-}
-.center_text[data-v-2791abae] {
-    display: flex;
-    justify-content: center;
-}
-.sound_slider[data-v-2791abae] {
-    flex: 7;
-
-    -webkit-appearance: none;
-    appearance: none;
-    height: 0.5vw;
-    border-radius: 0.2vw;
-    background: rgb(196, 196, 196);
-    cursor: pointer;
-}
-.sound_slider[data-v-2791abae]::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 1.8vw;
-    height: 1.8vw;
-    border-radius: 50%; 
-    background:  #3693df;
-    cursor: pointer;
-}
-.sound_slider[data-v-2791abae]::-moz-range-thumb {
-    -webkit-appearance: none;
-    appearance: none;
-    width: 1.8vw;
-    height: 1.8vw;
-    border-radius: 50%; 
-    background:  #3693df;
-    cursor: pointer;
-}
-.sound_button[data-v-2791abae] {
-    flex: 1;
-    height: 80%;
-    opacity: 0.8;
-
-    cursor: pointer;
-    pointer-events: all;
-}
-.sound_button[data-v-2791abae]:hover {
-    opacity: 1;
-}
-.item_margin[data-v-2791abae] {
-    margin: 1vw;
-}
-.item[data-v-2791abae] {
-    position: relative;
-    height: 3.5vw;
-    margin: 0.5vw;
-    background-color: rgba(80, 80, 80, 0.5);
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-
-    color: #f0f0f0;
-    font-size: 1.2vw;
-}
-.new_section[data-v-2791abae] {
-    background-color: transparent;
-    height: 2vw;
-}
-.static_name[data-v-2791abae] {
-    font-size: 1.6vw;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 1;
-}
-.exit_button[data-v-2791abae] {
-    position: absolute;
-    right: 0.6vw;
-    width: 1.2vw;
-    height: 1.2vw;
-
-    pointer-events: all;
-    cursor: pointer;
-
-    transition: transform 100ms;
-}
-.exit_button[data-v-2791abae]:hover {
-    transform: scale(1.2);
-}
-.static_content[data-v-2791abae] {
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 0.5vw;
-
-    background-color: rgb(43, 54, 117);
-    font-size: 1.2vw !important;
-}
-.scrollable_content[data-v-2791abae] {
-    position: relative;
-    flex-grow: 1;
-    overflow: auto;
-    /* for Firefox */
-    min-height: 0;
-}
-.list_wrapper[data-v-2791abae] {
-    display: flex;
-    flex-direction: column;
-    /* for Firefox */
-    min-height: 0;
-    width: 100%;
-    height: 100%;
-
-    background-color: rgba(0, 0, 0, 0.8);
-}
-.item_list[data-v-2791abae] {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 30%;
-    height: 70%;
-    transform: translate(-50%, -50%);
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-.settings_container[data-v-2791abae] {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-
-    pointer-events: auto;
-    user-select: none;
-}
-.screen_background[data-v-2791abae] {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-}
-.black_background[data-v-2791abae] {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-
-    pointer-events: none;
-    background-color: rgba(0, 0, 0, 0.6);
-}
-.column[data-v-2791abae] {
-    display: flex;
-    flex-direction: column;
-}
-.row[data-v-2791abae] {
-    display: flex;
-    flex-direction: row;
-}
-@keyframes pulse_animation-data-v-2791abae {
-0% {
-        transform: scale(1);
-}
-50% {
-        transform: scale(1.2);
-}
-100% {
-        transform: scale(1);
-}
-}
-
-`, ""]);
-                  const sP = sR;
-                }
+                }}
               }
             }
           }
-        }
+        }}
       }
       return sQ;
     }
@@ -230268,7 +229717,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       s6 = s6 || [];
       var s8 = {
         doEscape: function (s9) {
-          if (C.ScNgd !== "Ulvkp") {
+          {
             return s6.reduce(function (sa, st) {
               return sa.replace(st[0], st[1]);
             }, s9);
@@ -230442,12 +229891,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
         st.forEach(function (sQ) {
           if (!sQ.__vm_cb) {
             var sB = function () {
-              if (C.HQgbT("gLPvf", "gLPvf")) {
+              {
                 sQ.__vm_cb = true;
                 C.lXOtb(B8, sQ, "onload");
                 s9(sQ);
-              } else {
-                return B(this, H, C, false, v);
               }
             };
             if (sQ.__vm_l) {
@@ -230561,7 +230008,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           bCKoA: "head"
         };
         if (!sA.skip) {
-          if (C.aTxWp !== "nyGZk") {
+          {
             var sk = document.createElement(s6);
             if (!sA.once) {
               sk.setAttribute(sQ, s4);
@@ -230635,8 +230082,6 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
             } else {
               sH.push(sk);
             }
-          } else {
-            return t.selectTimeRange("daily");
           }
         }
       });
@@ -230818,17 +230263,10 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           this.extraData[st] = sQ;
         },
         callInjectors: function (st) {
-          if (C.qxrGA !== "WnKQZ") {
+          {var sH,sC,sv;{
             var sS = this.injectors;
             return C.tntXL((st.body || st.pbody ? "" : sS.title.text(st)) + sS.meta.text(st) + sS.base.text(st), sS.link.text(st)) + sS.style.text(st) + sS.script.text(st) + sS.noscript.text(st);
-          } else {
-            var sH = this;
-            var sC = sH.$createElement;
-            var sv = sH._self._c || sC;
-            return sv("section", [C.XQgFI(sv, "div", {
-              staticClass: "version"
-            }, [sH._v("[v1.6.2] - 2022-03-02")]), sH._v(" "), sv("ul", [sv("li", [sH._v("Fixed game not launching for players with older browser versions")])])]);
-          }
+          }}
         },
         injectors: {
           head: function (st) {
@@ -230858,22 +230296,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           eZmsw: C.HPraU,
           oLLNi: "htmlAttrs"
         };
-        if (C.aWKZN !== C.aWKZN) {
-          var sB = M2.minX > n2.minX ? X.minX : p2.minX;
-          var sH = u.minY > N.minY ? I2.minY : m2.minY;
-          var sC = q2.maxX < E2.maxX ? w2.maxX : h2.maxX;
-          var sv = o2.maxY < s2.maxY ? x2.maxY : G2.maxY;
-          if (sB <= sC && sH <= sv) {
-            var sf = this.minX;
-            var sV = this.minY;
-            var sd = this.maxX;
-            var sA = this.maxY;
-            this.minX = sB < sf ? sB : sf;
-            this.minY = sH < sV ? sH : sV;
-            this.maxX = sC > sd ? sC : sd;
-            this.maxY = sv > sA ? sv : sA;
-          }
-        } else {
+        {var sB,sH,sC,sv,sf,sV,sd,sA;{
           if (Ac.includes(st)) {
             return "continue";
           }
@@ -230957,7 +230380,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
               return sr;
             }
           };
-        }
+        }}
       };
       for (var sa in Ah) {
         s9(sa);
@@ -231048,9 +230471,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           return Ba(s6);
         },
         resume: function () {
-          if (C.nWuAP !== C.nWuAP) {
-            return Q.call(S) === "[object Function]";
-          } else {
+          {
             return Bt(s6);
           }
         },
@@ -231237,14 +230658,11 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       var s8;
     }
     function Bh(s4, s5) {
-      if (C.rSzZW !== "CUrqo") {
+      {var s7;{
         s4._state = 2;
         s4._value = s5;
         Bo(s4);
-      } else {
-        return Q(C.IyHWA((s7 = S) << 1, s7 >> 31));
-        var s7;
-      }
+      }}
     }
     function Bo(s4) {
       if (s4._state === 2 && s4._deferreds.length === 0) {
@@ -231267,7 +230685,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function Bx(s4, s5) {
       var s6 = false;
       try {
-        if (C.hZRii("YnhoY", C.uiGJJ)) {
+        {
           s4(function (s7) {
             if (!s6) {
               s6 = true;
@@ -231279,16 +230697,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
               C.EurQD(Bh, s5, s7);
             }
           });
-        } else {
-          this.events.emit(C.hmxlc);
         }
       } catch (s8) {
-        if (C.BQuEw !== "kbzNm") {
-          if (B < 0 || H === Infinity) {
-            C = -1;
-          }
-          this.uniforms.uRadius = v;
-        } else {
+        {
           if (s6) {
             return;
           }
@@ -231395,7 +230806,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return (s5 |= s6 = ((s4 >>>= s6) > 3 ? 1 : 0) << 1) | (s4 >>>= s6) >> 1;
     }
     function Bz(s4, s5, s6) {
-      if (C.SAiJB(C.CANyc, C.FmMeh)) {
+      {
         var s7;
         var s8 = s4.length;
         if (!(s5 >= s8) && s6 !== 0) {
@@ -231405,25 +230816,6 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
           }
           s4.length = s9;
         }
-      } else {
-        return [R(C.IEfHU, {
-          class: P.notifyClass(M2),
-          on: {
-            click: function (st) {
-              return o2.destroyIfNecessary(s2);
-            }
-          }
-        }, [p2.title ? u(C.IEfHU, {
-          staticClass: "notification-title",
-          domProps: {
-            innerHTML: N._s(I2.title)
-          }
-        }) : m2._e(), q2._v(" "), E2("div", {
-          staticClass: "notification-content",
-          domProps: {
-            innerHTML: w2._s(h2.text)
-          }
-        })])];
       }
     }
     function By(s4) {
@@ -231481,14 +230873,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       }
       var s6 = "";
       if (typeof s4 == "string") {
-        if (C.uOGgr !== "IbvtT") {
-          if (f2.ip(V.connection.remoteAddress)) {
-            return d.connection.remoteAddress;
-          }
-          if (A.existy(r.connection.YllwDe) && k.ip(R.connection.YllwDe.remoteAddress)) {
-            return P.connection.YllwDe.remoteAddress;
-          }
-        } else {
+        {
           var s7 = /\.(\w{3,4})(?:$|\?|#)/i.exec(s4);
           if (s7) {
             s6 = s7[1].toLowerCase();
@@ -231506,10 +230891,8 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
     function BO(s4, s5) {
       {
         let s6 = function () {
-          if (C.AHrSX === "zAkvR") {
+          {
             this.constructor = s4;
-          } else {
-            return this._input;
           }
         };
         PM(s4, s5);
@@ -231543,11 +230926,9 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       });
       var sa = [""];
       s9.forEach(function (sQ) {
-        if (C.Dxqqr("JuOWN", "HKlMQ")) {
+        {
           s6[sQ - 1] = "%c" + s6[sQ - 1] + "%c";
           sa.push(C.VkpVP, "font-size: 10px");
-        } else {
-          this.showingScreen = false;
         }
       });
       var st = s6.join(`
@@ -231561,11 +230942,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
       return s6;
     }
     function H4(s4, s5) {
-      if (C.YkbRh === "FzMMb") {
-        S.indexOf(`
-`);
-        return B + H.replace(/\u001b\[\d\d?m/g, "").length + 1;
-      }
+      ;
       switch (s4) {
         case "float":
         case "int":
@@ -231742,16 +231119,7 @@ else `;
             if (s8 && s8.indexOf("image") === 0) {
               s4.data = new Image();
               s4.data.src = "data:" + s8 + ";base64," + function (sa) {
-                if (C.ClwQe === "wqshE") {
-                  var sv = this.minX;
-                  var sf = this.minY;
-                  var sV = this.maxX;
-                  var sd = this.maxY;
-                  this.minX = f2.minX < sv ? V.minX : sv;
-                  this.minY = d.minY < sf ? A.minY : sf;
-                  this.maxX = r.maxX > sV ? k.maxX : sV;
-                  this.maxY = R.maxY > sd ? P.maxY : sd;
-                } else {
+                {var sv,sf,sV,sd;{
                   var st = "";
                   for (var sQ = 0; sQ < sa.length;) {
                     for (var sS = [0, 0, 0], sB = [0, 0, 0, 0], sH = 0; sH < sS.length; ++sH) {
@@ -231778,7 +231146,7 @@ else `;
                     }
                   }
                   return st;
-                }
+                }}
               }(s4.xhr.responseText);
               s4.type = nu.TYPE.IMAGE;
               s4.data.onload = function () {
@@ -231915,7 +231283,7 @@ else `;
       return st;
     }
     function HM(s4, s5, s6, s7, s8, s9, sa, st) {
-      if (C.eMvwk(C.pMytK, "DHTgs")) {
+      {
         var sS;
         var sB;
         if (sa) {
@@ -231932,12 +231300,10 @@ else `;
         st.push(sH, sC);
         st.push(sv, sf);
         return 2;
-      } else {
-        Q(this, new S("_read()"));
       }
     }
     function Hn(s4, s5, s6, s7, s8, s9, sa, st) {
-      if (C.VixtR === "ClyTU") {
+      {var sn,sX;{
         var sS = s6 - s4;
         var sB = s7 - s5;
         var sH = Math.atan2(sS, sB);
@@ -231976,27 +231342,7 @@ else `;
           sa.push(s4, s5);
         }
         return sA * 2;
-      } else {
-        var sn;
-        var sX = this.CyVqIu.get(p2.id);
-        if (!sX) {
-          sn = u instanceof N ? "MinimapBoat" : I2 instanceof m2 ? "MinimapTank" : q2 instanceof E2 ? "MinimapJeep" : w2 instanceof h2 ? "MinimapAtv" : "MinimapTank";
-          sX = this.createNewMinimapEntity(sn, {
-            id: o2.id,
-            x: s2.x * 2,
-            y: x2.y * 2,
-            team: G2.team,
-            rotation: c2.rotation
-          });
-        }
-        sX.networkUpdate({
-          x: e2.x * 2,
-          y: T2.y * 2,
-          team: Z2.team,
-          rotation: g2.rotation,
-          destroyed: l2.isDestroyed
-        });
-      }
+      }}
     }
     function HX(s4, s5) {
       if (s4.lineStyle.native) {
@@ -232271,31 +231617,15 @@ else `;
       return false;
     }
     function Hq(s4, s5) {
-      if (C.zxtYP === "sWgJn") {
-        if (A.__esModule || r && k[R.toStringTag] === "Module") {
-          P = M2.default;
-        }
-        if (n2(X)) {
-          return p2.extend(u);
-        } else {
-          return N;
-        }
-      }
+      ;
       if (s4.OLBjIe && s4.OLBjIe instanceof PL) {
-        if (C.zzpZv("uBtJI", "gRTHg")) {
-          var s9 = C().context.audioContext.createBiquadFilter();
-          s9.type = v.type;
-          f2.setParamValue(s9.Q, 1);
-          s9.frequency.value = V.f;
-          d.setParamValue(s9.gain, A.gain);
-          return s9;
-        } else {
+        {var s9;{
           var s6 = s4.OLBjIe.baseTexture;
           if (C.biFpk(-1, s5.indexOf(s6))) {
             s5.push(s6);
           }
           return true;
-        }
+        }}
       }
       return false;
     }
@@ -232311,27 +231641,7 @@ else `;
       return false;
     }
     function Hh(s4, s5) {
-      if (C.HzKQF("ypOsM", "BNSfb")) {
-        var s8 = this.current;
-        if (s8) {
-          var s9 = s8.glFramebuffers[this.CONTEXT_UID];
-          if (s9 && !s9.stencil) {
-            s8.stencil = true;
-            var sa = s8.width;
-            var st = s8.height;
-            var sQ = this.gl;
-            var sS = sQ.createRenderbuffer();
-            sQ.bindRenderbuffer(sQ.RENDERBUFFER, sS);
-            if (s9.msaaBuffer) {
-              sQ.renderbufferStorageMultisample(sQ.RENDERBUFFER, s9.multisample, sQ.DEPTH24_STENCIL8, sa, st);
-            } else {
-              sQ.renderbufferStorage(sQ.RENDERBUFFER, sQ.DEPTH_STENCIL, sa, st);
-            }
-            s9.stencil = sS;
-            sQ.framebufferRenderbuffer(sQ.FRAMEBUFFER, sQ.DEPTH_STENCIL_ATTACHMENT, sQ.RENDERBUFFER, sS);
-          }
-        }
-      } else {
+      {var s8,s9,sa,st,sQ,sS;{
         if (s4 instanceof Xo) {
           if (s5.indexOf(s4.style) === -1) {
             s5.push(s4.style);
@@ -232346,7 +231656,7 @@ else `;
           return true;
         }
         return false;
-      }
+      }}
     }
     function Ho(s4, s5) {
       return s4 instanceof Xq && (s5.indexOf(s4) === -1 && s5.push(s4), true);
@@ -232383,17 +231693,13 @@ else `;
       s4.prototype = s5 === null ? Object.create(s5) : (s6.prototype = s5.prototype, new s6());
     }
     function He(s4, s5) {
-      if (C.DGTHa !== "asEXu") {
+      {var s8;{
         let s6 = function () {
           this.constructor = s4;
         };
         XK(s4, s5);
         s4.prototype = s5 === null ? Object.create(s5) : (s6.prototype = s5.prototype, new s6());
-      } else {
-        var s8 = this._valuesStartRepeat[B];
-        this._valuesStartRepeat[H] = this._valuesEnd[C];
-        this._valuesEnd[v] = s8;
-      }
+      }}
     }
     function HT(s4) {
       for (var s5 = 0; s5 < p1.length; s5++) {
@@ -232593,27 +231899,7 @@ else `;
       return s5;
     }
     function HD(s4, s5) {
-      if (C.IPLMV === C.miJcb) {
-        if (this.pistolBulletCount < X[0]) {
-          this.$refs.picked_up_text.addText("+ " + (p2[0] - this.pistolBulletCount) + " Pistol Ammo");
-        } else if (this.rifleBulletCount < u[1]) {
-          this.$refs.picked_up_text.addText("+ " + C.wmppL(N[1], this.rifleBulletCount) + " Rifle Ammo");
-        } else if (this.shotgunBulletCount < I2[2]) {
-          this.$refs.picked_up_text.addText("+ " + (m2[2] - this.shotgunBulletCount) + " Shotgun Ammo");
-        } else if (this.sniperBulletCount < q2[3]) {
-          this.$refs.picked_up_text.addText("+ " + (E2[3] - this.sniperBulletCount) + " Sniper Ammo");
-        } else if (this.armorConsumableCount < w2[4]) {
-          this.$refs.picked_up_text.addText("+ " + C.TdneI(h2[4], this.armorConsumableCount) + " Armor Plate");
-        } else if (this.$store.state.VsyvXw < o2[5]) {
-          this.$refs.picked_up_text.addText("+ $" + (s2[5] - this.$store.state.VsyvXw));
-        }
-        this.pistolBulletCount = x2[0];
-        this.rifleBulletCount = G2[1];
-        this.shotgunBulletCount = c2[2];
-        this.sniperBulletCount = e2[3];
-        this.armorConsumableCount = T2[4];
-        this.$store.commit("moneyConsumableCount", Z2[5]);
-      } else if (s4 && s4.speed) {
+      if (s4 && s4.speed) {
         s4.speed = s5;
       }
     }
@@ -232638,53 +231924,13 @@ else `;
       pD.unmuteAll();
     }
     function C0(s4, s5) {
-      if (C.IUpry("NLSEW", "NLSEW")) {
-        if ((P = function (s8) {
-          var sa = function (st, sQ) {
-            if (typeof st != "object" || st === null) {
-              return st;
-            }
-            var sS = st[s8.toPrimitive];
-            if (sS !== undefined) {
-              var sB = sS.call(st, "string");
-              if (typeof sB != "object") {
-                return sB;
-              }
-              throw new l2("@@toPrimitive must return a primitive value.");
-            }
-            return g2(st);
-          }(s8);
-          if (typeof sa == "symbol") {
-            return sa;
-          } else {
-            return e2(sa);
-          }
-        }(u)) in N) {
-          I2.defineProperty(m2, q2, {
-            value: E2,
-            enumerable: true,
-            configurable: true,
-            writable: true
-          });
-        } else {
-          w2[h2] = o2;
-        }
-        return s2;
-      }
+      ;
       try {
-        if (C.egvos === "BUKpg") {
+        {var s9;{
           if (s4) {
             s4.set(C.dUvPM, s5);
           }
-        } else {
-          var s9 = this._writableState;
-          if (s9.corked) {
-            s9.corked--;
-            if (!s9.writing && !s9.corked && !s9.bufferProcessing && !!s9.bufferedRequest) {
-              t(this, s9);
-            }
-          }
-        }
+        }}
       } catch {}
     }
     function C1(s4, s5) {
@@ -232724,20 +231970,13 @@ else `;
       return null;
     }
     function C6(s4) {
-      if (C.PlNii("MiRbA", "sZCrQ")) {
+      {var s8,s9;{
         try {
-          if (C.NOJOU === "ZnQTk") {
+          {
             window.localStorage.removeItem(C.vapZj(oo, s4));
-          } else {
-            t.enabled = true;
           }
         } catch {}
-      } else {
-        for (var s8, s9 = /([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|(\w+))\s*/g; (s8 = s9.exec(H.body)) !== null;) {
-          C[s8[1]] = s8[2] || s8[3] || s8[4];
-        }
-        v = f2(V);
-      }
+      }}
     }
     function C7(s4, s5 = []) {
       if (s4 === null || typeof s4 != "object") {
@@ -232771,18 +232010,12 @@ else `;
       s5.update(s6);
       if (s6.modules) {
         for (var s7 in s6.modules) {
-          if (C.moAba === "gMHbX") {
-            for (var s9 in B) {
-              if (H.hasOwnProperty(s9)) {
-                C[s9] = v[s9];
-              }
-            }
-          } else {
+          {var s9;{
             if (!s5.getChild(s7)) {
               return;
             }
             Ca(s4.concat(s7), s5.getChild(s7), s6.modules[s7]);
-          }
+          }}
         }
       }
     }
@@ -233099,7 +232332,7 @@ else `;
         })(s4, st + sv, sC, sB);
       });
       s7.forEachAction(function (sC, sv) {
-        if (C.xrEJI === "ExhgL") {
+        {var sr;{
           var sV = sC.root ? sv : st + sv;
           var sd = sC.handler || sC;
           (function (sA, sr2, sk, sR) {
@@ -233126,24 +232359,10 @@ else `;
               }
             });
           })(s4, sV, sd, sB);
-        } else {
-          var sr = B(9215);
-          if (sr.__esModule) {
-            sr = sr.default;
-          }
-          if (typeof sr == "string") {
-            sr = [[H.id, sr, ""]];
-          }
-          if (sr.locals) {
-            C.exports = sr.locals;
-          }
-          (0, v(5346).Z)("78f3bb5b", sr, false, {});
-        }
+        }}
       });
       s7.forEachGetter(function (sC, sv) {
-        if (C.QpVRf(C.LkxlS, C.LkxlS)) {
-          return B + (H - C) * v;
-        }
+        ;
         (function (sV, sd, sA, sr) {
           var sk = {
             MMxva: s9.tiVqG,
@@ -233224,15 +232443,11 @@ else `;
           });
         } else {
           return Object.keys(s4).map(function (s6) {
-            if (C.roHdL(C.xNhFn, C.FsLDH)) {
+            {
               return {
                 key: s6,
                 val: s4[s6]
               };
-            } else if (C.oRoXu(this.elapsedTime, this.duration)) {
-              return 0;
-            } else {
-              return (this.duration - this.elapsedTime) / this.duration;
             }
           });
         }
@@ -233306,11 +232521,7 @@ else `;
           }));
         }(s5);
       } catch {
-        if (C.JzvsA("LhRsO", "LhRsO")) {
-          if (this.respawnTimerInterval) {
-            C.JkUtB(t, this.respawnTimerInterval);
-          }
-        } else {
+        {
           return oU(s5);
         }
       }
@@ -233619,35 +232830,16 @@ else `;
       });
     });
     var Ce = u(function (s4) {
-      if (C.DWFTS === "bNVtt") {
-        var s7 = R(P);
-        var s8 = this.include;
-        var s9 = this.exclude;
-        if (s8 && (!s7 || !M2(s8, s7)) || s9 && s7 && n2(s9, s7)) {
-          return X;
-        }
-        var sa = this.cache;
-        var st = this.keys;
-        var sQ = C.gudKW(null, p2.key) ? u.Ctor.cid + (N.tag ? "::" + I2.tag : "") : m2.key;
-        if (sa[sQ]) {
-          q2.componentInstance = sa[sQ].componentInstance;
-          E2(st, sQ);
-          st.push(sQ);
-        } else {
-          this.vnodeToCache = w2;
-          this.keyToCache = sQ;
-        }
-        h2.data.keepAlive = true;
-      } else {
+      {var s7,s8,s9,sa,st,sQ;{
         return s4.charAt(0).toUpperCase() + s4.slice(1);
-      }
+      }}
     });
     var CT = /\B([A-Z])/g;
     var CZ = u(function (s4) {
       return s4.replace(CT, "-$1").toLowerCase();
     });
     var Cg = Function.prototype.bind ? function (s4, s5) {
-      if (C.gpJcW(C.DcOek, "YFBei")) {
+      {
         return s4.bind(s5);
       }
       this.$nextTick(() => {
@@ -233732,13 +232924,7 @@ else `;
         var v5 = {};
         Object.defineProperty(v5, "passive", {
           get: function () {
-            if (C.XnZVn === "TOKqn") {
-              if (!v._wrappedGetters[f2]) {
-                V._wrappedGetters[d] = function (s6) {
-                  return C.UIzvB(R, P.state, M2.getters, s6.state, s6.getters);
-                };
-              }
-            } else {
+            {
               v4 = true;
             }
           }
@@ -233756,9 +232942,7 @@ else `;
     var v8 = CW && window.__VUE_DEVTOOLS_GLOBAL_HOOK__;
     var v9 = typeof Symbol !== "undefined" && x2(Symbol) && typeof Reflect !== "undefined" && x2(Reflect.ownKeys);
     v6 = typeof Set !== "undefined" && x2(Set) ? Set : function () {
-      if (C.yLlfA === "rCqkt") {
-        return Q(S) === "[object WeakSet]";
-      }
+      ;
       {
         let s7 = function () {
           this.set = /* @__PURE__ */Object.create(null);
@@ -233989,13 +233173,11 @@ else `;
     if (typeof Promise !== "undefined" && x2(Promise)) {
       var vp = Promise.resolve();
       vk = function () {
-        if (C.GPUHR !== "kjkka") {
+        {
           vp.then(a32);
           if (v1) {
             setTimeout(q2);
           }
-        } else {
-          return false;
         }
       };
       vM = true;
@@ -234090,7 +233272,7 @@ else `;
         })(s7.componentInstance = s6.componentInstance, s9.propsData, s9.listeners, s7, s9.children);
       },
       insert: function (s6) {
-        if (C.QRuwG === "IPwlt") {
+        {
           var s8 = s6.context;
           var s9 = s6.componentInstance;
           if (!s9._isMounted) {
@@ -234107,9 +233289,6 @@ else `;
               aK2(s9, true);
             }
           }
-        } else {
-          H(0, "PIXI.resources." + C + " has moved to PIXI." + v);
-          return f2[V];
         }
       },
       destroy: function (s6) {
@@ -234181,7 +233360,7 @@ else `;
             namSG: "transport error"
           };
           if (!Cy.test(sQ)) {
-            if (C.StlUz === "cxaQX") {
+            {
               var sB = sQ.split(".");
               return function (sH) {
                 for (var sC = 0; sC < sB.length; sC++) {
@@ -234192,11 +233371,6 @@ else `;
                 }
                 return sH;
               };
-            } else {
-              sS.hAByu(H, "socket error %j", C);
-              v.priorWebsocketSuccess = false;
-              this.emit(sS.bFzca, f2);
-              this.onClose(sS.namSG, V);
             }
           }
         }(s7);
@@ -234322,7 +233496,7 @@ else `;
     };
     var vY = 0;
     (function (s6) {
-      if (C.Sptzm === "ZAFAS") {
+      {var s8,s9,sa;{
         s6.prototype._init = function (s7) {
           var s82 = {
             VLDTG: `
@@ -234677,28 +233851,7 @@ else `;
             s92.$mount(s92.$options.el);
           }
         };
-      } else {
-        var s8 = n2.context;
-        var s9 = X.componentInstance || p2.elm;
-        var sa = s8.$refs;
-        if (u) {
-          if (N.isArray(sa[I2])) {
-            m2(sa[q2], s9);
-          } else if (sa[E2] === s9) {
-            sa[w2] = undefined;
-          }
-        } else if (h2.data.refInFor) {
-          if (o2.isArray(sa[s2])) {
-            if (sa[x2].indexOf(s9) < 0) {
-              sa[G2].push(s9);
-            }
-          } else {
-            sa[c2] = [s9];
-          }
-        } else {
-          sa[e2] = s9;
-        }
-      }
+      }}
     })(aO);
     (function (s6) {
       Object.defineProperty(s6.prototype, "$data", {
@@ -234752,7 +233905,7 @@ else `;
     (function (s6) {
       var s8 = /^hook:/;
       s6.prototype.$on = function (sa, st) {
-        if (C.cRtRe !== "TAekg") {
+        {
           var sQ = this;
           if (Array.isArray(sa)) {
             for (var sS = 0, sB = sa.length; C.umjbh(sS, sB); sS++) {
@@ -234765,8 +233918,6 @@ else `;
             }
           }
           return sQ;
-        } else {
-          Q.exports = S.parse("{\"compressionlevel\":-1,\"height\":140,\"infinite\":false,\"layers\":[{\"color\":\"#59a60d\",\"draworder\":\"topdown\",\"id\":7,\"name\":\"Terrain_Grass\",\"objects\":[{\"height\":9800,\"id\":2055,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":9800,\"y\":0},{\"x\":9800,\"y\":9800},{\"x\":0,\"y\":9800}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":9800,\"x\":0,\"y\":0}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#00e100\",\"draworder\":\"topdown\",\"id\":22,\"name\":\"Terrain_LightGrass\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#e3d464\",\"draworder\":\"topdown\",\"id\":9,\"name\":\"Terrain_Sand\",\"objects\":[{\"height\":0,\"id\":1730,\"name\":\"\",\"polygon\":[{\"x\":42,\"y\":79},{\"x\":120,\"y\":30},{\"x\":181,\"y\":-23},{\"x\":231,\"y\":-68},{\"x\":253,\"y\":-127},{\"x\":266,\"y\":-197},{\"x\":281,\"y\":-294},{\"x\":281,\"y\":-415},{\"x\":293,\"y\":-542},{\"x\":299,\"y\":-660},{\"x\":329,\"y\":-787},{\"x\":323,\"y\":-914},{\"x\":339,\"y\":-976},{\"x\":315,\"y\":-1088},{\"x\":310,\"y\":-1201},{\"x\":295,\"y\":-1311},{\"x\":298,\"y\":-1427},{\"x\":240,\"y\":-1484},{\"x\":131,\"y\":-1542},{\"x\":6,\"y\":-1584},{\"x\":-98,\"y\":-1600},{\"x\":-185,\"y\":-1615},{\"x\":-275,\"y\":-1628},{\"x\":-403,\"y\":-1645},{\"x\":-502.431776392302,\"y\":-1622.69158862993},{\"x\":-715,\"y\":-1575},{\"x\":-834.843650971291,\"y\":-1524.69525761699},{\"x\":-958,\"y\":-1473},{\"x\":-1149,\"y\":-1294},{\"x\":-1300,\"y\":-1136},{\"x\":-1428,\"y\":-936},{\"x\":-1455,\"y\":-785},{\"x\":-1437,\"y\":-642},{\"x\":-1434,\"y\":-527},{\"x\":-1394.12926046411,\"y\":-366.921956191715},{\"x\":-1360,\"y\":-230},{\"x\":-1248.74321737686,\"y\":-14.2860443115387},{\"x\":-1167,\"y\":48},{\"x\":-1079,\"y\":100},{\"x\":-987,\"y\":148},{\"x\":-858,\"y\":185},{\"x\":-697,\"y\":234},{\"x\":-495,\"y\":229},{\"x\":-361,\"y\":200},{\"x\":-255,\"y\":176},{\"x\":-149,\"y\":143},{\"x\":-58,\"y\":121}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1825,\"y\":5418}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":24,\"name\":\"Terrain_LightDirt\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#8c5032\",\"draworder\":\"topdown\",\"id\":6,\"name\":\"Terrian_Roads\",\"objects\":[{\"height\":0,\"id\":2426,\"name\":\"\",\"polygon\":[{\"x\":-15,\"y\":-18},{\"x\":19,\"y\":-119},{\"x\":91,\"y\":-145},{\"x\":197,\"y\":-167},{\"x\":279,\"y\":-176},{\"x\":421.854381654381,\"y\":-179.322194922195},{\"x\":537,\"y\":-182},{\"x\":667.809980505677,\"y\":-193.076651575078},{\"x\":785,\"y\":-203},{\"x\":912,\"y\":-188},{\"x\":1084,\"y\":-145},{\"x\":1209,\"y\":-63},{\"x\":1318,\"y\":51},{\"x\":1340,\"y\":264},{\"x\":1373,\"y\":415},{\"x\":1379,\"y\":570},{\"x\":1373,\"y\":700},{\"x\":1343,\"y\":827},{\"x\":1300,\"y\":924},{\"x\":1222,\"y\":1012},{\"x\":1076,\"y\":1088},{\"x\":953.325726906655,\"y\":1103.14803777064},{\"x\":813.07677084866,\"y\":1120.46622870087},{\"x\":582,\"y\":1149},{\"x\":409,\"y\":1140},{\"x\":170,\"y\":1075},{\"x\":32,\"y\":940},{\"x\":-109,\"y\":751},{\"x\":-134,\"y\":439},{\"x\":-88,\"y\":167}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7527,\"y\":7357},{\"height\":0,\"id\":2488,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-242,\"y\":0},{\"x\":-246,\"y\":343},{\"x\":-946,\"y\":342},{\"x\":-945,\"y\":979},{\"x\":-236,\"y\":980},{\"x\":-236,\"y\":487},{\"x\":1,\"y\":487}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1326,\"y\":6338},{\"height\":0,\"id\":2613,\"name\":\"\",\"polygon\":[{\"x\":55,\"y\":-211},{\"x\":109,\"y\":-217},{\"x\":198,\"y\":-220},{\"x\":255,\"y\":-208},{\"x\":318,\"y\":-195},{\"x\":410,\"y\":-198},{\"x\":518,\"y\":-200},{\"x\":642,\"y\":-207},{\"x\":740,\"y\":-201},{\"x\":817,\"y\":-206},{\"x\":880.630769230769,\"y\":-188.646153846154},{\"x\":916,\"y\":-179},{\"x\":969.58904109589,\"y\":-158.904109589041},{\"x\":996,\"y\":-149},{\"x\":1048.90759489363,\"y\":-148.018568811163},{\"x\":1067,\"y\":-137},{\"x\":1105.86562571593,\"y\":-120.628255497823},{\"x\":1122,\"y\":-72},{\"x\":1139.12328767123,\"y\":-34.3287671232877},{\"x\":1157,\"y\":5},{\"x\":1156.6301369863,\"y\":41.986301369863},{\"x\":1156.3601639836,\"y\":68.983601639836},{\"x\":1156,\"y\":105},{\"x\":1171.53198127925,\"y\":138.92511700468},{\"x\":1194,\"y\":188},{\"x\":1149,\"y\":307},{\"x\":1138,\"y\":449},{\"x\":1143,\"y\":544},{\"x\":1144,\"y\":620},{\"x\":1153,\"y\":711},{\"x\":1158,\"y\":787},{\"x\":1157,\"y\":912},{\"x\":1155,\"y\":992},{\"x\":1093,\"y\":1070},{\"x\":1042,\"y\":1104},{\"x\":947,\"y\":1099},{\"x\":860,\"y\":1107},{\"x\":770,\"y\":1107},{\"x\":674,\"y\":1109},{\"x\":602,\"y\":1104},{\"x\":531,\"y\":1098},{\"x\":462.987059342877,\"y\":1123},{\"x\":413,\"y\":1126.2020180362},{\"x\":343.750916354351,\"y\":1109},{\"x\":301,\"y\":1113.41299781722},{\"x\":230,\"y\":1124},{\"x\":175,\"y\":1115},{\"x\":124,\"y\":1129},{\"x\":37,\"y\":1131},{\"x\":-36.9239904988124,\"y\":1116.79572446556},{\"x\":-74,\"y\":1103},{\"x\":-105,\"y\":1075},{\"x\":-137,\"y\":1046},{\"x\":-153,\"y\":989},{\"x\":-169,\"y\":963},{\"x\":-186,\"y\":944},{\"x\":-189,\"y\":910},{\"x\":-186,\"y\":880},{\"x\":-192.916128732643,\"y\":853.457019458506},{\"x\":-198.230808526448,\"y\":833.060140249849},{\"x\":-206.377234941717,\"y\":801.795476710166},{\"x\":-211.808758649515,\"y\":780.950169507268},{\"x\":-223,\"y\":738},{\"x\":-210.760618318405,\"y\":685.821583357411},{\"x\":-204,\"y\":657},{\"x\":-196,\"y\":602},{\"x\":-186.971771291483,\"y\":527.398320671731},{\"x\":-182.76837265094,\"y\":492.664974010396},{\"x\":-179.085365853659,\"y\":462.231707317073},{\"x\":-175.969852059176,\"y\":436.487724910036},{\"x\":-172.066533386645,\"y\":404.233986405438},{\"x\":-177,\"y\":351},{\"x\":-186.096041583367,\"y\":287},{\"x\":-194,\"y\":209},{\"x\":-194,\"y\":165},{\"x\":-204,\"y\":116},{\"x\":-217,\"y\":91},{\"x\":-227,\"y\":58},{\"x\":-228,\"y\":30},{\"x\":-211,\"y\":-8},{\"x\":-199,\"y\":-53},{\"x\":-182,\"y\":-89},{\"x\":-141,\"y\":-139},{\"x\":-36,\"y\":-162}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1379,\"y\":7894},{\"height\":0,\"id\":2688,\"name\":\"\",\"polygon\":[{\"x\":185,\"y\":-436},{\"x\":311,\"y\":38},{\"x\":398,\"y\":211},{\"x\":550,\"y\":371},{\"x\":730,\"y\":556},{\"x\":910,\"y\":705},{\"x\":1121,\"y\":820},{\"x\":1392,\"y\":902},{\"x\":1274,\"y\":987},{\"x\":1114,\"y\":1245},{\"x\":1048,\"y\":1606},{\"x\":748,\"y\":1262},{\"x\":570,\"y\":1100},{\"x\":348,\"y\":868},{\"x\":102,\"y\":652},{\"x\":-166,\"y\":418},{\"x\":-637,\"y\":205},{\"x\":-533,\"y\":157},{\"x\":-416,\"y\":106},{\"x\":-308,\"y\":10},{\"x\":-140,\"y\":-116}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6384,\"y\":6334},{\"height\":0,\"id\":2690,\"name\":\"\",\"polygon\":[{\"x\":239,\"y\":-118},{\"x\":-182,\"y\":-218},{\"x\":-687,\"y\":-758},{\"x\":-669.161452068356,\"y\":-502.169117468126},{\"x\":-646,\"y\":-170},{\"x\":-747,\"y\":69},{\"x\":-866,\"y\":212},{\"x\":-1017,\"y\":436},{\"x\":-1184,\"y\":651},{\"x\":-1422,\"y\":884},{\"x\":-1599.06088845546,\"y\":983.350831855562},{\"x\":-1848,\"y\":1090},{\"x\":-1390,\"y\":1388},{\"x\":-1348,\"y\":1574},{\"x\":-1272,\"y\":1881},{\"x\":-1014,\"y\":1610},{\"x\":-887,\"y\":1477},{\"x\":-783,\"y\":1334},{\"x\":-635,\"y\":1136},{\"x\":-500,\"y\":990},{\"x\":-236,\"y\":716},{\"x\":-86,\"y\":556},{\"x\":86,\"y\":397},{\"x\":242,\"y\":262},{\"x\":461,\"y\":110},{\"x\":747,\"y\":-23}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3785,\"y\":6590},{\"height\":0,\"id\":2691,\"name\":\"\",\"polygon\":[{\"x\":309,\"y\":88},{\"x\":511,\"y\":37},{\"x\":304,\"y\":-166},{\"x\":225,\"y\":-341},{\"x\":141,\"y\":-474},{\"x\":111,\"y\":-769},{\"x\":85,\"y\":-1128},{\"x\":18,\"y\":-1395},{\"x\":-82,\"y\":-1551},{\"x\":-310,\"y\":-1644},{\"x\":-518,\"y\":-1644},{\"x\":-700,\"y\":-1639},{\"x\":-864,\"y\":-1572},{\"x\":-1000,\"y\":-1459},{\"x\":-1240,\"y\":-1298},{\"x\":-1277,\"y\":-1214},{\"x\":-1161,\"y\":-1218},{\"x\":-1076,\"y\":-1215},{\"x\":-976,\"y\":-1213},{\"x\":-804,\"y\":-1214},{\"x\":-747,\"y\":-1214},{\"x\":-746,\"y\":-997},{\"x\":-747,\"y\":-897},{\"x\":-747,\"y\":-830},{\"x\":-747,\"y\":-768},{\"x\":-746,\"y\":-714},{\"x\":-714,\"y\":-731},{\"x\":-676,\"y\":-710},{\"x\":-673,\"y\":-561},{\"x\":-699,\"y\":-294},{\"x\":-697,\"y\":-173},{\"x\":-625,\"y\":229},{\"x\":-518,\"y\":703},{\"x\":-325,\"y\":521},{\"x\":-198,\"y\":392},{\"x\":-8,\"y\":311},{\"x\":146,\"y\":209},{\"x\":231,\"y\":220},{\"x\":238,\"y\":145}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3297,\"y\":3236},{\"height\":0,\"id\":2693,\"name\":\"\",\"polygon\":[{\"x\":-219,\"y\":-106},{\"x\":318,\"y\":-6},{\"x\":621,\"y\":-6},{\"x\":921,\"y\":-6},{\"x\":1576,\"y\":-6},{\"x\":1650.01031971838,\"y\":-5.48603944640015},{\"x\":1700,\"y\":-5},{\"x\":1719,\"y\":-5},{\"x\":1751,\"y\":-23},{\"x\":1749,\"y\":34},{\"x\":1757,\"y\":74},{\"x\":1746,\"y\":92},{\"x\":1738,\"y\":112},{\"x\":1746,\"y\":135},{\"x\":1740,\"y\":175},{\"x\":1749,\"y\":224},{\"x\":1742,\"y\":278},{\"x\":1746,\"y\":316},{\"x\":1745,\"y\":365},{\"x\":1753,\"y\":396},{\"x\":1747,\"y\":427},{\"x\":1753,\"y\":469},{\"x\":1753,\"y\":515},{\"x\":1767,\"y\":564},{\"x\":1760,\"y\":619},{\"x\":1777,\"y\":671},{\"x\":1797,\"y\":700},{\"x\":1786,\"y\":739},{\"x\":1804,\"y\":771},{\"x\":1784,\"y\":797},{\"x\":1798,\"y\":854},{\"x\":1801,\"y\":911},{\"x\":1780.65781710914,\"y\":928.799410029499},{\"x\":1737,\"y\":967},{\"x\":1720,\"y\":1016},{\"x\":1696,\"y\":1062},{\"x\":1677,\"y\":1094},{\"x\":1670,\"y\":1118},{\"x\":1648,\"y\":1124},{\"x\":1618,\"y\":1117},{\"x\":1588,\"y\":1124},{\"x\":1557,\"y\":1151},{\"x\":1370,\"y\":1069},{\"x\":1182,\"y\":1075},{\"x\":908,\"y\":1075},{\"x\":459,\"y\":1091},{\"x\":270,\"y\":1073},{\"x\":69,\"y\":1079},{\"x\":-107,\"y\":1091},{\"x\":-193,\"y\":1103},{\"x\":-269,\"y\":1093},{\"x\":-349,\"y\":1108},{\"x\":-865,\"y\":1037},{\"x\":-659,\"y\":865},{\"x\":-490,\"y\":620},{\"x\":-365,\"y\":400},{\"x\":-244,\"y\":124}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7473,\"y\":4758},{\"height\":0,\"id\":2696,\"name\":\"\",\"polygon\":[{\"x\":-809,\"y\":361},{\"x\":-410,\"y\":-296},{\"x\":-4,\"y\":-684},{\"x\":1812,\"y\":-733},{\"x\":1959,\"y\":-464},{\"x\":184,\"y\":-394},{\"x\":158,\"y\":500}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1194,\"y\":6334},{\"height\":0,\"id\":2698,\"name\":\"\",\"polygon\":[{\"x\":-461,\"y\":99},{\"x\":-194.316484913809,\"y\":-97.3612900127529},{\"x\":32,\"y\":-264},{\"x\":168,\"y\":-424},{\"x\":384,\"y\":-740},{\"x\":568,\"y\":-920},{\"x\":648,\"y\":-1104},{\"x\":768,\"y\":-1352},{\"x\":972,\"y\":-1592},{\"x\":1124,\"y\":-1724},{\"x\":1220,\"y\":-1884},{\"x\":1316,\"y\":-2036},{\"x\":1355,\"y\":-2310},{\"x\":1394,\"y\":-2135},{\"x\":1532,\"y\":-1996},{\"x\":1578,\"y\":-1876},{\"x\":1624,\"y\":-1804},{\"x\":1692,\"y\":-1677},{\"x\":1833,\"y\":-1585},{\"x\":1989,\"y\":-1511},{\"x\":1564,\"y\":-1300},{\"x\":1400,\"y\":-1092},{\"x\":1240,\"y\":-900},{\"x\":1111,\"y\":-729},{\"x\":980,\"y\":-564},{\"x\":816,\"y\":-256},{\"x\":695,\"y\":30},{\"x\":590.071778825817,\"y\":405.431250072763},{\"x\":477,\"y\":810},{\"x\":326,\"y\":540},{\"x\":183,\"y\":381},{\"x\":-71,\"y\":236}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6596,\"y\":3120}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#0055ff\",\"draworder\":\"topdown\",\"id\":8,\"name\":\"Terrain_Water\",\"objects\":[{\"height\":0,\"id\":1728,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":64,\"y\":-76},{\"x\":142,\"y\":-127},{\"x\":339,\"y\":-164},{\"x\":494,\"y\":-206},{\"x\":582,\"y\":-206},{\"x\":921,\"y\":-140},{\"x\":976,\"y\":-15},{\"x\":1064,\"y\":194},{\"x\":1027,\"y\":427},{\"x\":1006,\"y\":585},{\"x\":1015,\"y\":767},{\"x\":1009,\"y\":882},{\"x\":970,\"y\":1064},{\"x\":897,\"y\":1176},{\"x\":848,\"y\":1254},{\"x\":639,\"y\":1348},{\"x\":376,\"y\":1376},{\"x\":164,\"y\":1376},{\"x\":-91,\"y\":1270},{\"x\":-303,\"y\":918},{\"x\":-309,\"y\":560},{\"x\":-249,\"y\":264},{\"x\":-55,\"y\":73}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":912,\"y\":4134},{\"height\":0,\"id\":2622,\"name\":\"\",\"polygon\":[{\"x\":-108,\"y\":60},{\"x\":-108,\"y\":-42},{\"x\":-44,\"y\":-160},{\"x\":52,\"y\":-288},{\"x\":260,\"y\":-344},{\"x\":412,\"y\":-308},{\"x\":584,\"y\":-228},{\"x\":682.367284423342,\"y\":-94.794302343391},{\"x\":776,\"y\":32},{\"x\":823.544857768053,\"y\":281.610503282276},{\"x\":872,\"y\":536},{\"x\":801,\"y\":804},{\"x\":752,\"y\":980},{\"x\":457,\"y\":1027},{\"x\":216,\"y\":1044},{\"x\":37,\"y\":931},{\"x\":-84,\"y\":756},{\"x\":-116.633208299701,\"y\":268.635867242771}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":343,\"y\":8686}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#565656\",\"draworder\":\"topdown\",\"id\":12,\"name\":\"Terrain_Asphalt\",\"objects\":[{\"height\":0,\"id\":1734,\"name\":\"\",\"polygon\":[{\"x\":16,\"y\":-555},{\"x\":-125,\"y\":-580},{\"x\":-255,\"y\":-577},{\"x\":-447,\"y\":-602},{\"x\":-594,\"y\":-644},{\"x\":-711,\"y\":-647},{\"x\":-825,\"y\":-678},{\"x\":-927,\"y\":-701},{\"x\":-1093,\"y\":-803},{\"x\":-1216,\"y\":-946},{\"x\":-1334,\"y\":-1114},{\"x\":-1465,\"y\":-1276},{\"x\":-1611,\"y\":-1461},{\"x\":-1728,\"y\":-1620},{\"x\":-1779,\"y\":-1720},{\"x\":-1853,\"y\":-1842},{\"x\":-1926,\"y\":-1944},{\"x\":-1988,\"y\":-2039},{\"x\":-2023,\"y\":-2129},{\"x\":-2053,\"y\":-2259},{\"x\":-2096,\"y\":-2433},{\"x\":-2084.04384208903,\"y\":-2585.83088807932},{\"x\":-2073,\"y\":-2727},{\"x\":-2038,\"y\":-2931},{\"x\":-1957,\"y\":-3052},{\"x\":-1863,\"y\":-3180},{\"x\":-1766,\"y\":-3275},{\"x\":-1681,\"y\":-3364},{\"x\":-1582,\"y\":-3459},{\"x\":-1494,\"y\":-3535},{\"x\":-1414,\"y\":-3597},{\"x\":-1352,\"y\":-3657},{\"x\":-1277.95925597874,\"y\":-3711.8449955713},{\"x\":-1217,\"y\":-3757},{\"x\":-1072.34955863808,\"y\":-3810.93745271122},{\"x\":-922,\"y\":-3867},{\"x\":-734.706972663988,\"y\":-3911.00874412813},{\"x\":-556,\"y\":-3953},{\"x\":-381.859232076218,\"y\":-3966.13352160319},{\"x\":-198,\"y\":-3980},{\"x\":84,\"y\":-3980},{\"x\":218,\"y\":-3974},{\"x\":338,\"y\":-3981},{\"x\":470,\"y\":-3983},{\"x\":668,\"y\":-3976},{\"x\":861,\"y\":-3976},{\"x\":1123,\"y\":-3958},{\"x\":1597,\"y\":-3944},{\"x\":1808,\"y\":-3905},{\"x\":1990,\"y\":-3842},{\"x\":2153.26556609847,\"y\":-3764.79547716994},{\"x\":2293.64365440265,\"y\":-3660},{\"x\":2367.55061440215,\"y\":-3548.41920935738},{\"x\":2444,\"y\":-3457},{\"x\":2497,\"y\":-3333},{\"x\":2527,\"y\":-3245},{\"x\":2585,\"y\":-3090},{\"x\":2609,\"y\":-2963},{\"x\":2644,\"y\":-2848},{\"x\":2649,\"y\":-2736},{\"x\":2663,\"y\":-2591},{\"x\":2670,\"y\":-2473},{\"x\":2677,\"y\":-2315},{\"x\":2628,\"y\":-2160},{\"x\":2565,\"y\":-1990},{\"x\":2466,\"y\":-1781},{\"x\":2338,\"y\":-1596},{\"x\":2190,\"y\":-1465},{\"x\":2027,\"y\":-1305},{\"x\":1938.07027697396,\"y\":-1188},{\"x\":1835,\"y\":-1086},{\"x\":1656,\"y\":-932},{\"x\":1510.03059100468,\"y\":-806.362044400453},{\"x\":1376,\"y\":-691},{\"x\":1213,\"y\":-614},{\"x\":1007,\"y\":-572},{\"x\":881,\"y\":-523},{\"x\":718,\"y\":-498},{\"x\":492,\"y\":-506},{\"x\":362,\"y\":-501},{\"x\":195,\"y\":-509}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4597,\"y\":7138},{\"height\":0,\"id\":2858,\"name\":\"\",\"polygon\":[{\"x\":-70,\"y\":-70},{\"x\":490,\"y\":-69},{\"x\":490,\"y\":700},{\"x\":-70,\"y\":700},{\"x\":-70,\"y\":420},{\"x\":-210,\"y\":420},{\"x\":-210,\"y\":140},{\"x\":-70,\"y\":140}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6440,\"y\":4200},{\"height\":0,\"id\":2861,\"name\":\"\",\"polygon\":[{\"x\":490,\"y\":-70},{\"x\":490,\"y\":140},{\"x\":630,\"y\":140},{\"x\":630,\"y\":560},{\"x\":490,\"y\":560},{\"x\":490,\"y\":700},{\"x\":-70,\"y\":700},{\"x\":-70,\"y\":-70}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2940,\"y\":4270},{\"height\":0,\"id\":2874,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":0,\"y\":-148},{\"x\":64,\"y\":-297},{\"x\":128,\"y\":-406},{\"x\":361,\"y\":-479},{\"x\":521,\"y\":-484},{\"x\":722,\"y\":-488},{\"x\":906,\"y\":-500},{\"x\":1191,\"y\":-497},{\"x\":1491,\"y\":-427},{\"x\":1685,\"y\":-324},{\"x\":1809,\"y\":-48},{\"x\":1758,\"y\":228},{\"x\":1722,\"y\":682},{\"x\":1609,\"y\":815},{\"x\":1361,\"y\":873},{\"x\":1212,\"y\":873},{\"x\":922,\"y\":885},{\"x\":746,\"y\":855},{\"x\":622,\"y\":827},{\"x\":513,\"y\":782},{\"x\":339,\"y\":664},{\"x\":285,\"y\":543},{\"x\":167,\"y\":367},{\"x\":31,\"y\":185}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7918,\"y\":803}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":23,\"name\":\"Terrain_WhiteLine\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3c7UrjYBSF0V7UVMcrqfd/JSKDlKlRs/PxnhyzFuwfSgvVPLSVNF4uAAAAAADs6e+KcT56IaEXEnohoRcSeiGhF9jPS/GeV4zx9EJCLyT0QkIvJPRCQi8k9EJCL8u9PuwM9LLcVr2sOScx+jyGXpbTi14SejlfL3/C7UEvekl06uVatMfn8qmNcIReRv/u17gVTS93etFL4jf0cv3h6zm3mbqPXj7Ti14SetFLQi96SXTuZa/HqJevde5l1PRy16mX3+p5p+1BL/X0opeEXvSS0IteEnrRS0IveknoRS8JvegloRe9JDr1Qr30M616OTe9kNDLNka/t6p6L6aXbVT3oJdeqnvQSy/VPeill+oe9NJLdQ966aW6B730Ut3DqF7WPo7bZfp6ibOp7mFUL7eddjbVPYxo5d3Usb6u/PpMvXz1/Hqk7fHz6mW96i700kt1F3rppbqLEc08Hve108sxtxV/H22juodRvbCN6h700kt1D3rppboHvfRS3YNeeqnuQS+9VPegl16qe9BLL9U96KWX6h700kt1D3rppboHvQBAT8nnLar+p3036fVGS1ZFL9vTi14SetFLQi96SehFLwm96CWhF70k9KKXhF70ktDLfU8/DL3oJaMXvST0opeEXvSS0Ite+EcvAPC/9LVx73FsH8fpevl87OZ+b2pz7jt1G45NLyT0QkIvJOYc+5F79zIxjmHpdfHfPa+svd5eL8c14rxLem5GL8dV3cnHphrRy/FUd6KXXqo78XrUS3UnepnvNdheqjvRy3x6me6FaXrRS0IveknoRS8JvegloRe9JPSil4Re9AIAAAAAAAAAANDdG/Iw7j1AMgEA\",\"encoding\":\"base64\",\"height\":140,\"id\":11,\"name\":\"Floor\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":140,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3da06EMBQGUHbIFmYfjnuZpbA0NSFRERwec0tvOedPMxMTL4R+lJZq1wEAAAAAAAAAAAAAQD7vZxcANKvvusfZNQBtki9AFPkCRJEvQBT5AkS5d93tq+3Hz/33948z6gHaZ1wDRJEvwF73sf3MkWGuvY9twTp+tZ7PIK9axidLddRSH7BdLf13bb5MxznGN7De0nPCq9ppf8yWL88+A8ui+8vMeOA2ft+d2S7N80zrm/6cdXVYr3S+tOoqxwlbRPeLmfFA6O8rZWZeZjipFKhW6ftuK/f5Vo4DIsmXfVo5DogkX/Zp9bkPtni2/lx63mDt+lG2/tpKbsIWWa/7bHVnqxdeIet1H1V31L6jrOcZjsh63UfVHbXvKOt5hiOyXvfyBepXy3W/dZ9T1Lzz0vk4um/B+3VcUS35og5oz8x9efjZlloHrqVf11IHXEGp/lZLv66lDrgC+QJEyZ4vtcwbA3/tXTfZOm8TtV/HeATaU8v7IvIF2lM6X/55r384UgdQn9L5YpwC13H07yzIF+CoV72P7zkImDLuAKLIFyCKfAGiyBcginwBosgXIIp8AaIsveeS7f8bAXkY1wBH2ZcIRDFOAaLIFyCKfAEAsnkzjwsAAAAAAAAAAADs9AFcAdSJQDIBAA==\",\"encoding\":\"base64\",\"height\":140,\"id\":27,\"name\":\"Railroad\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":false,\"width\":140,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":20,\"name\":\"Vehicles\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":21,\"name\":\"ObjectTiles\",\"objects\":[{\"gid\":101,\"height\":80,\"id\":1248,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4970,\"y\":7910},{\"gid\":99,\"height\":80,\"id\":1249,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5180,\"y\":8120},{\"gid\":100,\"height\":80,\"id\":1250,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4760,\"y\":8120},{\"gid\":98,\"height\":80,\"id\":1251,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4970,\"y\":8330},{\"gid\":74,\"height\":110,\"id\":1252,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4292,\"y\":8528},{\"gid\":74,\"height\":110,\"id\":1253,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4502,\"y\":8528},{\"gid\":74,\"height\":110,\"id\":1254,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5414,\"y\":8527},{\"gid\":74,\"height\":110,\"id\":1255,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5622,\"y\":8526},{\"gid\":36,\"height\":70,\"id\":1262,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5346,\"y\":8422},{\"gid\":36,\"height\":70,\"id\":1263,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5452,\"y\":8418},{\"gid\":36,\"height\":70,\"id\":1264,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5558,\"y\":8416},{\"gid\":36,\"height\":70,\"id\":1265,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5656,\"y\":8418},{\"gid\":36,\"height\":70,\"id\":1266,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5970,\"y\":8054},{\"gid\":36,\"height\":70,\"id\":1267,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5972,\"y\":8154},{\"gid\":36,\"height\":70,\"id\":1268,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5727,\"y\":7795},{\"gid\":36,\"height\":70,\"id\":1269,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5633,\"y\":7801},{\"gid\":36,\"height\":70,\"id\":1270,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5524,\"y\":7805},{\"gid\":36,\"height\":70,\"id\":1271,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5436,\"y\":7799},{\"gid\":36,\"height\":70,\"id\":1272,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4524,\"y\":7816},{\"gid\":36,\"height\":70,\"id\":1273,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4422,\"y\":7818},{\"gid\":36,\"height\":70,\"id\":1274,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4294,\"y\":7820},{\"gid\":36,\"height\":70,\"id\":1275,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4202,\"y\":7820},{\"gid\":36,\"height\":70,\"id\":1276,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":3970,\"y\":8024},{\"gid\":36,\"height\":70,\"id\":1277,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":3972,\"y\":8118},{\"gid\":36,\"height\":70,\"id\":1278,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4234,\"y\":8410},{\"gid\":36,\"height\":70,\"id\":1279,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4320,\"y\":8410},{\"gid\":36,\"height\":70,\"id\":1280,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4442,\"y\":8412},{\"gid\":36,\"height\":70,\"id\":1281,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4546,\"y\":8412},{\"gid\":86,\"height\":120,\"id\":1282,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5862,\"y\":8494},{\"gid\":86,\"height\":120,\"id\":1285,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4012,\"y\":8500},{\"gid\":37,\"height\":140,\"id\":1290,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3988,\"y\":8286},{\"gid\":37,\"height\":140,\"id\":1291,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3902,\"y\":7874},{\"gid\":37,\"height\":140,\"id\":1293,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5852,\"y\":8296},{\"gid\":13,\"height\":87,\"id\":1294,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6055,\"y\":8309},{\"gid\":13,\"height\":87,\"id\":1295,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6033,\"y\":8409},{\"gid\":86,\"height\":120,\"id\":1301,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3665,\"y\":7753},{\"gid\":86,\"height\":120,\"id\":1302,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3661,\"y\":7978},{\"gid\":86,\"height\":120,\"id\":1303,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6293,\"y\":8524},{\"gid\":106,\"height\":160,\"id\":1307,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4340,\"y\":8050},{\"gid\":106,\"height\":160,\"id\":1308,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5670,\"y\":8050},{\"gid\":26,\"height\":26,\"id\":1309,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3780,\"y\":8330},{\"gid\":71,\"height\":140,\"id\":1321,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5732,\"y\":5455},{\"gid\":71,\"height\":140,\"id\":1322,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6148,\"y\":5140},{\"gid\":71,\"height\":140,\"id\":1323,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3996,\"y\":3858},{\"gid\":71,\"height\":140,\"id\":1324,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3652,\"y\":4212},{\"gid\":106,\"height\":160,\"id\":1325,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5929,\"y\":4901},{\"gid\":106,\"height\":160,\"id\":1326,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5934,\"y\":4368},{\"gid\":106,\"height\":160,\"id\":1327,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4071,\"y\":4348},{\"gid\":106,\"height\":160,\"id\":1328,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4079,\"y\":4954},{\"gid\":102,\"height\":210,\"id\":1329,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5508,\"y\":3896},{\"gid\":102,\"height\":210,\"id\":1330,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4530,\"y\":5414},{\"gid\":106,\"height\":160,\"id\":1331,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5260,\"y\":5434},{\"gid\":106,\"height\":160,\"id\":1332,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4534,\"y\":3872},{\"gid\":76,\"height\":64,\"id\":1340,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5961,\"y\":5486},{\"gid\":76,\"height\":64,\"id\":1341,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5974,\"y\":3825},{\"gid\":76,\"height\":64,\"id\":1342,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3612,\"y\":3874},{\"gid\":76,\"height\":64,\"id\":1343,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3673,\"y\":5488},{\"gid\":76,\"height\":64,\"id\":1344,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3603,\"y\":5035},{\"gid\":76,\"height\":64,\"id\":1345,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4309,\"y\":3833},{\"gid\":76,\"height\":64,\"id\":1347,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6185,\"y\":4087},{\"gid\":101,\"height\":80,\"id\":1349,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3611,\"y\":5259},{\"gid\":71,\"height\":140,\"id\":1350,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4224,\"y\":5450},{\"gid\":71,\"height\":140,\"id\":1351,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5214,\"y\":3866},{\"gid\":37,\"height\":140,\"id\":1352,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4752,\"y\":4174},{\"gid\":37,\"height\":140,\"id\":1353,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5136,\"y\":5166},{\"gid\":101,\"height\":80,\"id\":1354,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6820,\"y\":4415},{\"gid\":101,\"height\":80,\"id\":1355,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6821,\"y\":4603},{\"gid\":71,\"height\":140,\"id\":1356,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6601,\"y\":4271},{\"gid\":71,\"height\":140,\"id\":1357,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6609,\"y\":4759},{\"gid\":106,\"height\":160,\"id\":1360,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3024,\"y\":4584},{\"gid\":71,\"height\":140,\"id\":1361,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3178,\"y\":4342},{\"gid\":71,\"height\":140,\"id\":1362,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3190,\"y\":4816},{\"gid\":129,\"height\":120,\"id\":1371,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":4163,\"y\":1984},{\"gid\":132,\"height\":95,\"id\":1372,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":83,\"x\":3961,\"y\":2086},{\"gid\":131,\"height\":80,\"id\":1373,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":3853,\"y\":1863},{\"gid\":36,\"height\":70,\"id\":1374,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4191,\"y\":1776},{\"gid\":129,\"height\":120,\"id\":1382,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":4643,\"y\":1995},{\"gid\":132,\"height\":95,\"id\":1383,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":83,\"x\":4469,\"y\":2086},{\"gid\":131,\"height\":80,\"id\":1384,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":4300,\"y\":1906},{\"gid\":36,\"height\":70,\"id\":1385,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4683,\"y\":1778},{\"gid\":13,\"height\":87,\"id\":1391,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":3915,\"y\":1275},{\"gid\":13,\"height\":87,\"id\":1392,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":4013,\"y\":1313},{\"gid\":86,\"height\":120,\"id\":1393,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4340,\"y\":1286},{\"gid\":37,\"height\":140,\"id\":1395,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5820,\"y\":1850},{\"gid\":37,\"height\":140,\"id\":1396,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5726,\"y\":2010},{\"gid\":13,\"height\":87,\"id\":1397,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":5555,\"y\":1269},{\"gid\":13,\"height\":87,\"id\":1398,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":5459,\"y\":1301},{\"gid\":114,\"height\":70,\"id\":1401,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3787.5,\"y\":1400},{\"gid\":26,\"height\":26,\"id\":1402,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4340,\"y\":2170},{\"gid\":26,\"height\":26,\"id\":1403,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3780,\"y\":2030},{\"gid\":86,\"height\":120,\"id\":1404,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5228,\"y\":1282},{\"gid\":114,\"height\":70,\"id\":1405,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4970,\"y\":2163},{\"gid\":114,\"height\":70,\"id\":1406,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5110.25,\"y\":2162.25},{\"gid\":106,\"height\":160,\"id\":1407,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5816,\"y\":1328},{\"gid\":32,\"height\":106,\"id\":1408,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":6814,\"y\":1659},{\"gid\":36,\"height\":70,\"id\":1409,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6912,\"y\":1659},{\"gid\":36,\"height\":70,\"id\":1410,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6702,\"y\":1619},{\"gid\":36,\"height\":70,\"id\":1411,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6707,\"y\":1726},{\"gid\":42,\"height\":150,\"id\":1412,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6820,\"y\":1389},{\"gid\":76,\"height\":64,\"id\":1413,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6416,\"y\":1268},{\"gid\":76,\"height\":64,\"id\":1414,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6263,\"y\":1267},{\"gid\":76,\"height\":64,\"id\":1415,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6996,\"y\":1965},{\"gid\":76,\"height\":64,\"id\":1416,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6879,\"y\":2097},{\"gid\":77,\"height\":80,\"id\":1419,\"name\":\"\",\"rotation\":62.4362643622479,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":6719,\"y\":1956},{\"gid\":37,\"height\":140,\"id\":1420,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6393,\"y\":1765},{\"gid\":37,\"height\":140,\"id\":1421,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6275,\"y\":1917},{\"gid\":13,\"height\":87,\"id\":1422,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6121,\"y\":1859},{\"gid\":13,\"height\":87,\"id\":1423,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6081,\"y\":1939},{\"gid\":13,\"height\":87,\"id\":1424,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6103,\"y\":1313},{\"gid\":26,\"height\":26,\"id\":1425,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4830,\"y\":1190},{\"gid\":26,\"height\":26,\"id\":1426,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6650,\"y\":2170},{\"gid\":26,\"height\":26,\"id\":1427,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6650,\"y\":1190},{\"gid\":76,\"height\":64,\"id\":1428,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6940,\"y\":1262},{\"gid\":76,\"height\":64,\"id\":1429,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5000,\"y\":1276},{\"gid\":76,\"height\":64,\"id\":1430,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4586,\"y\":1268},{\"gid\":76,\"height\":64,\"id\":1431,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4858,\"y\":2088},{\"gid\":9,\"height\":70,\"id\":1434,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6228,\"y\":2161},{\"gid\":10,\"height\":137,\"id\":1435,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":6387,\"y\":2286},{\"gid\":10,\"height\":137,\"id\":1436,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":6326,\"y\":2448},{\"gid\":13,\"height\":87,\"id\":1437,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6077,\"y\":2594},{\"gid\":13,\"height\":87,\"id\":1438,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6006,\"y\":2673},{\"gid\":13,\"height\":87,\"id\":1439,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6121,\"y\":2679},{\"gid\":42,\"height\":150,\"id\":1440,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6042,\"y\":2306},{\"gid\":86,\"height\":120,\"id\":1441,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6661,\"y\":2532},{\"gid\":86,\"height\":120,\"id\":1442,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5715,\"y\":2528},{\"gid\":26,\"height\":26,\"id\":1443,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6370,\"y\":2800},{\"gid\":77,\"height\":80,\"id\":1444,\"name\":\"\",\"rotation\":25.6492759150089,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":6404,\"y\":2603},{\"gid\":119,\"height\":328,\"id\":1446,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":195,\"x\":4675,\"y\":2526},{\"gid\":86,\"height\":120,\"id\":1454,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3950,\"y\":2236},{\"gid\":86,\"height\":120,\"id\":1455,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5715,\"y\":2332},{\"gid\":133,\"height\":70,\"id\":1457,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4156,\"y\":2204},{\"gid\":133,\"height\":70,\"id\":1458,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4574,\"y\":2202},{\"gid\":133,\"height\":70,\"id\":1459,\"name\":\"\",\"rotation\":213.430027952098,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3932,\"y\":2746},{\"gid\":28,\"height\":140,\"id\":1461,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3740,\"y\":2446},{\"gid\":28,\"height\":140,\"id\":1462,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5848,\"y\":2891},{\"gid\":133,\"height\":70,\"id\":1463,\"name\":\"\",\"rotation\":161.126772027901,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5757,\"y\":2736},{\"gid\":9,\"height\":70,\"id\":1468,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2722,\"y\":5950},{\"gid\":102,\"height\":210,\"id\":1472,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6608,\"y\":7760},{\"gid\":77,\"height\":80,\"id\":1473,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":6594,\"y\":7988},{\"gid\":77,\"height\":80,\"id\":1474,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":6600,\"y\":7562},{\"gid\":119,\"height\":328,\"id\":1475,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":195,\"x\":5851,\"y\":7348},{\"gid\":119,\"height\":328,\"id\":1476,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":195,\"x\":5522,\"y\":7344},{\"gid\":119,\"height\":328,\"id\":1477,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":195,\"x\":4484,\"y\":7351},{\"gid\":119,\"height\":328,\"id\":1478,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":195,\"x\":4129,\"y\":7351},{\"gid\":86,\"height\":120,\"id\":1480,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6152,\"y\":7546},{\"gid\":86,\"height\":120,\"id\":1481,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3922,\"y\":7535},{\"gid\":28,\"height\":140,\"id\":1482,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6144,\"y\":7274},{\"gid\":28,\"height\":140,\"id\":1483,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3860,\"y\":7360},{\"gid\":9,\"height\":70,\"id\":1484,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2110,\"y\":6160.66666666667},{\"gid\":10,\"height\":137,\"id\":1485,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2227,\"y\":5933},{\"gid\":35,\"height\":120,\"id\":1486,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2581,\"y\":6409},{\"gid\":50,\"height\":90,\"id\":1487,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2310,\"y\":6424},{\"gid\":13,\"height\":87,\"id\":1490,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2397,\"y\":5904},{\"gid\":9,\"height\":70,\"id\":1491,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2160,\"y\":6720},{\"gid\":10,\"height\":137,\"id\":1492,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2343,\"y\":6597},{\"gid\":13,\"height\":87,\"id\":1493,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2653,\"y\":6581},{\"gid\":13,\"height\":87,\"id\":1494,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2566,\"y\":6614},{\"gid\":13,\"height\":87,\"id\":1495,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2643,\"y\":6659},{\"gid\":25,\"height\":100,\"id\":1496,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":2591,\"y\":6899},{\"gid\":25,\"height\":100,\"id\":1497,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":2587,\"y\":6777},{\"gid\":65,\"height\":82,\"id\":1498,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2388,\"y\":6875},{\"gid\":65,\"height\":82,\"id\":1499,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2299,\"y\":6912},{\"gid\":65,\"height\":82,\"id\":1500,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2247,\"y\":6841},{\"gid\":90,\"height\":120,\"id\":1501,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":1995,\"y\":5897},{\"gid\":90,\"height\":120,\"id\":1502,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":1543,\"y\":5896},{\"gid\":90,\"height\":120,\"id\":1503,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":1420,\"y\":6792},{\"gid\":90,\"height\":120,\"id\":1504,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":1415,\"y\":6263},{\"gid\":86,\"height\":120,\"id\":1505,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":1448,\"y\":6528},{\"gid\":13,\"height\":87,\"id\":1507,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2089,\"y\":6882},{\"gid\":13,\"height\":87,\"id\":1508,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2018,\"y\":6825},{\"gid\":13,\"height\":87,\"id\":1522,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":9193,\"y\":6657},{\"gid\":13,\"height\":87,\"id\":1523,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":9113,\"y\":6705},{\"gid\":9,\"height\":70,\"id\":1542,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8681,\"y\":6848},{\"gid\":74,\"height\":110,\"id\":1544,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7364,\"y\":6654},{\"gid\":36,\"height\":70,\"id\":1545,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8814,\"y\":6598},{\"gid\":36,\"height\":70,\"id\":1546,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8818,\"y\":6702},{\"gid\":36,\"height\":70,\"id\":1547,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7492,\"y\":6606},{\"gid\":36,\"height\":70,\"id\":1548,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7486,\"y\":6698},{\"gid\":26,\"height\":26,\"id\":1549,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9030,\"y\":6440},{\"gid\":26,\"height\":26,\"id\":1550,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7700,\"y\":6860},{\"gid\":26,\"height\":26,\"id\":1551,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7420,\"y\":5810},{\"gid\":9,\"height\":70,\"id\":1552,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8391.33333333333,\"y\":3850.33333333333},{\"gid\":9,\"height\":70,\"id\":1553,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7979.5,\"y\":3509},{\"gid\":13,\"height\":87,\"id\":1554,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":8279,\"y\":3595},{\"gid\":13,\"height\":87,\"id\":1555,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":8174,\"y\":3630},{\"gid\":37,\"height\":140,\"id\":1559,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7837,\"y\":3987},{\"gid\":37,\"height\":140,\"id\":1560,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7679,\"y\":4084},{\"gid\":13,\"height\":87,\"id\":1561,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":8263,\"y\":3702},{\"gid\":33,\"height\":80,\"id\":1562,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":7797,\"y\":3581},{\"gid\":33,\"height\":80,\"id\":1563,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":7673,\"y\":3580},{\"gid\":39,\"height\":120,\"id\":1564,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8172,\"y\":4114},{\"gid\":39,\"height\":120,\"id\":1565,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8059,\"y\":4116},{\"gid\":40,\"height\":80,\"id\":1566,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8325,\"y\":3989},{\"gid\":66,\"height\":140,\"id\":1570,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8848,\"y\":3622},{\"gid\":66,\"height\":140,\"id\":1571,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8774,\"y\":3201},{\"gid\":66,\"height\":140,\"id\":1572,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8464,\"y\":3005},{\"gid\":66,\"height\":140,\"id\":1573,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7756,\"y\":3377},{\"gid\":66,\"height\":140,\"id\":1574,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7964,\"y\":2989.66666666667},{\"gid\":66,\"height\":140,\"id\":1575,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8189,\"y\":3260},{\"gid\":68,\"height\":70,\"id\":1582,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8705,\"y\":3625},{\"gid\":68,\"height\":70,\"id\":1583,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8967,\"y\":3623},{\"gid\":68,\"height\":70,\"id\":1584,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8628,\"y\":3204},{\"gid\":68,\"height\":70,\"id\":1585,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8922,\"y\":3197},{\"gid\":68,\"height\":70,\"id\":1586,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8595,\"y\":3000},{\"gid\":68,\"height\":70,\"id\":1587,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8324,\"y\":3001},{\"gid\":68,\"height\":70,\"id\":1588,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8334,\"y\":3251},{\"gid\":68,\"height\":70,\"id\":1589,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8194,\"y\":3129},{\"gid\":68,\"height\":70,\"id\":1590,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8186,\"y\":3385},{\"gid\":68,\"height\":70,\"id\":1591,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8058,\"y\":3249},{\"gid\":68,\"height\":70,\"id\":1592,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7965.33333333333,\"y\":2877.33333333333},{\"gid\":68,\"height\":70,\"id\":1593,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8091,\"y\":3001},{\"gid\":68,\"height\":70,\"id\":1594,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7887,\"y\":3376},{\"gid\":68,\"height\":70,\"id\":1595,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7641,\"y\":3379},{\"gid\":62,\"height\":140,\"id\":1596,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":7695,\"y\":3772},{\"gid\":9,\"height\":70,\"id\":1597,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8750,\"y\":4192},{\"gid\":42,\"height\":150,\"id\":1598,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":8958,\"y\":3412},{\"gid\":76,\"height\":64,\"id\":1599,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8976,\"y\":4132},{\"gid\":76,\"height\":64,\"id\":1600,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8512,\"y\":4128},{\"gid\":76,\"height\":64,\"id\":1601,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8080,\"y\":2880},{\"gid\":9,\"height\":70,\"id\":1602,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7569,\"y\":3080},{\"gid\":9,\"height\":70,\"id\":1603,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8679.5,\"y\":2808.5},{\"gid\":41,\"height\":95,\"id\":1604,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8955,\"y\":2107},{\"gid\":41,\"height\":95,\"id\":1605,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8703,\"y\":2118},{\"gid\":9,\"height\":70,\"id\":1607,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8470,\"y\":2371.66666666667},{\"gid\":9,\"height\":70,\"id\":1608,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8749.66666666667,\"y\":2372.66666666667},{\"gid\":40,\"height\":80,\"id\":1609,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8891,\"y\":2252},{\"gid\":40,\"height\":80,\"id\":1610,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8612,\"y\":2260},{\"gid\":40,\"height\":80,\"id\":1611,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8335,\"y\":2263},{\"gid\":130,\"height\":160,\"id\":1612,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":8950,\"y\":2691},{\"gid\":40,\"height\":80,\"id\":1613,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8324,\"y\":2626},{\"gid\":40,\"height\":80,\"id\":1614,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8324,\"y\":2697},{\"gid\":26,\"height\":26,\"id\":1615,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9100,\"y\":3010},{\"gid\":26,\"height\":26,\"id\":1616,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9100,\"y\":3920},{\"gid\":26,\"height\":26,\"id\":1618,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7770,\"y\":2800},{\"gid\":26,\"height\":26,\"id\":1619,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9100,\"y\":2450},{\"gid\":117,\"height\":331,\"id\":1621,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":8366,\"y\":4456},{\"gid\":117,\"height\":331,\"id\":1622,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":8047,\"y\":4476},{\"gid\":26,\"height\":26,\"id\":1623,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2380,\"y\":7000},{\"gid\":121,\"height\":120,\"id\":1627,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":2623,\"y\":2052},{\"gid\":121,\"height\":120,\"id\":1628,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":879,\"y\":2068},{\"gid\":39,\"height\":120,\"id\":1630,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":1632,\"y\":2187},{\"gid\":39,\"height\":120,\"id\":1631,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":2431,\"y\":2180},{\"gid\":62,\"height\":140,\"id\":1632,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":1706,\"y\":2011},{\"gid\":58,\"height\":105,\"id\":1635,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":280,\"x\":1404,\"y\":1971},{\"gid\":42,\"height\":150,\"id\":1636,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":1108,\"y\":2145},{\"gid\":62,\"height\":140,\"id\":1637,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":2063,\"y\":2015},{\"gid\":26,\"height\":26,\"id\":1638,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2310,\"y\":1890},{\"gid\":13,\"height\":87,\"id\":1639,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2511,\"y\":2417},{\"gid\":13,\"height\":87,\"id\":1640,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2393,\"y\":2433},{\"gid\":13,\"height\":87,\"id\":1641,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2471,\"y\":2531},{\"gid\":13,\"height\":87,\"id\":1642,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2271,\"y\":2665},{\"gid\":13,\"height\":87,\"id\":1643,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2155,\"y\":2681},{\"gid\":13,\"height\":87,\"id\":1644,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":2235,\"y\":2779},{\"gid\":10,\"height\":137,\"id\":1648,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2315,\"y\":3073},{\"gid\":10,\"height\":137,\"id\":1649,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2141,\"y\":3071},{\"gid\":10,\"height\":137,\"id\":1650,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2259,\"y\":3239},{\"gid\":37,\"height\":140,\"id\":1651,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1242,\"y\":2426},{\"gid\":37,\"height\":140,\"id\":1652,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1114,\"y\":2614},{\"gid\":37,\"height\":140,\"id\":1653,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":990,\"y\":2424},{\"gid\":65,\"height\":82,\"id\":1654,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1549,\"y\":2729},{\"gid\":65,\"height\":82,\"id\":1664,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1945,\"y\":2793},{\"gid\":65,\"height\":82,\"id\":1655,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1451,\"y\":2805},{\"gid\":65,\"height\":82,\"id\":1663,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1871,\"y\":2871},{\"gid\":65,\"height\":82,\"id\":1656,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1569,\"y\":2845},{\"gid\":65,\"height\":82,\"id\":1662,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1975,\"y\":2903},{\"gid\":62,\"height\":140,\"id\":1658,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":1395,\"y\":3003},{\"gid\":62,\"height\":140,\"id\":1659,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":1050,\"y\":3010},{\"gid\":62,\"height\":140,\"id\":1660,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":1400,\"y\":3290},{\"gid\":62,\"height\":140,\"id\":1661,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":164,\"x\":1050,\"y\":3290},{\"gid\":25,\"height\":100,\"id\":1667,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":1838,\"y\":3132},{\"gid\":25,\"height\":100,\"id\":1668,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":1712,\"y\":3128},{\"gid\":9,\"height\":70,\"id\":1669,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2521,\"y\":3491},{\"gid\":26,\"height\":26,\"id\":1670,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1680,\"y\":3500},{\"gid\":26,\"height\":26,\"id\":1671,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":980,\"y\":3500},{\"gid\":26,\"height\":26,\"id\":1672,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2730,\"y\":3220},{\"gid\":26,\"height\":26,\"id\":1673,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2730,\"y\":2590},{\"gid\":26,\"height\":26,\"id\":1674,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":770,\"y\":2870},{\"gid\":26,\"height\":26,\"id\":1675,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1050,\"y\":1890},{\"gid\":22,\"height\":270,\"id\":1737,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3087,\"y\":475},{\"gid\":22,\"height\":270,\"id\":1739,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2661,\"y\":500},{\"gid\":22,\"height\":270,\"id\":1740,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2245,\"y\":197},{\"gid\":22,\"height\":270,\"id\":1741,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2106,\"y\":591},{\"gid\":22,\"height\":270,\"id\":1742,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1591,\"y\":276},{\"gid\":22,\"height\":270,\"id\":1743,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1373,\"y\":742},{\"gid\":22,\"height\":270,\"id\":1744,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":952,\"y\":267},{\"gid\":22,\"height\":270,\"id\":1745,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":645,\"y\":773},{\"gid\":22,\"height\":270,\"id\":1746,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":248,\"y\":233},{\"gid\":22,\"height\":270,\"id\":1747,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":340,\"y\":1339},{\"gid\":22,\"height\":270,\"id\":1748,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":882,\"y\":1336},{\"gid\":22,\"height\":270,\"id\":1749,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1361,\"y\":1261},{\"gid\":22,\"height\":270,\"id\":1750,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2021,\"y\":1115},{\"gid\":22,\"height\":270,\"id\":1751,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2989,\"y\":1293},{\"gid\":22,\"height\":270,\"id\":1752,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2412,\"y\":848},{\"gid\":22,\"height\":270,\"id\":1753,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2852,\"y\":160},{\"gid\":22,\"height\":270,\"id\":1755,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3242,\"y\":958},{\"gid\":22,\"height\":270,\"id\":1757,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4119,\"y\":618},{\"gid\":22,\"height\":270,\"id\":1758,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3608,\"y\":564},{\"gid\":22,\"height\":270,\"id\":2680,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3408,\"y\":218},{\"gid\":22,\"height\":270,\"id\":1762,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4473,\"y\":1027},{\"gid\":22,\"height\":270,\"id\":1763,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4029,\"y\":236},{\"gid\":22,\"height\":270,\"id\":1764,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4909,\"y\":697},{\"gid\":22,\"height\":270,\"id\":1766,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4528,\"y\":201},{\"gid\":22,\"height\":270,\"id\":1767,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5219,\"y\":301},{\"gid\":22,\"height\":270,\"id\":1778,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5473,\"y\":989},{\"gid\":22,\"height\":270,\"id\":1779,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5858,\"y\":243},{\"gid\":22,\"height\":270,\"id\":1781,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6436,\"y\":911},{\"gid\":22,\"height\":270,\"id\":1782,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5922,\"y\":696},{\"gid\":22,\"height\":270,\"id\":1786,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6616,\"y\":546},{\"gid\":22,\"height\":270,\"id\":1787,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7512,\"y\":539},{\"gid\":22,\"height\":270,\"id\":1789,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7583,\"y\":1155},{\"gid\":22,\"height\":270,\"id\":1791,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9454,\"y\":105},{\"gid\":22,\"height\":270,\"id\":1797,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7093,\"y\":863},{\"gid\":22,\"height\":270,\"id\":1801,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8680,\"y\":1818},{\"gid\":22,\"height\":270,\"id\":1817,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9272,\"y\":3089},{\"gid\":22,\"height\":270,\"id\":2589,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9592,\"y\":2445},{\"gid\":22,\"height\":270,\"id\":1825,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9245,\"y\":6984},{\"gid\":22,\"height\":270,\"id\":1826,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9565,\"y\":4888},{\"gid\":22,\"height\":270,\"id\":1828,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9575,\"y\":7422},{\"gid\":22,\"height\":270,\"id\":1841,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8239,\"y\":8985},{\"gid\":22,\"height\":270,\"id\":1849,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7427,\"y\":9612},{\"gid\":22,\"height\":270,\"id\":1971,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2533,\"y\":7187},{\"gid\":30,\"height\":87,\"id\":1976,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1181,\"y\":7459},{\"gid\":22,\"height\":270,\"id\":1936,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":188,\"y\":4644},{\"gid\":22,\"height\":270,\"id\":1937,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":214,\"y\":5336},{\"gid\":22,\"height\":270,\"id\":1954,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":324,\"y\":6328},{\"gid\":22,\"height\":270,\"id\":1955,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1046,\"y\":5880},{\"gid\":65,\"height\":82,\"id\":1512,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1463,\"y\":6025},{\"gid\":65,\"height\":82,\"id\":1513,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1436,\"y\":6103},{\"gid\":22,\"height\":270,\"id\":1932,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":228,\"y\":2999},{\"gid\":22,\"height\":270,\"id\":1933,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":532,\"y\":3355},{\"gid\":22,\"height\":270,\"id\":1934,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":177,\"y\":3716},{\"gid\":22,\"height\":270,\"id\":1935,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":420,\"y\":4124},{\"gid\":31,\"height\":142,\"id\":2015,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":668,\"y\":3647},{\"gid\":22,\"height\":270,\"id\":1929,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":525,\"y\":1874},{\"gid\":22,\"height\":270,\"id\":1930,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":172,\"y\":2272},{\"gid\":22,\"height\":270,\"id\":1931,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":564,\"y\":2524},{\"gid\":30,\"height\":87,\"id\":1979,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1073,\"y\":1182},{\"gid\":22,\"height\":270,\"id\":1987,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1685,\"y\":1733},{\"gid\":22,\"height\":270,\"id\":2002,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2838,\"y\":931},{\"gid\":31,\"height\":142,\"id\":2014,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":3716,\"y\":2975},{\"gid\":22,\"height\":270,\"id\":2022,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2925,\"y\":6454},{\"gid\":22,\"height\":270,\"id\":1992,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7100,\"y\":6593},{\"gid\":22,\"height\":270,\"id\":2037,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9454,\"y\":6228},{\"gid\":22,\"height\":270,\"id\":2586,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9332,\"y\":5616},{\"gid\":22,\"height\":270,\"id\":2038,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9196,\"y\":4405},{\"gid\":22,\"height\":270,\"id\":2588,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9614,\"y\":3709},{\"gid\":118,\"height\":359,\"id\":2056,\"name\":\"\",\"rotation\":338.165356548698,\"type\":\"\",\"visible\":true,\"width\":198,\"x\":4553,\"y\":5991},{\"gid\":118,\"height\":359,\"id\":2057,\"name\":\"\",\"rotation\":25.2073642605928,\"type\":\"\",\"visible\":true,\"width\":198,\"x\":5418,\"y\":6012},{\"gid\":37,\"height\":140,\"id\":2058,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5844,\"y\":5762},{\"gid\":37,\"height\":140,\"id\":2059,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5750,\"y\":5950},{\"gid\":37,\"height\":140,\"id\":2060,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4224,\"y\":5752},{\"gid\":37,\"height\":140,\"id\":2061,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4133,\"y\":5930},{\"gid\":67,\"height\":140,\"id\":2062,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5920,\"y\":6906},{\"gid\":67,\"height\":140,\"id\":2063,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6636,\"y\":5394},{\"gid\":67,\"height\":140,\"id\":2067,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2652,\"y\":3921},{\"gid\":67,\"height\":140,\"id\":2068,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2972,\"y\":5897},{\"gid\":67,\"height\":140,\"id\":2070,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":830,\"y\":6321},{\"gid\":31,\"height\":142,\"id\":2107,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6881,\"y\":5775},{\"gid\":31,\"height\":142,\"id\":2108,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6946,\"y\":6118},{\"gid\":31,\"height\":142,\"id\":2109,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6716,\"y\":6359},{\"gid\":31,\"height\":142,\"id\":2112,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6634,\"y\":6033},{\"gid\":22,\"height\":270,\"id\":2115,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2368,\"y\":3793},{\"gid\":22,\"height\":270,\"id\":2117,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1058,\"y\":3739},{\"gid\":117,\"height\":331,\"id\":2124,\"name\":\"\",\"rotation\":301.351047447164,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":5512,\"y\":3482},{\"gid\":117,\"height\":331,\"id\":2125,\"name\":\"\",\"rotation\":63.6090183208568,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":4485,\"y\":3498},{\"gid\":64,\"height\":270,\"id\":2126,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":512,\"y\":4521},{\"gid\":64,\"height\":270,\"id\":2127,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":648,\"y\":5285},{\"gid\":64,\"height\":270,\"id\":2128,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1215,\"y\":5545},{\"gid\":64,\"height\":270,\"id\":2129,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1921,\"y\":5233},{\"gid\":64,\"height\":270,\"id\":2130,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2030,\"y\":4648},{\"gid\":64,\"height\":270,\"id\":2131,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1921,\"y\":4021},{\"gid\":64,\"height\":270,\"id\":2132,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1303,\"y\":3915},{\"gid\":31,\"height\":142,\"id\":2133,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1597,\"y\":4415},{\"gid\":31,\"height\":142,\"id\":2134,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1133,\"y\":4970},{\"gid\":31,\"height\":142,\"id\":2135,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1245,\"y\":4603},{\"gid\":86,\"height\":120,\"id\":2152,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3278,\"y\":5429},{\"gid\":86,\"height\":120,\"id\":2153,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3278,\"y\":5199},{\"gid\":86,\"height\":120,\"id\":2154,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3686,\"y\":3590},{\"gid\":86,\"height\":120,\"id\":2155,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":3910,\"y\":3596},{\"gid\":86,\"height\":120,\"id\":2156,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5936,\"y\":3585},{\"gid\":86,\"height\":120,\"id\":2157,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7000,\"y\":4500},{\"gid\":86,\"height\":120,\"id\":2158,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6160,\"y\":5753},{\"gid\":86,\"height\":120,\"id\":2159,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7188,\"y\":6056},{\"gid\":86,\"height\":120,\"id\":2160,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":9148,\"y\":6016},{\"gid\":86,\"height\":120,\"id\":2161,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8924,\"y\":2900},{\"gid\":86,\"height\":120,\"id\":2162,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6084,\"y\":2896},{\"gid\":42,\"height\":150,\"id\":2163,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":1990,\"y\":3650},{\"gid\":42,\"height\":150,\"id\":2164,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":1844,\"y\":3746},{\"gid\":118,\"height\":359,\"id\":2165,\"name\":\"\",\"rotation\":138.860943736534,\"type\":\"\",\"visible\":true,\"width\":198,\"x\":7072,\"y\":7893},{\"gid\":30,\"height\":87,\"id\":2166,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2463.93939393939,\"y\":5283.87878787879},{\"gid\":30,\"height\":87,\"id\":2167,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2235,\"y\":5307},{\"gid\":30,\"height\":87,\"id\":2171,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2603.30303030303,\"y\":5442.81818181818},{\"gid\":22,\"height\":270,\"id\":2174,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7843,\"y\":9351},{\"gid\":22,\"height\":270,\"id\":2179,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7300,\"y\":9138},{\"gid\":22,\"height\":270,\"id\":2478,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7300,\"y\":9138},{\"gid\":117,\"height\":331,\"id\":2195,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":2704,\"y\":4645},{\"gid\":22,\"height\":270,\"id\":2198,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8008,\"y\":248},{\"gid\":22,\"height\":270,\"id\":2201,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8857,\"y\":156},{\"gid\":86,\"height\":120,\"id\":2202,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":9140,\"y\":767},{\"gid\":86,\"height\":120,\"id\":2203,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8790,\"y\":760},{\"gid\":86,\"height\":120,\"id\":2204,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8449,\"y\":756},{\"gid\":42,\"height\":150,\"id\":2207,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":9248,\"y\":1268},{\"gid\":42,\"height\":150,\"id\":2208,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":9123,\"y\":1463},{\"gid\":37,\"height\":140,\"id\":2209,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8101,\"y\":595},{\"gid\":10,\"height\":137,\"id\":2211,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":9495,\"y\":788},{\"gid\":10,\"height\":137,\"id\":2212,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8157,\"y\":1138},{\"gid\":10,\"height\":137,\"id\":2213,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8403,\"y\":2471},{\"gid\":22,\"height\":270,\"id\":2230,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3136,\"y\":9364},{\"gid\":22,\"height\":270,\"id\":2233,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3507,\"y\":8458},{\"gid\":117,\"height\":331,\"id\":2234,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":2144,\"y\":1556},{\"gid\":86,\"height\":120,\"id\":2235,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4130,\"y\":1077},{\"gid\":86,\"height\":120,\"id\":2236,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7122,\"y\":1378},{\"gid\":65,\"height\":82,\"id\":2238,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":5916,\"y\":2084},{\"gid\":101,\"height\":80,\"id\":2239,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6448,\"y\":7548},{\"gid\":101,\"height\":80,\"id\":2240,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6456,\"y\":7992},{\"gid\":86,\"height\":120,\"id\":2244,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":9236,\"y\":3511},{\"gid\":86,\"height\":120,\"id\":2245,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8966,\"y\":4292},{\"gid\":86,\"height\":120,\"id\":2246,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7703,\"y\":4282},{\"gid\":86,\"height\":120,\"id\":2247,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5686,\"y\":7542},{\"gid\":86,\"height\":120,\"id\":2248,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":2020,\"y\":6384},{\"gid\":31,\"height\":142,\"id\":2241,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1489,\"y\":4833},{\"gid\":37,\"height\":140,\"id\":2283,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6417,\"y\":8233},{\"gid\":37,\"height\":140,\"id\":2281,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8083,\"y\":2650},{\"gid\":37,\"height\":140,\"id\":2280,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3550,\"y\":1792},{\"gid\":37,\"height\":140,\"id\":2279,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3633,\"y\":1642},{\"gid\":30,\"height\":87,\"id\":1978,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1676,\"y\":897},{\"gid\":22,\"height\":270,\"id\":2285,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":860,\"y\":7828},{\"gid\":22,\"height\":270,\"id\":2291,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1156,\"y\":8476},{\"gid\":22,\"height\":270,\"id\":2292,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":402,\"y\":8085},{\"gid\":22,\"height\":270,\"id\":2305,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1437,\"y\":9115},{\"gid\":22,\"height\":270,\"id\":2306,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1500,\"y\":9579},{\"gid\":22,\"height\":270,\"id\":2309,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2089,\"y\":9572},{\"gid\":22,\"height\":270,\"id\":2314,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2559,\"y\":9348},{\"gid\":22,\"height\":270,\"id\":2315,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3142,\"y\":8805},{\"gid\":22,\"height\":270,\"id\":2317,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3576,\"y\":9072},{\"gid\":22,\"height\":270,\"id\":2318,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4092,\"y\":9120},{\"gid\":22,\"height\":270,\"id\":2319,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3772,\"y\":9612},{\"gid\":22,\"height\":270,\"id\":2320,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4664,\"y\":9208},{\"gid\":22,\"height\":270,\"id\":2321,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4484,\"y\":8776},{\"gid\":22,\"height\":270,\"id\":2322,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4324,\"y\":9536},{\"gid\":22,\"height\":270,\"id\":2323,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2904,\"y\":9684},{\"gid\":22,\"height\":270,\"id\":2324,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5229,\"y\":9233},{\"gid\":22,\"height\":270,\"id\":2325,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5116,\"y\":8848},{\"gid\":22,\"height\":270,\"id\":2326,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4992,\"y\":9612},{\"gid\":22,\"height\":270,\"id\":2331,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6245,\"y\":9196},{\"gid\":22,\"height\":270,\"id\":2332,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6580,\"y\":8692},{\"gid\":22,\"height\":270,\"id\":2333,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6798,\"y\":9599},{\"gid\":22,\"height\":270,\"id\":2334,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6805,\"y\":9148},{\"gid\":22,\"height\":270,\"id\":2336,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6934,\"y\":8319},{\"gid\":22,\"height\":270,\"id\":2356,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9254,\"y\":7975},{\"gid\":22,\"height\":270,\"id\":2361,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7312,\"y\":1600},{\"gid\":31,\"height\":142,\"id\":2364,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7904,\"y\":1244},{\"gid\":31,\"height\":142,\"id\":2365,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6843,\"y\":192},{\"gid\":31,\"height\":142,\"id\":2366,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":3829,\"y\":968},{\"gid\":31,\"height\":142,\"id\":2367,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":232,\"y\":756},{\"gid\":31,\"height\":142,\"id\":2368,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":784,\"y\":8144},{\"gid\":31,\"height\":142,\"id\":2371,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6606,\"y\":7295},{\"gid\":30,\"height\":87,\"id\":2375,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6589,\"y\":2309},{\"gid\":117,\"height\":331,\"id\":1511,\"name\":\"\",\"rotation\":336.534164893497,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":1749,\"y\":6438},{\"gid\":65,\"height\":82,\"id\":1514,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2080,\"y\":6557},{\"gid\":78,\"height\":120,\"id\":2427,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7609,\"y\":7741},{\"gid\":132,\"height\":95,\"id\":2428,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":83,\"x\":7698,\"y\":7959},{\"gid\":131,\"height\":80,\"id\":2429,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7782,\"y\":7963},{\"gid\":68,\"height\":70,\"id\":2430,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7762,\"y\":7662},{\"gid\":9,\"height\":70,\"id\":2431,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7948,\"y\":7770},{\"gid\":9,\"height\":70,\"id\":2434,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8364,\"y\":7770},{\"gid\":78,\"height\":120,\"id\":2435,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8686,\"y\":7874},{\"gid\":132,\"height\":95,\"id\":2436,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":83,\"x\":8581,\"y\":7651},{\"gid\":131,\"height\":80,\"id\":2437,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8498,\"y\":7638},{\"gid\":68,\"height\":70,\"id\":2438,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8548,\"y\":7946},{\"gid\":67,\"height\":140,\"id\":2439,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8162,\"y\":7786},{\"gid\":31,\"height\":142,\"id\":2454,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8440,\"y\":8264},{\"gid\":31,\"height\":142,\"id\":2455,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7774,\"y\":7382},{\"gid\":30,\"height\":87,\"id\":2456,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7553,\"y\":7477},{\"gid\":30,\"height\":87,\"id\":2457,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7397,\"y\":7723},{\"gid\":30,\"height\":87,\"id\":2458,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8711,\"y\":8193},{\"gid\":30,\"height\":87,\"id\":2459,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8903,\"y\":7955},{\"gid\":30,\"height\":87,\"id\":2460,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8737,\"y\":7459},{\"gid\":30,\"height\":87,\"id\":2461,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7723,\"y\":8137},{\"gid\":22,\"height\":270,\"id\":2462,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7980,\"y\":8390},{\"gid\":22,\"height\":270,\"id\":2463,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8416,\"y\":7342},{\"gid\":22,\"height\":270,\"id\":2477,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7774,\"y\":8895},{\"gid\":31,\"height\":142,\"id\":2480,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7493,\"y\":8497},{\"gid\":31,\"height\":142,\"id\":2484,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8876,\"y\":7136},{\"gid\":59,\"height\":114,\"id\":2489,\"name\":\"\",\"rotation\":148.598358019037,\"type\":\"\",\"visible\":true,\"width\":174,\"x\":554,\"y\":6816},{\"gid\":59,\"height\":114,\"id\":2490,\"name\":\"\",\"rotation\":301.494844668793,\"type\":\"\",\"visible\":true,\"width\":174,\"x\":709,\"y\":6868},{\"gid\":70,\"height\":70,\"id\":2491,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":919,\"y\":7200},{\"gid\":70,\"height\":70,\"id\":2492,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":614,\"y\":7201},{\"gid\":60,\"height\":150,\"id\":2493,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":350,\"x\":986,\"y\":7017},{\"gid\":30,\"height\":87,\"id\":2494,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":536,\"y\":7033},{\"gid\":29,\"height\":71,\"id\":2495,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1449,\"y\":7114},{\"gid\":29,\"height\":71,\"id\":2496,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1309,\"y\":7181},{\"gid\":29,\"height\":71,\"id\":2497,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2065,\"y\":7116},{\"gid\":29,\"height\":71,\"id\":2498,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2201,\"y\":7185},{\"gid\":22,\"height\":270,\"id\":2499,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":191,\"y\":7603},{\"gid\":22,\"height\":270,\"id\":2500,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":173,\"y\":6894},{\"gid\":67,\"height\":140,\"id\":2504,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":555,\"y\":7691},{\"gid\":22,\"height\":270,\"id\":2533,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9328,\"y\":8604},{\"gid\":22,\"height\":270,\"id\":2534,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9512,\"y\":9216},{\"gid\":22,\"height\":270,\"id\":2535,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8596,\"y\":9340},{\"gid\":22,\"height\":270,\"id\":2536,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8212,\"y\":9668},{\"gid\":22,\"height\":270,\"id\":2537,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9020,\"y\":8968},{\"gid\":22,\"height\":270,\"id\":2543,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9080,\"y\":9620},{\"gid\":121,\"height\":120,\"id\":2590,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8542,\"y\":3442},{\"gid\":29,\"height\":71,\"id\":2593,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7849,\"y\":5461},{\"gid\":29,\"height\":71,\"id\":2666,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7671,\"y\":5556},{\"gid\":29,\"height\":71,\"id\":2595,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7962,\"y\":4922},{\"gid\":29,\"height\":71,\"id\":2596,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7784,\"y\":5005},{\"gid\":29,\"height\":71,\"id\":2597,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8705,\"y\":4899},{\"gid\":29,\"height\":71,\"id\":2598,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8849,\"y\":4959},{\"gid\":29,\"height\":71,\"id\":2599,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8774,\"y\":5425},{\"gid\":29,\"height\":71,\"id\":2667,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8898,\"y\":5525},{\"gid\":90,\"height\":120,\"id\":2601,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6561,\"y\":8218},{\"gid\":9,\"height\":70,\"id\":2602,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1826,\"y\":8600},{\"gid\":25,\"height\":100,\"id\":2603,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":1661,\"y\":8267},{\"gid\":24,\"height\":40,\"id\":2605,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":1656,\"y\":8046},{\"gid\":76,\"height\":64,\"id\":2606,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1663,\"y\":8540},{\"gid\":72,\"height\":70,\"id\":2608,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2094,\"y\":8416},{\"gid\":32,\"height\":106,\"id\":2609,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":2089,\"y\":8515},{\"gid\":26,\"height\":26,\"id\":2615,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1960,\"y\":7980},{\"gid\":118,\"height\":359,\"id\":2617,\"name\":\"\",\"rotation\":66.4632660251532,\"type\":\"\",\"visible\":true,\"width\":198,\"x\":8657,\"y\":8669},{\"gid\":30,\"height\":87,\"id\":2620,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2211,\"y\":8765},{\"gid\":31,\"height\":142,\"id\":2621,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1436,\"y\":8760},{\"gid\":22,\"height\":270,\"id\":2628,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":112,\"y\":8509},{\"gid\":22,\"height\":270,\"id\":2627,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":185,\"y\":9612},{\"gid\":121,\"height\":120,\"id\":2635,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":4352,\"y\":4124},{\"gid\":36,\"height\":70,\"id\":2638,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8844,\"y\":6028},{\"gid\":36,\"height\":70,\"id\":2639,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8832,\"y\":5936},{\"gid\":36,\"height\":70,\"id\":2640,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7468,\"y\":5968},{\"gid\":36,\"height\":70,\"id\":2641,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7470,\"y\":6074},{\"gid\":73,\"height\":70,\"id\":2643,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":350,\"x\":1984,\"y\":2446},{\"gid\":73,\"height\":70,\"id\":2644,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":350,\"x\":1608,\"y\":2448},{\"gid\":36,\"height\":70,\"id\":2645,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2078,\"y\":2396},{\"gid\":36,\"height\":70,\"id\":2646,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":1706,\"y\":2392},{\"gid\":39,\"height\":120,\"id\":2647,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":1526,\"y\":2188},{\"gid\":61,\"height\":70,\"id\":2648,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2124,\"y\":3404},{\"gid\":61,\"height\":70,\"id\":2649,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1964,\"y\":3406},{\"gid\":61,\"height\":70,\"id\":2650,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":868,\"y\":2712},{\"gid\":61,\"height\":70,\"id\":2651,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":844,\"y\":2566},{\"gid\":61,\"height\":70,\"id\":2652,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2034,\"y\":3310},{\"gid\":9,\"height\":70,\"id\":2654,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9447,\"y\":2018},{\"gid\":41,\"height\":95,\"id\":2655,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9449,\"y\":1832},{\"gid\":30,\"height\":87,\"id\":2657,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":97,\"y\":8969},{\"gid\":30,\"height\":87,\"id\":2658,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":101,\"y\":9201},{\"gid\":31,\"height\":142,\"id\":2659,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":712,\"y\":8880},{\"gid\":31,\"height\":142,\"id\":2660,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":532,\"y\":9224},{\"gid\":31,\"height\":142,\"id\":2661,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":908,\"y\":9244},{\"gid\":117,\"height\":331,\"id\":2662,\"name\":\"\",\"rotation\":63.8812368574515,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":5694,\"y\":9501},{\"gid\":31,\"height\":142,\"id\":2663,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6309,\"y\":9594},{\"gid\":22,\"height\":270,\"id\":2664,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5698,\"y\":8967},{\"gid\":31,\"height\":142,\"id\":2406,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":2809,\"y\":8976},{\"gid\":30,\"height\":87,\"id\":2407,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3739,\"y\":8773},{\"gid\":30,\"height\":87,\"id\":2410,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3503,\"y\":1204},{\"gid\":30,\"height\":87,\"id\":2668,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2843,\"y\":6125},{\"gid\":22,\"height\":270,\"id\":2694,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7352,\"y\":5636},{\"gid\":22,\"height\":270,\"id\":2699,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8020,\"y\":2320},{\"gid\":22,\"height\":270,\"id\":2700,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7397,\"y\":4014},{\"gid\":22,\"height\":270,\"id\":2701,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6264,\"y\":6976},{\"gid\":22,\"height\":270,\"id\":2702,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4057,\"y\":6988},{\"gid\":22,\"height\":270,\"id\":2705,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3492,\"y\":2192},{\"gid\":22,\"height\":270,\"id\":2706,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3342,\"y\":1483},{\"gid\":30,\"height\":87,\"id\":2709,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9342,\"y\":3984},{\"gid\":22,\"height\":270,\"id\":2711,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3476,\"y\":7552},{\"gid\":118,\"height\":359,\"id\":2712,\"name\":\"\",\"rotation\":29.8334601789268,\"type\":\"\",\"visible\":true,\"width\":198,\"x\":3307,\"y\":8106},{\"gid\":30,\"height\":87,\"id\":2713,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2961,\"y\":8137},{\"gid\":30,\"height\":87,\"id\":2714,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2821,\"y\":8401},{\"gid\":31,\"height\":142,\"id\":2716,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7108,\"y\":8772},{\"gid\":30,\"height\":87,\"id\":2724,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7504,\"y\":4535},{\"gid\":30,\"height\":87,\"id\":2725,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7529,\"y\":4849},{\"gid\":31,\"height\":142,\"id\":2726,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6552,\"y\":3960},{\"gid\":30,\"height\":87,\"id\":2727,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":365,\"y\":5709},{\"gid\":30,\"height\":87,\"id\":2728,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":309,\"y\":5901},{\"gid\":30,\"height\":87,\"id\":2729,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3189,\"y\":1757},{\"gid\":30,\"height\":87,\"id\":2730,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3241,\"y\":1993},{\"gid\":30,\"height\":87,\"id\":2731,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3385,\"y\":1913},{\"gid\":30,\"height\":87,\"id\":2733,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3389,\"y\":1693},{\"gid\":30,\"height\":87,\"id\":2734,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2561,\"y\":1421},{\"gid\":30,\"height\":87,\"id\":2735,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2349,\"y\":1273},{\"gid\":30,\"height\":87,\"id\":2736,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2661,\"y\":1265},{\"gid\":30,\"height\":87,\"id\":2737,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1289,\"y\":1601},{\"gid\":30,\"height\":87,\"id\":2738,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":833,\"y\":1681},{\"gid\":30,\"height\":87,\"id\":2739,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7476,\"y\":3267},{\"gid\":40,\"height\":80,\"id\":2740,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9524,\"y\":1935},{\"gid\":42,\"height\":150,\"id\":2752,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":9125,\"y\":5255},{\"gid\":42,\"height\":150,\"id\":2753,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":7546,\"y\":5230},{\"gid\":29,\"height\":71,\"id\":2754,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9036,\"y\":5425},{\"gid\":29,\"height\":71,\"id\":2755,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8970,\"y\":4858},{\"gid\":29,\"height\":71,\"id\":2756,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7591,\"y\":4949},{\"gid\":29,\"height\":71,\"id\":2757,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7519,\"y\":5452},{\"gid\":37,\"height\":140,\"id\":2765,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8858,\"y\":5158},{\"gid\":37,\"height\":140,\"id\":2766,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7900,\"y\":5209},{\"gid\":30,\"height\":87,\"id\":2743,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5984,\"y\":8859},{\"gid\":30,\"height\":87,\"id\":2742,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6234,\"y\":8759},{\"gid\":30,\"height\":87,\"id\":2744,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9642,\"y\":8717},{\"gid\":30,\"height\":87,\"id\":2745,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9576,\"y\":7967},{\"gid\":30,\"height\":87,\"id\":2746,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9576,\"y\":6867},{\"gid\":30,\"height\":87,\"id\":2747,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9617,\"y\":5534},{\"gid\":30,\"height\":87,\"id\":2748,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9617,\"y\":4434},{\"gid\":30,\"height\":87,\"id\":2749,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9617,\"y\":3017},{\"gid\":119,\"height\":328,\"id\":2682,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":195,\"x\":4379,\"y\":2518},{\"gid\":10,\"height\":137,\"id\":2776,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8070,\"y\":928},{\"gid\":10,\"height\":137,\"id\":2777,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":9613,\"y\":964},{\"gid\":10,\"height\":137,\"id\":2778,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":9204,\"y\":479},{\"gid\":31,\"height\":142,\"id\":2780,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8388,\"y\":288},{\"gid\":72,\"height\":70,\"id\":2781,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":1930,\"y\":8509},{\"gid\":114,\"height\":70,\"id\":2802,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6144,\"y\":7771},{\"gid\":114,\"height\":70,\"id\":2808,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6258,\"y\":4548},{\"gid\":114,\"height\":70,\"id\":2809,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6258,\"y\":4409},{\"gid\":114,\"height\":70,\"id\":2811,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3541,\"y\":4691},{\"gid\":114,\"height\":70,\"id\":2812,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3539,\"y\":4550},{\"gid\":35,\"height\":120,\"id\":2814,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2095,\"y\":8099},{\"gid\":35,\"height\":120,\"id\":2815,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2090,\"y\":8286},{\"gid\":35,\"height\":120,\"id\":2816,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2583,\"y\":6223},{\"gid\":39,\"height\":120,\"id\":2817,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":2632,\"y\":6102},{\"gid\":35,\"height\":120,\"id\":2818,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2618,\"y\":2862},{\"gid\":35,\"height\":120,\"id\":2819,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2480,\"y\":2834},{\"gid\":35,\"height\":120,\"id\":2820,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":2566,\"y\":3086},{\"gid\":30,\"height\":87,\"id\":2828,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2500.12121212121,\"y\":5621.33333333333},{\"gid\":30,\"height\":87,\"id\":2829,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2248.75757575758,\"y\":5615.18181818182},{\"gid\":117,\"height\":331,\"id\":2833,\"name\":\"\",\"rotation\":304.026823966244,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":8468,\"y\":6259},{\"gid\":117,\"height\":331,\"id\":2835,\"name\":\"\",\"rotation\":39.1855885247315,\"type\":\"\",\"visible\":true,\"width\":190,\"x\":7902,\"y\":6284},{\"gid\":65,\"height\":82,\"id\":2836,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8933,\"y\":6164},{\"gid\":65,\"height\":82,\"id\":2837,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8848,\"y\":6239},{\"gid\":65,\"height\":82,\"id\":2838,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8918,\"y\":6327},{\"gid\":65,\"height\":82,\"id\":2839,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8818,\"y\":6370},{\"gid\":65,\"height\":82,\"id\":2840,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7418,\"y\":6188},{\"gid\":65,\"height\":82,\"id\":2841,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7494,\"y\":6270},{\"gid\":65,\"height\":82,\"id\":2842,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7406,\"y\":6339},{\"gid\":65,\"height\":82,\"id\":2843,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7479,\"y\":6409},{\"gid\":65,\"height\":82,\"id\":2844,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8648,\"y\":5939},{\"gid\":65,\"height\":82,\"id\":2845,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8521,\"y\":6012},{\"gid\":65,\"height\":82,\"id\":2846,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7582,\"y\":5906},{\"gid\":65,\"height\":82,\"id\":2847,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7697,\"y\":5955},{\"gid\":65,\"height\":82,\"id\":2848,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":7924,\"y\":6730},{\"gid\":65,\"height\":82,\"id\":2849,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8061,\"y\":6709},{\"gid\":65,\"height\":82,\"id\":2851,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8343,\"y\":6682},{\"gid\":65,\"height\":82,\"id\":2852,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8267,\"y\":6772},{\"gid\":65,\"height\":82,\"id\":2853,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8403,\"y\":6755},{\"gid\":65,\"height\":82,\"id\":2854,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8182,\"y\":6703},{\"gid\":86,\"height\":120,\"id\":2862,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6136,\"y\":3588},{\"gid\":30,\"height\":87,\"id\":2863,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1246,\"y\":6713},{\"gid\":32,\"height\":106,\"id\":2864,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":5526,\"y\":1960},{\"gid\":68,\"height\":70,\"id\":2865,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5691,\"y\":1875},{\"gid\":68,\"height\":70,\"id\":2866,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5376,\"y\":1991},{\"gid\":68,\"height\":70,\"id\":2867,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4811,\"y\":1728},{\"gid\":68,\"height\":70,\"id\":2868,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5576,\"y\":2082},{\"gid\":68,\"height\":70,\"id\":2869,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5500,\"y\":2082},{\"gid\":76,\"height\":64,\"id\":2870,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5982,\"y\":7703},{\"gid\":76,\"height\":64,\"id\":2871,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3991,\"y\":7706},{\"gid\":78,\"height\":120,\"id\":2875,\"name\":\"\",\"rotation\":64.3121004411592,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8764,\"y\":1393},{\"gid\":78,\"height\":120,\"id\":2876,\"name\":\"\",\"rotation\":325.474101217947,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":8545,\"y\":509},{\"gid\":28,\"height\":140,\"id\":2877,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9533,\"y\":1391},{\"gid\":28,\"height\":140,\"id\":2878,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8400,\"y\":1298},{\"gid\":65,\"height\":82,\"id\":2879,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9606,\"y\":482},{\"gid\":65,\"height\":82,\"id\":2880,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9491,\"y\":570},{\"gid\":65,\"height\":82,\"id\":2881,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9206,\"y\":900},{\"gid\":65,\"height\":82,\"id\":2882,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9176,\"y\":1006},{\"gid\":65,\"height\":82,\"id\":2883,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8345,\"y\":894},{\"gid\":65,\"height\":82,\"id\":2884,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8394,\"y\":991},{\"gid\":65,\"height\":82,\"id\":2885,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8500,\"y\":973},{\"gid\":65,\"height\":82,\"id\":2886,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9070,\"y\":1015},{\"gid\":65,\"height\":82,\"id\":2887,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9352,\"y\":1521},{\"gid\":9,\"height\":70,\"id\":2888,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2239.5,\"y\":2265.5},{\"gid\":76,\"height\":64,\"id\":2916,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3821,\"y\":5488},{\"gid\":76,\"height\":64,\"id\":2917,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3605,\"y\":4887},{\"gid\":76,\"height\":64,\"id\":2918,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3610,\"y\":4018},{\"gid\":76,\"height\":64,\"id\":2919,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5806,\"y\":3826},{\"gid\":76,\"height\":64,\"id\":2920,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6184,\"y\":5370},{\"gid\":76,\"height\":64,\"id\":2921,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6786,\"y\":4234},{\"gid\":76,\"height\":64,\"id\":2922,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6788,\"y\":4798},{\"gid\":76,\"height\":64,\"id\":2923,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2978,\"y\":4754},{\"gid\":76,\"height\":64,\"id\":2924,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2978,\"y\":4406},{\"gid\":76,\"height\":64,\"id\":2925,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6112,\"y\":5488},{\"gid\":76,\"height\":64,\"id\":2926,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6184,\"y\":4232},{\"gid\":76,\"height\":64,\"id\":2930,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3732,\"y\":3816},{\"gid\":9,\"height\":70,\"id\":2934,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6011,\"y\":1679},{\"gid\":9,\"height\":70,\"id\":2935,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6010,\"y\":1541},{\"gid\":9,\"height\":70,\"id\":3025,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9023.66666666667,\"y\":2371},{\"gid\":77,\"height\":80,\"id\":3028,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4776.21212121212,\"y\":4960.90909090909},{\"gid\":77,\"height\":80,\"id\":3029,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5003.72727272727,\"y\":4961.36363636364},{\"gid\":77,\"height\":80,\"id\":3030,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5160.60606060606,\"y\":4927.27272727273},{\"gid\":77,\"height\":80,\"id\":3031,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5107.39393939394,\"y\":4743.84848484848},{\"gid\":77,\"height\":80,\"id\":3032,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4728.06060606061,\"y\":4831.90909090909},{\"gid\":77,\"height\":80,\"id\":3033,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4624.24242424242,\"y\":4769.69696969697},{\"gid\":77,\"height\":80,\"id\":3034,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4629.60606060606,\"y\":4685.36363636364},{\"gid\":77,\"height\":80,\"id\":3035,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4756.21212121212,\"y\":4622.78787878788},{\"gid\":77,\"height\":80,\"id\":3036,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5118.18181818182,\"y\":4451.51515151515},{\"gid\":77,\"height\":80,\"id\":3037,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4880.75757575758,\"y\":4641.30303030303},{\"gid\":77,\"height\":80,\"id\":3038,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4804,\"y\":4699.39393939394},{\"gid\":77,\"height\":80,\"id\":3039,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4838.84848484848,\"y\":4864.33333333333},{\"gid\":77,\"height\":80,\"id\":3040,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5227.27272727273,\"y\":4766.66666666667},{\"gid\":77,\"height\":80,\"id\":3041,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5160.60606060606,\"y\":4609.09090909091},{\"gid\":77,\"height\":80,\"id\":3042,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4911.93939393939,\"y\":4520.84848484848},{\"gid\":77,\"height\":80,\"id\":3043,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4700.0303030303,\"y\":4525.78787878788},{\"gid\":77,\"height\":80,\"id\":3044,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4448.48484848485,\"y\":4542.42424242424},{\"gid\":77,\"height\":80,\"id\":3045,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4381.81818181818,\"y\":4687.87878787879},{\"gid\":77,\"height\":80,\"id\":3046,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4427.27272727273,\"y\":4903.0303030303},{\"gid\":77,\"height\":80,\"id\":3047,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4548.93939393939,\"y\":4393.27272727273},{\"gid\":77,\"height\":80,\"id\":3085,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4426.27272727273,\"y\":4431.27272727273},{\"gid\":77,\"height\":80,\"id\":3086,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5191,\"y\":4294.66666666667},{\"gid\":77,\"height\":80,\"id\":3087,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4941.66666666667,\"y\":4190.66666666667},{\"gid\":77,\"height\":80,\"id\":3088,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4489.18181818182,\"y\":5071.63636363636},{\"gid\":77,\"height\":80,\"id\":3089,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5106.39393939394,\"y\":4834.66666666667},{\"gid\":77,\"height\":80,\"id\":3090,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5576.33333333333,\"y\":4768},{\"gid\":77,\"height\":80,\"id\":3091,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":5428.33333333333,\"y\":4632},{\"gid\":77,\"height\":80,\"id\":3092,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4209.66666666667,\"y\":4556},{\"gid\":77,\"height\":80,\"id\":3093,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4168.33333333333,\"y\":4760},{\"gid\":77,\"height\":80,\"id\":3094,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4769,\"y\":4426},{\"gid\":77,\"height\":80,\"id\":3095,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4841,\"y\":4364},{\"gid\":77,\"height\":80,\"id\":3096,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":98,\"x\":4853,\"y\":4772},{\"gid\":74,\"height\":110,\"id\":3097,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5491,\"y\":7717},{\"gid\":74,\"height\":110,\"id\":3098,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5695,\"y\":7716.66666666667},{\"gid\":74,\"height\":110,\"id\":3099,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4264,\"y\":7715.165},{\"gid\":74,\"height\":110,\"id\":3100,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4468,\"y\":7714.835}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu2dUXajIBRA/Wn629M2u2hXM5/TD1bQbmGWMkvJ0kab0FIHBPQpD7j3HE6aiPiCt6JEcBgAAAAAAAAAAAAAYE8eh+Hv0zBcctO43qV07HA8477/u3I9IxsJ1AC+QA74AjngC+SAL5DDeJ0z7fvPlILN+4gvAFHW9j/Y9desa9Pzhu3Q/1GGte230LZNiXWhTvAFcsCX+ijZHm0BX8qAL5DDefTl1/g6T0+ez9xlpcGXMoSOL0v7Q8O+0hBDj5T0pfbz3bux7k7DcJnSXSf9QfiynpNTd6cN8bjeOeVdtqRQOVu9xpf1SPlyOvCaY0ucS+BLnLuff5u15eDL9m3suW6gvM/fpc6z36nc93v9ZlWTL+7v+W46O3l8y0L3APjKCqXnYfgzL2eeJ/S51P0E8/Z46f1ex7SafClFrJ/wqPZGgy/3zvmuRLLl+pY94ItoHBxfdKLFl/P1/p8vbPvse48v5dDii4bfz/AlDr58c6QvtVKjLy20R7WCL9/QHsXBl2/wJU6on9BZbo6IQ4MvR1KrL3tjx8nY924ffyyF1jk3UNf44meP6x7ao3bRcJ2cCr5ADvjSJi20R+CH8xfIAV+C2zJHbasm8CW4LXPUtmqiJl+m+4BPzvtTJKXm8+Xfcp9xy9TkC5Tn2TMPkl02/zz1Pm58aZc9fhfCl3bBFxl+j/X4Nr5uST62lvl2je0i9T3xRYY3xX1DkrFxvisDvkAO+OLNa6S22xr44s1rJPO1BL548xrJfC1Rgy9L13Cp11Ch+4N96ez5zLLHGH8t3Or54ku2nmvwZSlGzfHXRko9a67v0Wl7DDGhPJrjrw1JX6Zj1db+M4ky5uCLHEt1mfK/O8+fmnfPMubgixw91GUP3/EoeqjLHr7jUdRel/Y6eumcp/bvqIna65Lr6WOJnO9G/3dLgy/HUnv/i9O/u3SPjCkUXnOk1LPm/hfNLvdKhi+H97/giz407xPNsfWK5n2iObZe0bxPNMfWK5r3iebYekXzPtEcW69o3ieaY+sVzftEc2y9stSnp2B8oxH8qgAAACCI+3zqWHqILN/6/OlWePz53Lz/5gjKwTdH/F7Phk0hZ3475tpMY+/x9SXHNuKLPPiSlpf5Ma/gS3JZRqqsmsGX5LKMVFk1gy9pefHlSku+vI7f5cW5HsMXeVry5WW2LXyRp6X56rb4YueWD6V7fPkEX77ymi3Le4H26Cuv2bK8F2rw5XYeO8TS6wZfYuDLlRp8eVkZI77I05Iv9nraJtojeXzzYVpS58nce27MVF84f4GJtb7Mn78WYsrzMCw/h43nq9XDWl+gT/AFcsAXyAFfIIfxOjnaV+frrwMAgOMJPGNF9byeUI7QmHvG4oMPCV/ex7wf4+s8vQeOUbn5e2YaF+gbzxdLofLWlPV4a3OW5mjI8eUjUMZHoIzcz3umlvvSJHzJRYMv89+qc9Or8DESXxbLSd7mXqy9Z8ZZ38hEckWDL9O9JbHnefbaHuGLNwZj/5Y4323Vl9C8Hna5b84OfIkzXtdM+/oyT++Burvl910fefMfietL6n1T7j1Rrftym1/P9zxkEyygYfDFG4MpHYNW8MUbgykdg1a0+aIBfAmDL/+DL2G0+UJ7pBt88cZgSseglVn/y4+xIZb5HAx3O/riG+d1dJIYC9Yq2vp3QTf4AjngC+SAL5CDbwxKCMamAAAAAAAAAAAAAAAAALTBP5fgUdNAMgEA\",\"encoding\":\"base64\",\"height\":140,\"id\":5,\"name\":\"Props\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":140,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":17,\"name\":\"HouseVisibilityPolygons\",\"objects\":[{\"height\":944,\"id\":2250,\"name\":\"\",\"polygon\":[{\"x\":4,\"y\":0},{\"x\":2347,\"y\":0},{\"x\":2348,\"y\":944},{\"x\":4,\"y\":943}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2347,\"x\":3794,\"y\":7648},{\"height\":0,\"id\":2258,\"name\":\"\",\"polygon\":[{\"x\":-20.0152284264,\"y\":-3.01031814273028},{\"x\":748.9847715736,\"y\":-3.01031814273028},{\"x\":750.9847715736,\"y\":659.98968185727},{\"x\":785.9847715736,\"y\":659.98968185727},{\"x\":786.984771573604,\"y\":898.741044739351},{\"x\":787.984771573604,\"y\":1151.98968185727},{\"x\":-19.0152284264,\"y\":1150.98968185727}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1368.0152284264,\"y\":5830.01031814273},{\"height\":948,\"id\":2263,\"name\":\"\",\"polygon\":[{\"x\":-14,\"y\":2.00422832980973},{\"x\":1033,\"y\":0},{\"x\":1033,\"y\":948},{\"x\":-14,\"y\":948}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":1033,\"x\":6018,\"y\":1206},{\"height\":355,\"id\":2265,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1927,\"y\":0},{\"x\":1927,\"y\":355},{\"x\":0,\"y\":355}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":1927,\"x\":788,\"y\":1906},{\"height\":1223,\"id\":2266,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":-2},{\"x\":1927,\"y\":-1},{\"x\":1927,\"y\":1223},{\"x\":0,\"y\":1223}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":1927,\"x\":788,\"y\":2261},{\"height\":1017,\"id\":2267,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1713,\"y\":0},{\"x\":1713,\"y\":1017},{\"x\":0,\"y\":1017}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":1713,\"x\":7297,\"y\":5826},{\"height\":452,\"id\":2274,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":1014,\"x\":8278,\"y\":650},{\"height\":417,\"id\":2432,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":419,\"y\":0},{\"x\":419,\"y\":417},{\"x\":0,\"y\":417}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":419,\"x\":7524,\"y\":7595},{\"height\":419,\"id\":2464,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":419,\"y\":0},{\"x\":419,\"y\":419},{\"x\":0,\"y\":419}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":419,\"x\":8364,\"y\":7594},{\"height\":0,\"id\":2487,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":-2.01639344262258},{\"x\":561,\"y\":-2.01639344262296},{\"x\":556.985688729874,\"y\":488.975409836066},{\"x\":3,\"y\":489.983606557377}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2153,\"y\":6492.01639344262},{\"height\":1808,\"id\":2506,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":2716,\"y\":0},{\"x\":2716,\"y\":1808},{\"x\":0,\"y\":1808}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2716,\"x\":3540,\"y\":3750},{\"height\":0,\"id\":2508,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":482,\"y\":2},{\"x\":483,\"y\":204},{\"x\":629,\"y\":205},{\"x\":629,\"y\":551},{\"x\":476,\"y\":551},{\"x\":475,\"y\":689},{\"x\":-2,\"y\":686}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2912,\"y\":4244},{\"height\":0,\"id\":2509,\"name\":\"\",\"polygon\":[{\"x\":-4.00315955766018,\"y\":-75},{\"x\":150.99684044234,\"y\":-74},{\"x\":150.99684044234,\"y\":-214},{\"x\":629.993680884676,\"y\":-217},{\"x\":631.996840442338,\"y\":480},{\"x\":151.238546603476,\"y\":479},{\"x\":151.238546603476,\"y\":264},{\"x\":-4.00315955766018,\"y\":264}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6259.00315955766,\"y\":4386},{\"height\":0,\"id\":2511,\"name\":\"\",\"polygon\":[{\"x\":-3.00798934754039,\"y\":-1.02209138494391},{\"x\":688.372170439414,\"y\":-1.02209138494403},{\"x\":1500.99201065246,\"y\":0.977908615056094},{\"x\":1498.99201065246,\"y\":1365.97790861506},{\"x\":800.99201065246,\"y\":1363.97790861506},{\"x\":800.99201065246,\"y\":698.077932928209},{\"x\":662.320239680426,\"y\":697.066324531829},{\"x\":-4.00798934753662,\"y\":699.110507301716}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7581.00798934754,\"y\":2819.02209138494},{\"height\":666.035294117647,\"id\":2512,\"name\":\"\",\"polygon\":[{\"x\":1,\"y\":0},{\"x\":807,\"y\":-0.982352941176471},{\"x\":807,\"y\":667.017647058824},{\"x\":0,\"y\":666.035294117647}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":802,\"x\":7576,\"y\":3515.98235294118},{\"height\":442,\"id\":2513,\"name\":\"\",\"polygon\":[{\"x\":-11.0272952853598,\"y\":-8},{\"x\":795.970223325062,\"y\":-6},{\"x\":793.965260545906,\"y\":444},{\"x\":-12.029776674938,\"y\":442}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":795.970223325062,\"x\":8288.02977667494,\"y\":2377},{\"height\":331,\"id\":2514,\"name\":\"\",\"polygon\":[{\"x\":-7,\"y\":0},{\"x\":276,\"y\":0},{\"x\":275,\"y\":331},{\"x\":-6,\"y\":331}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":274,\"x\":8282,\"y\":2044},{\"height\":330,\"id\":2515,\"name\":\"\",\"polygon\":[{\"x\":-1,\"y\":-1},{\"x\":283,\"y\":0},{\"x\":282,\"y\":330},{\"x\":-2,\"y\":330}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":281,\"x\":8558,\"y\":2045},{\"height\":331,\"id\":2516,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":1},{\"x\":243.991769547325,\"y\":1},{\"x\":243.991769547325,\"y\":331},{\"x\":-1.0082304526749,\"y\":331}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":241.975308641975,\"x\":8840.00823045267,\"y\":2044},{\"height\":0,\"id\":2616,\"name\":\"\",\"polygon\":[{\"x\":-4.97286295793758,\"y\":-2.99014333133615},{\"x\":728.027137042062,\"y\":-2.99014333133615},{\"x\":728.027137042062,\"y\":593.009856668664},{\"x\":-4.97286295793758,\"y\":593.009856668664}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1493.97286295794,\"y\":7999.99014333134},{\"height\":0,\"id\":2741,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":242,\"y\":1.00819672131148},{\"x\":242,\"y\":243.983606557377},{\"x\":-2,\"y\":246}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":9330,\"y\":1766},{\"height\":0,\"id\":2889,\"name\":\"\",\"polygon\":[{\"x\":4.14031634900022,\"y\":-1},{\"x\":-415.859683651,\"y\":-4},{\"x\":-419.859683651,\"y\":208},{\"x\":-611.859683651,\"y\":210},{\"x\":-611.859683651,\"y\":421},{\"x\":-420.859683651,\"y\":423},{\"x\":-416.859683651,\"y\":632},{\"x\":2.14031634900039,\"y\":633}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6751.859683651,\"y\":7453},{\"height\":628,\"id\":2931,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":596,\"y\":0},{\"x\":596,\"y\":628},{\"x\":0,\"y\":628}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":596,\"x\":5897,\"y\":2153},{\"height\":664,\"id\":2932,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":597,\"y\":0},{\"x\":597,\"y\":664},{\"x\":0,\"y\":664}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":597,\"x\":2117,\"y\":5827},{\"height\":946,\"id\":2933,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2209,\"x\":3796,\"y\":1208}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":28,\"name\":\"HoldPoint\",\"objects\":[{\"height\":4,\"id\":2518,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":32,\"x\":4498,\"y\":7708},{\"height\":378,\"id\":2554,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":926,\"x\":8332,\"y\":682},{\"height\":0,\"id\":3049,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":0.16666666666606,\"y\":-877.416666666667},{\"x\":-1186,\"y\":-877.5},{\"x\":-1186,\"y\":-0.25}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":0},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":2}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5968.5,\"y\":2119.75},{\"height\":0,\"id\":3050,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":982,\"y\":-3},{\"x\":982,\"y\":-631},{\"x\":1.66666666666606,\"y\":-629.666666666667}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":1},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":0}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4373,\"y\":5005},{\"height\":0,\"id\":3051,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":2240,\"y\":0},{\"x\":2240,\"y\":840},{\"x\":0,\"y\":840}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":2},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":1}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3850,\"y\":7700},{\"height\":0,\"id\":3052,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":0,\"y\":-1050},{\"x\":630,\"y\":-1050},{\"x\":630,\"y\":-350},{\"x\":700,\"y\":-350},{\"x\":700,\"y\":0}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":3}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1400,\"y\":6930},{\"height\":0,\"id\":3053,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":0,\"y\":-560},{\"x\":-700,\"y\":-560},{\"x\":-700,\"y\":0}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":4}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8330,\"y\":4130}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#ff00ff\",\"draworder\":\"topdown\",\"id\":35,\"name\":\"SafeRandomSpawnPoints\",\"objects\":[{\"height\":0,\"id\":2941,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":980,\"y\":3430},{\"height\":0,\"id\":2942,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1680,\"y\":3360},{\"height\":0,\"id\":2943,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2520,\"y\":3360},{\"height\":0,\"id\":2944,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2590,\"y\":3290},{\"height\":0,\"id\":2945,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2660,\"y\":2590},{\"height\":0,\"id\":2946,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2380,\"y\":2660},{\"height\":0,\"id\":2947,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4340,\"y\":2030},{\"height\":0,\"id\":2948,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3850,\"y\":2030},{\"height\":0,\"id\":2949,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5250,\"y\":2030},{\"height\":0,\"id\":2950,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5530,\"y\":1960},{\"height\":0,\"id\":2951,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6230,\"y\":2100},{\"height\":0,\"id\":2952,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6650,\"y\":2030},{\"height\":0,\"id\":2953,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6930,\"y\":1820},{\"height\":0,\"id\":2954,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6090,\"y\":1610},{\"height\":0,\"id\":2955,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6370,\"y\":2730},{\"height\":0,\"id\":2956,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5250,\"y\":4060},{\"height\":0,\"id\":2957,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4690,\"y\":3920},{\"height\":0,\"id\":2958,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4620,\"y\":4270},{\"height\":0,\"id\":2959,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5390,\"y\":4270},{\"height\":0,\"id\":2960,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5110,\"y\":5460},{\"height\":0,\"id\":2961,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4690,\"y\":5460},{\"height\":0,\"id\":2962,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4550,\"y\":5180},{\"height\":0,\"id\":2963,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5460,\"y\":5250},{\"height\":0,\"id\":2964,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5390,\"y\":4760},{\"height\":0,\"id\":2965,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4620,\"y\":4690},{\"height\":0,\"id\":2966,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7980,\"y\":3640},{\"height\":0,\"id\":2967,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8260,\"y\":3850},{\"height\":0,\"id\":2968,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8960,\"y\":3920},{\"height\":0,\"id\":2969,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8890,\"y\":3080},{\"height\":0,\"id\":2970,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7770,\"y\":2940},{\"height\":0,\"id\":2971,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7700,\"y\":3220},{\"height\":0,\"id\":2972,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8190,\"y\":2100},{\"height\":0,\"id\":2973,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7140,\"y\":2030},{\"height\":0,\"id\":2974,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7840,\"y\":6020},{\"height\":0,\"id\":2975,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8330,\"y\":6020},{\"height\":0,\"id\":2976,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8890,\"y\":6510},{\"height\":0,\"id\":2977,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7700,\"y\":6720},{\"height\":0,\"id\":2978,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8680,\"y\":6720},{\"height\":0,\"id\":2979,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7420,\"y\":7490},{\"height\":0,\"id\":2980,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8330,\"y\":7490},{\"height\":0,\"id\":2981,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7350,\"y\":8050},{\"height\":0,\"id\":2982,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5320,\"y\":7910},{\"height\":0,\"id\":2983,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4760,\"y\":7770},{\"height\":0,\"id\":2984,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4620,\"y\":8120},{\"height\":0,\"id\":2985,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3850,\"y\":8330},{\"height\":0,\"id\":2986,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4410,\"y\":7910},{\"height\":0,\"id\":2987,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1890,\"y\":8120},{\"height\":0,\"id\":2988,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2520,\"y\":7980},{\"height\":0,\"id\":2989,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2100,\"y\":7700},{\"height\":0,\"id\":2990,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1610,\"y\":6930},{\"height\":0,\"id\":2991,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2380,\"y\":6790},{\"height\":0,\"id\":2992,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2030,\"y\":6720},{\"height\":0,\"id\":2993,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2520,\"y\":6020},{\"height\":0,\"id\":2994,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2240,\"y\":6160},{\"height\":0,\"id\":2995,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1960,\"y\":6090},{\"height\":0,\"id\":2996,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3080,\"y\":5180},{\"height\":0,\"id\":2997,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3220,\"y\":3780},{\"height\":0,\"id\":2998,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2520,\"y\":4970},{\"height\":0,\"id\":2999,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2660,\"y\":4270},{\"height\":0,\"id\":3000,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2870,\"y\":5810},{\"height\":0,\"id\":3001,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2940,\"y\":7070},{\"height\":0,\"id\":3002,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2660,\"y\":7560},{\"height\":0,\"id\":3003,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1470,\"y\":7490},{\"height\":0,\"id\":3004,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3220,\"y\":7770},{\"height\":0,\"id\":3005,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6510,\"y\":7070},{\"height\":0,\"id\":3006,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7070,\"y\":7490},{\"height\":0,\"id\":3007,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7420,\"y\":7000},{\"height\":0,\"id\":3008,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7140,\"y\":5810},{\"height\":0,\"id\":3009,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6790,\"y\":6020},{\"height\":0,\"id\":3010,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6930,\"y\":4970},{\"height\":0,\"id\":3011,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7770,\"y\":4620},{\"height\":0,\"id\":3012,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8470,\"y\":4270},{\"height\":0,\"id\":3013,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8960,\"y\":4550},{\"height\":0,\"id\":3014,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7350,\"y\":3570},{\"height\":0,\"id\":3015,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7490,\"y\":2940},{\"height\":0,\"id\":3016,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7840,\"y\":2660},{\"height\":0,\"id\":3017,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6860,\"y\":2380},{\"height\":0,\"id\":3018,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6300,\"y\":2940},{\"height\":0,\"id\":3019,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5670,\"y\":3360},{\"height\":0,\"id\":3020,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5740,\"y\":3570},{\"height\":0,\"id\":3021,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4410,\"y\":3290},{\"height\":0,\"id\":3022,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4200,\"y\":3570},{\"height\":0,\"id\":3023,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4480,\"y\":2310},{\"height\":0,\"id\":3024,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5180,\"y\":2310},{\"height\":0,\"id\":3054,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8260,\"y\":5180},{\"height\":0,\"id\":3055,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8260,\"y\":5460},{\"height\":0,\"id\":3056,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1680,\"y\":4620},{\"height\":0,\"id\":3057,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3220,\"y\":2730},{\"height\":0,\"id\":3058,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7350,\"y\":2520},{\"height\":0,\"id\":3059,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3920,\"y\":3010},{\"height\":0,\"id\":3060,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4060,\"y\":2520},{\"height\":0,\"id\":3061,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6510,\"y\":3360},{\"height\":0,\"id\":3062,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7000,\"y\":2870},{\"height\":0,\"id\":3063,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6370,\"y\":6510},{\"height\":0,\"id\":3064,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6860,\"y\":7000},{\"height\":0,\"id\":3065,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5460,\"y\":7000},{\"height\":0,\"id\":3066,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4900,\"y\":7280},{\"height\":0,\"id\":3067,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4550,\"y\":7070},{\"height\":0,\"id\":3068,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3570,\"y\":7000},{\"height\":0,\"id\":3069,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3430,\"y\":6090},{\"height\":0,\"id\":3070,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2730,\"y\":5670},{\"height\":0,\"id\":3071,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4760,\"y\":6300},{\"height\":0,\"id\":3072,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5250,\"y\":5880},{\"height\":0,\"id\":3073,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4550,\"y\":5740},{\"height\":0,\"id\":3074,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5110,\"y\":3570},{\"height\":0,\"id\":3075,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4760,\"y\":2870},{\"height\":0,\"id\":3076,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4970,\"y\":8120},{\"height\":0,\"id\":3077,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5390,\"y\":8190},{\"height\":0,\"id\":3078,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3850,\"y\":4620},{\"height\":0,\"id\":3079,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5880,\"y\":4620},{\"height\":0,\"id\":3080,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5880,\"y\":4130},{\"height\":0,\"id\":3081,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3920,\"y\":4130},{\"height\":0,\"id\":3082,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3920,\"y\":5320},{\"height\":0,\"id\":3083,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5950,\"y\":5180}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":36,\"name\":\"TeamSpawns\",\"objects\":[{\"height\":0,\"id\":2579,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4970,\"y\":8120},{\"height\":0,\"id\":2580,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5040,\"y\":1610}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":37,\"name\":\"FlagSpawns\",\"objects\":[{\"height\":0,\"id\":2581,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4480,\"y\":1890},{\"height\":0,\"id\":2582,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4340,\"y\":8260}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":38,\"name\":\"FlagReturns\",\"objects\":[{\"height\":290,\"id\":2583,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":763,\"x\":4028,\"y\":1340},{\"height\":309,\"id\":2584,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":673,\"x\":4676,\"y\":8179}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":39,\"name\":\"PayloadTrack\",\"objects\":[{\"height\":0,\"id\":2775,\"name\":\"\",\"polygon\":[{\"x\":-140,\"y\":-70},{\"x\":-140,\"y\":630},{\"x\":-70,\"y\":700},{\"x\":210,\"y\":700},{\"x\":280,\"y\":770},{\"x\":280,\"y\":1050},{\"x\":210,\"y\":1120},{\"x\":-210,\"y\":1120},{\"x\":-280,\"y\":1190},{\"x\":-280,\"y\":1610},{\"x\":-210,\"y\":1680},{\"x\":2030,\"y\":1680},{\"x\":2100,\"y\":1610},{\"x\":2100,\"y\":1190},{\"x\":2170,\"y\":1120},{\"x\":2450,\"y\":1120},{\"x\":2520,\"y\":1190},{\"x\":2520,\"y\":1610},{\"x\":2590,\"y\":1680},{\"x\":2730,\"y\":1680},{\"x\":2800,\"y\":1610},{\"x\":2800,\"y\":1470},{\"x\":2870,\"y\":1400},{\"x\":3010,\"y\":1400},{\"x\":3080,\"y\":1470},{\"x\":3080,\"y\":1610},{\"x\":3150,\"y\":1680},{\"x\":3430,\"y\":1680},{\"x\":3500,\"y\":1750},{\"x\":3500,\"y\":1890},{\"x\":3430,\"y\":1960},{\"x\":3290,\"y\":1960},{\"x\":3220,\"y\":2030},{\"x\":3220,\"y\":2310},{\"x\":3290,\"y\":2380},{\"x\":3430,\"y\":2380},{\"x\":3500,\"y\":2450},{\"x\":3500,\"y\":3150},{\"x\":3430,\"y\":3220},{\"x\":2450,\"y\":3220},{\"x\":2380,\"y\":3150},{\"x\":2380,\"y\":2870},{\"x\":2310,\"y\":2800},{\"x\":2030,\"y\":2800},{\"x\":1960,\"y\":2870},{\"x\":1960,\"y\":3850},{\"x\":1890,\"y\":3920},{\"x\":1190,\"y\":3920},{\"x\":1120,\"y\":3990},{\"x\":1120,\"y\":4270},{\"x\":1050,\"y\":4340},{\"x\":770,\"y\":4340},{\"x\":700,\"y\":4410},{\"x\":700,\"y\":4690},{\"x\":630,\"y\":4760},{\"x\":-70,\"y\":4760},{\"x\":-140,\"y\":4690},{\"x\":-140,\"y\":4130},{\"x\":-210,\"y\":4060},{\"x\":-350,\"y\":4060},{\"x\":-420,\"y\":3990},{\"x\":-420,\"y\":3290},{\"x\":-350,\"y\":3220},{\"x\":350,\"y\":3220},{\"x\":420,\"y\":3150},{\"x\":420,\"y\":2590},{\"x\":350,\"y\":2520},{\"x\":-210,\"y\":2520},{\"x\":-280,\"y\":2450},{\"x\":-280,\"y\":2030},{\"x\":-350,\"y\":1960},{\"x\":-490,\"y\":1960},{\"x\":-560,\"y\":1890},{\"x\":-560,\"y\":1610},{\"x\":-630,\"y\":1540},{\"x\":-2170,\"y\":1540},{\"x\":-2240,\"y\":1610},{\"x\":-2240,\"y\":2450},{\"x\":-2310,\"y\":2520},{\"x\":-2730,\"y\":2520},{\"x\":-2800,\"y\":2590},{\"x\":-2800,\"y\":3430},{\"x\":-2730,\"y\":3500},{\"x\":-2310,\"y\":3500},{\"x\":-2240,\"y\":3570},{\"x\":-2240,\"y\":3990},{\"x\":-2170,\"y\":4060},{\"x\":-1330,\"y\":4060},{\"x\":-1260,\"y\":4130},{\"x\":-1260,\"y\":4550},{\"x\":-1190,\"y\":4620},{\"x\":-630,\"y\":4620},{\"x\":-560,\"y\":4690},{\"x\":-560,\"y\":5810},{\"x\":-490,\"y\":5880},{\"x\":-210,\"y\":5880},{\"x\":-140,\"y\":5950},{\"x\":-140,\"y\":6090},{\"x\":-210,\"y\":6160},{\"x\":-490,\"y\":6160},{\"x\":-560,\"y\":6230},{\"x\":-560,\"y\":6790}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5250,\"y\":1610}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":41,\"name\":\"UploadFlagSpawn\",\"objects\":[{\"height\":0,\"id\":2585,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4976,\"y\":4661}],\"opacity\":0.82,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0}],\"nextlayerid\":42,\"nextobjectid\":3101,\"orientation\":\"orthogonal\",\"renderorder\":\"left-up\",\"tiledversion\":\"1.7.2\",\"tileheight\":70,\"tilesets\":[{\"firstgid\":1,\"source\":\"Buildings.tsx\"},{\"firstgid\":144,\"source\":\"Vehicles.tsx\"}],\"tilewidth\":70,\"type\":\"map\",\"version\":\"1.6\",\"width\":140}");
         }
       };
       s6.prototype.$once = function (sa, st) {
@@ -234940,18 +234091,14 @@ else `;
       },
       methods: {
         cacheVNode: function () {
-          if (C.PZCJO === "nfkGy") {
-            return this.geometry.buffers[1];
-          }
+          ;
           var s6 = this;
           var s7 = s6.cache;
           var s8 = s6.keys;
           var s9 = s6.vnodeToCache;
           var sa = s6.keyToCache;
           if (s9) {
-            if (C.FkGNl("aeZRy", "lWFTJ")) {
-              return H(C.WmYub(C, v, f2), V);
-            }
+            ;
             var st = s9.tag;
             var sQ = s9.componentInstance;
             var sS = s9.componentOptions;
@@ -235268,22 +234415,7 @@ else `;
         s6.appendChild(s7);
       },
       parentNode: function (s6) {
-        if (C.mvXQw("OzwmK", C.rEnsX)) {
-          B.generatedBuildings.forEach(s9 => {
-            var sa = s9[0];
-            var st = s9[1] * f2().pixelsPerMeter * (1 / this.minimapZoomAmount);
-            var sQ = s9[2] * V().pixelsPerMeter * (1 / this.minimapZoomAmount);
-            var sS = s9[3];
-            var sB = new d(this.resources.minimaps.JsRwiq.vvnkQF["brBuildings/" + sa]);
-            sB.scale.set(1 / (this.minimapZoomAmount / 20));
-            sB.alpha = 0.9;
-            sB.anchor.set(0.5);
-            sB.x = st + sB.width / 2;
-            sB.y = sQ + sB.height / 2;
-            sB.rotation = sS;
-            this.mapWallTilesContainer.addChild(sB);
-          });
-        } else {
+        {
           return s6.parentNode;
         }
       },
@@ -235365,10 +234497,6 @@ else `;
         s6.style.setProperty(s7, s8);
       } else if (fx.test(s8)) {
         s6.style.setProperty(CZ(s7), s8.replace(fx, ""), "important");
-      } else if (C.eMvwk("ysYep", "sVBuZ")) {
-        if (!f2.match(/^\d+$/)) {
-          V.push(d(A, r, k, R, P, true));
-        }
       } else {
         var s9 = fe(s7);
         if (Array.isArray(s8)) {
@@ -235382,9 +234510,7 @@ else `;
     };
     var fc = ["Webkit", "Moz", "ms"];
     var fe = u(function (s6) {
-      if (C.Djsig === "HgkIk") {
-        return ++t;
-      }
+      ;
       f5 = f5 || document.createElement("div").style;
       if (C.MJKMo !== (s6 = Cc(s6)) && s6 in f5) {
         return s6;
@@ -235777,48 +234903,22 @@ else `;
           if (f2(so)) {
             if (su.hasChildNodes()) {
               if (C.dqCfG(f2, sE = sh) && C.MaNlN(f2, sE = sE.domProps) && f2(sE = sE.innerHTML)) {
-                if (C.WrSLs("qWKKR", "qWKKR")) {
+                {
                   if (C.rfRct(sE, su.innerHTML)) {
                     return false;
                   }
-                } else if (typeof f2 == "number") {
-                  return V(d);
-                } else {
-                  if (typeof A == "string" && r.indexOf("0x") === 0) {
-                    k = R.replace("0x", "#");
-                  }
-                  return P;
                 }
               } else {
                 var ss = true;
                 var sx = su.firstChild;
                 for (var sG = 0; C.zVZPi(sG, so.length); sG++) {
-                  if (C.vUfKE === "YCNES") {
-                    var sj = R.$options.propsData || {};
-                    var sL = P._props = {};
-                    var sb = M2.$options._propKeys = [];
-                    if (n2.$parent) {
-                      X(false);
-                    }
-                    var sK = function (sz) {
-                      sb.push(sz);
-                      var sy = sj(sz, sL, sj, sb);
-                      sK(sL, sz, sy);
-                      if (!(sz in sF)) {
-                        e2(T2, "_props", sz);
-                      }
-                    };
-                    for (var sF in w2) {
-                      sK(sF);
-                    }
-                    h2(true);
-                  } else {
+                  {var sj,sL,sb,sK,sF;{
                     if (!sx || !sk(sx, so[sG], sI, sm)) {
                       ss = false;
                       break;
                     }
                     sx = sx.nextSibling;
-                  }
+                  }}
                 }
                 if (!ss || sx) {
                   return false;
@@ -235875,9 +234975,7 @@ else `;
               sA(su, sN, sh, null, null, sm);
             } else {
               if (so) {
-                if (C.PCZSE("Hkflt", C.CkbWo)) {
-                  return Q.setHeader && typeof S.abort == "function";
-                }
+                ;
                 if (su.nodeType === 1 && su.hasAttribute(CL)) {
                   su.removeAttribute(CL);
                   sI = true;
@@ -235899,7 +234997,7 @@ else `;
                   }
                   sG.elm = sN.elm;
                   if (sc) {
-                    if (C.lJFYE !== "fqeTB") {
+                    {
                       for (var sT = 0; sT < sM.create.length; ++sT) {
                         sM.create[sT](fP, sG);
                       }
@@ -235909,8 +235007,6 @@ else `;
                           sZ.fns[sg]();
                         }
                       }
-                    } else {
-                      Q.__proto__ = S;
                     }
                   } else {
                     t9(sG);
@@ -236013,7 +235109,7 @@ else `;
         var s9 = {
           dWHKw: C.wALuO
         };
-        if (C.hksCU !== "agbtS") {
+        {var sQ;{
           var sa = s7.value;
           if (!sa != !s7.oldValue) {
             if ((s8 = Qa(s8)).data && s8.data.transition) {
@@ -236042,10 +235138,7 @@ else `;
               s6.style.display = sa ? s6.__vOriginalDisplay : "none";
             }
           }
-        } else {
-          var sQ = this.blackBackground.width / this.mapGraphics.width;
-          this.deZiYS.scale.set(sQ);
-        }
+        }}
       },
       unbind: function (s6, s7, s8, s9, sa) {
         if (!sa) {
@@ -236075,7 +235168,7 @@ else `;
       duration: [Number, String, Object]
     };
     var fO = function (s6) {
-      if (C.QWCsP("qIxOf", "qIxOf")) {
+      {
         return s6.tag || C.vNbVM(av2, s6);
       }
       var s8 = B.call(H);
@@ -236405,7 +235498,7 @@ else `;
     var VG = /&(?:lt|gt|quot|amp|#39|#10|#9);/g;
     var Vc = n2("pre,textarea", true);
     var Ve = function (s6, s7) {
-      if (C.qKxkC("dtwsP", "aCtOU")) {
+      {
         return s6 && Vc(s6) && s7[0] === `
 `;
       }
@@ -236578,15 +235671,9 @@ else `;
         return true;
       },
       text: function (s6, s7) {
-        if (C.mBNAc(C.DKGvy, C.KsBpr)) {
-          this._render(C);
-          v = 0;
-          for (var s9 = this.children.length; f2 < s9; ++V) {
-            this.children[d].render(A);
-          }
-        } else if (s7.value) {
+        {var s9;if (s7.value) {
           tR(s6, C.NFwhH, C.HpOzQ("_s(" + s7.value, ")"), s7);
-        }
+        }}
       },
       html: function (s6, s7) {
         if (s7.value) {
@@ -236667,7 +235754,7 @@ else `;
       cloak: q2
     };
     var da = function (s6) {
-      if (C.GJMrc("CUpCS", "CUpCS")) {
+      {
         this.options = s6;
         this.warn = s6.warn || tr;
         this.transforms = tk(s6.modules, "transformCode");
@@ -236680,9 +235767,6 @@ else `;
         this.onceId = 0;
         this.staticRenderFns = [];
         this.pre = false;
-      } else {
-        C(v);
-        return f2(V < 0 ? 0 : d(A) | 0);
       }
     };
     new RegExp("\\b" + "do,if,for,let,new,try,var,case,else,with,await,break,catch,class,const,super,throw,while,yield,delete,export,import,return,switch,default,extends,finally,continue,debugger,function,arguments".split(",").join("\\b|\\b") + "\\b");
@@ -237239,7 +236323,7 @@ else `;
     t(7310);
     var dV = /[!'()*]/g;
     var dd = function (s6) {
-      if (C.tTegg("YPTeQ", "YPTeQ")) {
+      {
         return "%" + s6.charCodeAt(0).toString(16);
       }
       var s8 = H[C].split("=");
@@ -237270,11 +236354,7 @@ else `;
         }
       },
       render: function (s6, s7) {
-        if (C.JzvsA("ExvBP", "ExvBP")) {
-          Q.prototype.destroy.call(this, S);
-          this.tileTransform = null;
-          this.uvMatrix = null;
-        } else {
+        {
           var s9 = s7.props;
           var sa = s7.children;
           var st = s7.parent;
@@ -237325,29 +236405,7 @@ else `;
             }
           };
           (sQ.hook ||= {}).prepatch = function (sn, sX) {
-            if (C.aEgBp("fWoyn", "fPAwj")) {
-              if (!this.TOrUkn.jTRAiD.store.state.isEnabledMinimap && this.minimapMinimised || this.TOrUkn.jTRAiD.store.state.gameState === "respawning" && this.minimapMinimised) {
-                this.AhIGct.visible = false;
-              } else {
-                this.AhIGct.visible = true;
-              }
-              this.updateUiContainer();
-              this.updateMinimapPosition();
-              this.updateControlPointsEntities();
-              this.updateVehicleEntites();
-              this.updateNextBrCirclePointerLine();
-              this.updateFlags();
-              if (this.TOrUkn.bbLHOq.fuNwWX) {
-                this.uavSprite.x = this.TOrUkn.bbLHOq.fuNwWX.x / this.minimapZoomAmount;
-                this.uavSprite.y = this.TOrUkn.bbLHOq.fuNwWX.y / this.minimapZoomAmount;
-              }
-              this.CyVqIu.forEach(su => {
-                su.update(Q);
-                if (!su.VItlxm) {
-                  this.removeMinimapPlayer(su);
-                }
-              });
-            } else {
+            {
               sr.instances[sB] = sX.componentInstance;
             }
           };
@@ -237573,35 +236631,12 @@ else `;
     var dj = function (s7, s8) {
       this.router = s7;
       this.base = function (sa) {
-        if (C.cOPcA === C.VouaF) {
-          this.chunks.push(t);
-        } else {
+        {
           if (!sa) {
             if (ds) {
-              if (C.NkZSx !== "sucQF") {
+              {
                 var st = document.querySelector("base");
                 sa = (sa = st && st.getAttribute("href") || "/").replace(/^https?:\/\/[^\/]+/, "");
-              } else {
-                const sB = B.create(null);
-                sB.open = "0";
-                sB.close = "1";
-                sB.ping = "2";
-                sB.pong = "3";
-                sB.message = "4";
-                sB.upgrade = "5";
-                sB.noop = "6";
-                const sH = H.create(null);
-                C.keys(sB).forEach(sC => {
-                  sH[sB[sC]] = sC;
-                });
-                v.exports = {
-                  PACKET_TYPES: sB,
-                  PACKET_TYPES_REVERSE: sH,
-                  ERROR_PACKET: {
-                    type: "error",
-                    data: "parser error"
-                  }
-                };
               }
             } else {
               sa = "/";
@@ -237707,7 +236742,7 @@ else `;
       }
       var sf;
       var sV = function (sP, sM) {
-        if (C.tTegg(C.RbxCI, "tsyVb")) {
+        {var sN,sI;{
           var sX;
           var sp = Math.max(sP.length, sM.length);
           for (sX = 0; sX < sp && sP[sX] === sM[sX]; sX++);
@@ -237716,30 +236751,7 @@ else `;
             activated: sM.slice(sX),
             deactivated: sP.slice(sX)
           };
-        } else {
-          if (!V.existy(d)) {
-            return null;
-          }
-          if (A.not.string(r)) {
-            throw new k(`Expected a string, got "${R(P)}"`);
-          }
-          var sN = M2.split(",").map(function (sm) {
-            var sq = sm.trim();
-            if (sq.includes(":")) {
-              var sE = sq.split(":");
-              if (sE.length === 2) {
-                return sE[0];
-              }
-            }
-            return sq;
-          });
-          for (var sI = sN.length - 1; sI >= 0; sI -= 1) {
-            if (n2.ip(sN[sI])) {
-              return sN[sI];
-            }
-          }
-          return null;
-        }
+        }}
       }(this.current.matched, s7.matched);
       var sd = sV.updated;
       var sA = sV.deactivated;
@@ -237890,13 +236902,10 @@ else `;
     };
     var dL = function (s7) {
       function s9(sa, st) {
-        if (C.SBMxK("xEnCf", "xEnCf")) {
-          var sS = this.createContext(this.kdaoyT.view, t);
-          this.initFromContext(sS);
-        } else {
+        {var sS;{
           s7.call(this, sa, st);
           this._startLocation = Sc(this.base);
-        }
+        }}
       }
       if (s7) {
         s9.__proto__ = s7;
@@ -237933,7 +236942,7 @@ else `;
         window.history.go(sa);
       };
       s9.prototype.push = function (sa, st, sQ) {
-        if (C.FFtrl("dPOeQ", "dPOeQ")) {
+        {var sv,sf,sV,sd;{
           var sB = this;
           var sH = this.current;
           this.transitionTo(sa, function (sC) {
@@ -237943,16 +236952,7 @@ else `;
               st(sC);
             }
           }, sQ);
-        } else {
-          var sv = w2[h2];
-          var sf = o2[s2 + 1];
-          var sV = x2 * sv + G2 * sf + c2;
-          var sd = C.kzbhl(e2 * sf, T2 * sv) + Z2;
-          g2 = l2.min(j2, sV - L2);
-          b2 = K2.max(F2, sV + z2);
-          y2 = Y2.min(W2, sd - D2);
-          J2 = i2.max(U2, C.kzbhl(sd, O2));
-        }
+        }}
       };
       s9.prototype.replace = function (sa, st, sQ) {
         var sB = this;
@@ -237966,11 +236966,9 @@ else `;
         }, sQ);
       };
       s9.prototype.ensureURL = function (sa) {
-        if (C.Dxqqr("MDwmu", "EfWUj")) {
+        {
           if (C.SBMxK(Sc(this.base), this.current.fullPath)) {
-            if (C.Rmrdo === "XkFdr") {
-              return t.pressedBack();
-            }
+            ;
             var st = S1(this.base + this.current.fullPath);
             if (sa) {
               Su(st);
@@ -237978,14 +236976,6 @@ else `;
               C.FLBYD(SN, st);
             }
           }
-        } else if (this.showing !== true) {
-          if (this.KVGrWy) {
-            this.KVGrWy.stop();
-          }
-          this.KVGrWy = new (t().Tween)(this).to({
-            alpha: 1
-          }, 50).start(this.TOrUkn.uRnXGc);
-          this.showing = true;
         }
       };
       s9.prototype.getCurrentLocation = function () {
@@ -238069,15 +237059,9 @@ else `;
         }, sQ);
       };
       s9.prototype.go = function (sa) {
-        if (C.qKxkC(C.WPaRu, "rgWiC")) {
-          if (typeof r != "number") {
-            k = 0;
-          }
-          var sQ = R + 1 > (P = M2).length || n2.indexOf(".", X) === -1 ? "argument" : "property";
-          p2 = `The "${u}" ${sQ} ${N} ${I2(m2, "type")}`;
-        } else {
+        {var sQ;{
           window.history.go(sa);
-        }
+        }}
       };
       s9.prototype.ensureURL = function (sa) {
         var st = this.current.fullPath;
@@ -238095,13 +237079,7 @@ else `;
       return s9;
     }(dj);
     var dK = function (s7) {
-      if (C.bpNLm !== "ClnJi") {
-        if (H.call(C) !== "[object Object]") {
-          return false;
-        }
-        var sa = v.getPrototypeOf(f2);
-        return sa === null || sa === V.prototype;
-      } else {
+      {var sa;{
         let sa2 = function (st, sQ) {
           s7.call(this, st, sQ);
           this.stack = [];
@@ -238123,7 +237101,7 @@ else `;
           }, sS);
         };
         sa2.prototype.replace = function (st, sQ, sS) {
-          if (C.QpVRf("iwBKt", "lxvxv")) {
+          {var sC,sv,sf;{
             var sB = this;
             this.transitionTo(st, function (sH) {
               sB.stack = sB.stack.slice(0, sB.index).concat(sH);
@@ -238131,28 +237109,7 @@ else `;
                 sQ(sH);
               }
             }, sS);
-          } else {
-            var sC = this.gl;
-            var sv = this.boundTextures;
-            if (this._unknownBoundTextures) {
-              this._unknownBoundTextures = false;
-              for (var sf = 0; sf < sv.length; sf++) {
-                if (sv[sf] === this.unknownTexture) {
-                  this.bind(null, sf);
-                }
-              }
-            }
-            for (sf = 0; sf < sv.length; sf++) {
-              if (sv[sf] === S) {
-                if (this.currentLocation !== sf) {
-                  sC.activeTexture(sC.TEXTURE0 + sf);
-                  this.currentLocation = sf;
-                }
-                sC.bindTexture(B.target, this.emptyTextures[H.target].texture);
-                sv[sf] = null;
-              }
-            }
-          }
+          }}
         };
         sa2.prototype.go = function (st) {
           var sS = this;
@@ -238185,7 +237142,7 @@ else `;
         };
         sa2.prototype.ensureURL = function () {};
         return sa2;
-      }
+      }}
     }(dj);
     var dF = function (s7 = {}) {
       this.app = null;
@@ -238374,7 +237331,7 @@ else `;
         this.app = s7;
         var sa = this.history;
         if (sa instanceof dL || C.SMcLf(sa, db)) {
-          if (C.uOOJi === "kCAmB") {
+          {var sS,sB;{
             var st = function (sQ) {
               sa.setupListeners();
               (function (sB2) {
@@ -238386,35 +237343,7 @@ else `;
               })(sQ);
             };
             sa.transitionTo(sa.getCurrentLocation(), st, st);
-          } else {
-            var sS = this.lastTotal - this.lastNeed;
-            var sB = function (sH, sC, sv) {
-              if ((sC[0] & 192) != 128) {
-                sH.lastNeed = 0;
-                return "�";
-              }
-              if (sH.lastNeed > 1 && sC.length > 1) {
-                if ((sC[1] & 192) != 128) {
-                  sH.lastNeed = 1;
-                  return "�";
-                }
-                if (sH.lastNeed > 2 && sC.length > 2 && (sC[2] & 192) != 128) {
-                  sH.lastNeed = 2;
-                  return "�";
-                }
-              }
-            }(this, C);
-            if (sB !== undefined) {
-              return sB;
-            } else if (this.lastNeed <= v.length) {
-              f2.copy(this.lastChar, sS, 0, this.lastNeed);
-              return this.lastChar.toString(this.encoding, 0, this.lastTotal);
-            } else {
-              V.copy(this.lastChar, sS, 0, d.length);
-              this.lastNeed -= A.length;
-              return;
-            }
-          }
+          }}
         }
         sa.listen(function (sS2) {
           s9.apps.forEach(function (sH) {
@@ -238498,7 +237427,7 @@ else `;
       };
     };
     dF.prototype.getRoutes = function () {
-      if (C.qhjqO === "fZDRS") {
+      {
         return this.matcher.getRoutes();
       }
       if (typeof n2.on == "function") {
@@ -238548,7 +237477,7 @@ else `;
         };
         s8.mixin({
           beforeCreate: function () {
-            if (C.bdDMv !== "XkZEB") {
+            {var sS,sB,sH;{
               if (C.LlWuA(s9, this.$options.router)) {
                 this._routerRoot = this;
                 this._router = this.$options.router;
@@ -238558,13 +237487,7 @@ else `;
                 this._routerRoot = this.$parent && this.$parent._routerRoot || this;
               }
               C.qgciH(sa, this, this);
-            } else if (!this.destroyed) {
-              var sS = this.source;
-              var sB = sS.naturalWidth || sS.videoWidth || sS.width;
-              var sH = sS.naturalHeight || sS.videoHeight || sS.height;
-              this.resize(sB, sH);
-              Q.prototype.update.call(this);
-            }
+            }}
           },
           destroyed: function () {
             sa(this);
@@ -238810,15 +237733,10 @@ else `;
         timerControl: ""
       }),
       created() {
-        if (C.dVKQf === C.jgTUk) {
-          var s9 = new C(v.getFullYear(), 0, 1);
-          var sa = new f2(V.getFullYear(), 6, 1);
-          var st = d.max(s9.getTimezoneOffset(), sa.getTimezoneOffset());
-          return A.getTimezoneOffset() < st;
-        } else {
+        {var s9,sa,st;{
           dW.$on("add", this.addItem);
           dW.$on(C.wefAS, this.closeItem);
-        }
+        }}
       },
       mounted() {},
       computed: {
@@ -238861,7 +237779,7 @@ else `;
           })(this.width);
         },
         isVA() {
-          if (C.bPFxe === C.bPFxe) {
+          {
             return C.OxqHM === this.animationType;
           }
           var sa = this;
@@ -238918,7 +237836,7 @@ else `;
           return sQ;
         },
         active() {
-          if (C.kFuuU("IDsry", C.wfoTt)) {
+          {
             return this.list.filter(s8 => s8.state !== 2);
           }
           var s9 = S[B];
@@ -239044,33 +237962,14 @@ else `;
           this.active.forEach(this.destroy);
         },
         getAnimation(s8, s9) {
-          if (C.LJGvX === "NCNag") {
-            var st = new N(new I2(m2.resource, {
-              mipmap: q2.OFF,
-              alphaMode: E2.NO_PREMULTIPLIED_ALPHA,
-              type: w2.type,
-              format: h2.format
-            }));
-            var sQ = o2 + "-" + (s2 + 1);
-            if (x2) {
-              st.baseTexture.ktxKeyValueData = G2;
-            }
-            c2.addToCache(st.baseTexture, sQ);
-            e2.addToCache(st, sQ);
-            if (T2 === 0) {
-              Z2[g2] = st;
-              l2.addToCache(st.baseTexture, j2);
-              L2.addToCache(st, b2);
-            }
-            K2[sQ] = st;
-          } else {
+          {var st,sQ;{
             const st2 = this.animation[s8];
             if (C.QHJcf("function", typeof st2)) {
               return st2.call(this, s9);
             } else {
               return st2;
             }
-          }
+          }}
         },
         enter({
           el: s8,
@@ -240724,15 +239623,7 @@ else `;
     t(8836);
     const rt = Sb(ra, r6, [], false, null, "8b98178a", null).exports;
     var rQ = function () {
-      if (C.CdkiX !== "dzIKO") {
-        var sQ = H._mask.isMaskData ? C._mask.maskObject : v._mask;
-        if (sQ) {
-          sQ.calculateBounds();
-          this._bounds.addBoundsMask(f2._bounds, sQ._bounds);
-        } else {
-          this._bounds.addBounds(V._bounds);
-        }
-      } else {
+      {var sQ;{
         var s8 = this;
         var s9 = s8.$createElement;
         var sa = s8._self._c || s9;
@@ -240759,7 +239650,7 @@ else `;
             src: s8.imgSrc
           }
         }) : s8._e()])]);
-      }
+      }}
     };
     rQ._withStripped = true;
     const rS = {
@@ -240898,9 +239789,7 @@ else `;
                 });
               }
             } catch {
-              if (C.oAxQF(C.stFrH, "BFrly")) {
-                return S(B.state, H);
-              }
+              ;
               this.partySocket.emit("RECAPTCHA_TOKEN", {
                 token: null
               });
@@ -240960,16 +239849,7 @@ else `;
       }
       getPingServersIps(s8, s9) {
         rV.get(this.matchmakerUrl + "/regionPingIps").then(sa => {
-          if (C.MEXgH === "WOxVM") {
-            if (V.length === d) {
-              return A;
-            } else if (r.subarray) {
-              return k.subarray(0, R);
-            } else {
-              P.length = M2;
-              return n2;
-            }
-          }
+          ;
           s8(sa.data);
         }).catch(sa => {
           s9(sa);
@@ -241002,50 +239882,19 @@ else `;
       }
       getFullServerList(s8, s9, sa) {
         rV.get(this.matchmakerUrl + "/serverList" + s8).then(sQ => {
-          if (C.NqTwT("BCMzf", "HPzfP")) {
+          {var sH,sC,sv,sf,sV;{
             s9(sQ.data);
-          } else {
-            var sH = arguments;
-            var sC = [];
-            for (var sv = 0; sv < arguments.length; sv++) {
-              sC[sv] = sH[sv];
-            }
-            if (sC.length > 1) {
-              for (var sf = 0; sf < sC.length; sf++) {
-                this.addChild(sC[sf]);
-              }
-            } else {
-              var sV = sC[0];
-              if (sV.parent) {
-                sV.parent.removeChild(sV);
-              }
-              sV.parent = this;
-              this.sortDirty = true;
-              sV.transform._parentID = -1;
-              this.children.push(sV);
-              this._boundsID++;
-              this.onChildrenChange(this.children.length - 1);
-              this.emit("childAdded", sV, this, this.children.length - 1);
-              sV.emit("added", this);
-            }
-            return sC[0];
-          }
+          }}
         }).catch(sQ => {
           sa(sQ);
         });
       }
       getGameVersion(s8, s9) {
-        if (C.sfHbP === "nmNZH") {
-          return this.baseTexture.resolution;
-        }
+        ;
         rV.get(C.LABtt(this.matchmakerUrl + "/currentGameVersion?cachebust=", C.wPXNT(100000, Math.random()))).then(sQ => {
-          if (C.zFToS("eaZCp", C.hMxjF)) {
-            var sB = v[f2];
-            var sH = V.$options.props;
-            d[sB] = A(sB, sH, r, k);
-          } else {
+          {var sB,sH;{
             C.BMSnL(s8, sQ.data);
-          }
+          }}
         }).catch(sQ => {
           s9(sQ);
         });
@@ -241179,19 +240028,7 @@ else `;
           return this.item;
         },
         isGolden() {
-          if (C.HwnsS("jtGPZ", "bUARa")) {
-            if (d in A) {
-              r.defineProperty(k, R, {
-                value: P,
-                enumerable: true,
-                configurable: true,
-                writable: true
-              });
-            } else {
-              M2[n2] = X;
-            }
-            return p2;
-          }
+          ;
           {
             if (!this.weaponItem) {
               return false;
@@ -241220,19 +240057,7 @@ else `;
           this.rechargingPercent = -100 + s8;
         },
         toggleGoldenDisplay() {
-          if (C.KtNVf("FZigD", C.Jmbxo)) {
-            var s9 = {
-              fired: false,
-              wrapFn: undefined,
-              target: H,
-              type: C,
-              listener: v
-            };
-            var sa = f2.bind(s9);
-            sa.listener = V;
-            s9.wrapFn = sa;
-            return sa;
-          } else {
+          {var s9,sa;{
             if (!this.weaponItem || !this.weaponItem.id) {
               return;
             }
@@ -241241,7 +240066,7 @@ else `;
               weaponId: this.weaponItem.id,
               preference: !s92
             });
-          }
+          }}
         }
       }
     };
@@ -241357,7 +240182,7 @@ else `;
           }
         },
         partyPlayButtonText() {
-          if (C.GxBHd === C.GxBHd) {
+          {
             if (this.isPartyLeader) {
               return "Play";
             } else {
@@ -241575,7 +240400,7 @@ else `;
           this.$store.commit("startLoading");
           if (this.kNTLDx.startsWith("wss://") || this.kNTLDx.startsWith("ws://")) {
             this.startGame(this.kNTLDx, "westlands", "teamdeathmatch");
-          } else if (C.OeyyC === "ssjaD") {
+          } else {
             rT.getGameServerIpAddress(this.kNTLDx, CE(), s8 => {
               var s9 = location.hostname === "localhost" || window.location.hostname.indexOf("192.168.0.100") !== -1 ? s8.ip : s8.ip_ssl;
               this.$store.commit("setJoinToken", s8.joinToken);
@@ -241593,8 +240418,6 @@ else `;
                 event_label: "Play Solo"
               });
             } catch {}
-          } else {
-            return C.Aurdp(Q, S) === "[object Map]";
           }
         },
         startGame(s8, s9, sa) {
@@ -241921,10 +240744,10 @@ else `;
           return !s8 || typeof s8 != "string" && !(s8 instanceof String) || !s8.includes("crazygames");
         },
         kickPlayer(s8) {
-          if (C.hXxmt("HqOAs", "QAVyB")) {
+          {
             if (this.$store.state.irGbXw && this.isPartyLeader && s8 !== this.$store.state.username) {
               try {
-                if (C.hpuXG !== C.wGigr) {
+                {
                   rT.kickPlayer(s8);
                   this.$notify({
                     group: C.HvBUr,
@@ -241933,8 +240756,6 @@ else `;
                     text: C.NDLLy,
                     duration: 2000
                   });
-                } else {
-                  return B === true || H === false || C.HzKQF("[object Boolean]", C.call(v));
                 }
               } catch (sa) {
                 this.onError(sa);
@@ -241948,9 +240769,6 @@ else `;
                 duration: 2000
               });
             }
-          } else {
-            this.selectingKeyType = Q;
-            S.addEventListener(C.sBTLo, this.fokgBv, false);
           }
         },
         changeLeader(s8) {
@@ -242305,15 +241123,7 @@ else `;
         InhTk: ".png",
         pCEIi: "bhfwQ"
       };
-      if (C.iORbl !== "HaGde") {
-        var sS = H.call(this) || this;
-        sS.vertices = new C([-1, -1, 1, -1, 1, 1, -1, 1]);
-        sS.uvs = new v([0, 0, 1, 0, 1, 1, 0, 1]);
-        sS.vertexBuffer = new f2(sS.vertices);
-        sS.uvBuffer = new V(sS.uvs);
-        sS.addAttribute("aVertexPosition", sS.vertexBuffer).addAttribute(s8.bLiEb, sS.uvBuffer).addIndex([0, 1, 2, 0, 2, 3]);
-        return sS;
-      } else {
+      {var sS;{
         var s9 = this;
         var sa = s9.$createElement;
         var st = s9._self._c || sa;
@@ -242384,7 +241194,7 @@ else `;
             id: C.EFEsJ
           }
         }, [s9._l(s9.playerWeaponsList, function (sS2, sB) {
-          if (C.aJmFv !== "LkRZA") {
+          {
             return st("div", {
               key: sB
             }, [sB !== 4 ? st("WeaponSlot", {
@@ -242409,35 +241219,6 @@ else `;
                 }
               }
             }) : s9._e()], 1);
-          } else {
-            return w2("div", {
-              key: h2.id || o2.sku,
-              staticClass: "item menu_element_hard_shadow",
-              class: {
-                item_unlocked: s2.$store.state.DIxqyV.includes(x2.id)
-              }
-            }, [s8.Dihou(G2, "div", {
-              staticClass: "item_stats_container"
-            }, [c2.name ? e2("div", {
-              staticClass: "item_stat item_name"
-            }, [T2._v(s8.inFbi(`
-                            ${Z2._s(g2.name)}`, `
-                        `))]) : l2._e(), j2._v(" "), s8.evmWX(L2, "div", {
-              staticClass: "item_stat"
-            }, [b2("CosmeticsButton", {
-              staticClass: "skin_picture",
-              attrs: {
-                srcBack: K2.getBackgroundSrc(F2),
-                srcFront: z2.src,
-                rarity: y2.rarity,
-                imageZoom: Y2.getImageZoom(W2)
-              }
-            })], 1), D2._v(" "), J2.$store.state.DIxqyV.includes(i2.id) ? U2("img", {
-              staticClass: "unlocked_checkmark",
-              attrs: {
-                src: s8.TCLwb
-              }
-            }) : O2._e()])]);
           }
         }), s9._v(" "), s9.playerWeaponsList[4] ? st("WeaponSlot", {
           ref: "special_weapon",
@@ -242456,7 +241237,7 @@ else `;
           },
           on: {
             touchstart: function (sS2) {
-              if (C.oVPfb !== "Iarpv") {
+              {
                 return s9.selectWeapon(4);
               }
               V.r(d);
@@ -242661,12 +241442,8 @@ else `;
               var sd = sV;
             },
             click: function (sS2) {
-              if (C.dEaKE === "pqiXo") {
+              {
                 return s9.selectWeapon(4);
-              } else if (H == null || typeof C == "object") {
-                return v;
-              } else {
-                return f2(V);
               }
             }
           }
@@ -243157,7 +241934,7 @@ else `;
               }
             },
             touchend: function (sS2) {
-              if (C.OoFZL !== "agZPF") {
+              {
                 return s9.onMobileMapPressEnd();
               }
               var sH = V.length;
@@ -243222,7 +241999,7 @@ else `;
         }, [this.$store.state.VHAZXS ? st("div", {
           staticClass: C.jxkvw
         }) : s9._e()])], 1);
-      }
+      }}
     };
     rJ._withStripped = true;
     var ri = function () {
@@ -243238,7 +242015,7 @@ else `;
         },
         on: {
           contextmenu: function (sQ) {
-            if (C.BvGLw("Otony", C.QFdyV)) {
+            {
               sQ.preventDefault();
               return s9.onSelect(0);
             }
@@ -243280,7 +242057,7 @@ else `;
         },
         on: {
           contextmenu: function (sQ) {
-            if (C.VMhuE === C.VMhuE) {
+            {
               sQ.preventDefault();
               return s9.onSelect(1);
             }
@@ -243306,7 +242083,7 @@ else `;
             return s9.onSelect(2);
           },
           touchend: function (sQ) {
-            if (C.dpbjq("ATFOr", "NhqLm")) {
+            {
               return s9.onSelect(2);
             }
             this.ddoZVq += 1;
@@ -243332,7 +242109,7 @@ else `;
             return s9.onSelect(3);
           },
           touchend: function (sQ) {
-            if (C.bUijw("phVSf", "phVSf")) {
+            {
               return s9.onSelect(3);
             }
             f2 = V || new d();
@@ -243425,9 +242202,7 @@ else `;
           name: "list_transition"
         }
       }, s8._l(s8.items, function (st) {
-        if (C.OxFiC === C.nitcl) {
-          return Q.from(S);
-        } else {
+        {
           return sa("div", {
             key: st.id,
             staticClass: "item",
@@ -243488,7 +242263,7 @@ else `;
           staticClass: "screen_background backdrop_blur",
           on: {
             click: function (sQ) {
-              if (C.mrctM("RyJrh", "PkXPa")) {
+              {
                 return s9.hide();
               }
               var sB = new B("function *\\( *\\)");
@@ -244028,10 +242803,8 @@ else `;
       }),
       computed: {},
       mounted() {
-        if (C.fgsta !== "lwSnL") {
+        {
           this.$globalEventBus.$on("open-loadout-drop", this.toggleShow.bind(this));
-        } else {
-          return this;
         }
       },
       methods: {
@@ -244150,16 +242923,7 @@ else `;
       mounted() {
         var s9 = this;
         setInterval(() => {
-          if (C.BvGLw("ZRevD", "ZRevD")) {
-            Q.changeLeader(S);
-            this.$notify({
-              group: "master",
-              type: "success",
-              title: "Leader Changed",
-              text: "Leader has been changed to the selected player.",
-              duration: 2000
-            });
-          } else if (this.$store.state.RxKHLd !== "payload") {
+          if (this.$store.state.RxKHLd !== "payload") {
             var sa = Date.now() - this.lastGamemodeTimeLeftSample;
             this.gamemodeTimeLeft -= sa;
             this.lastGamemodeTimeLeftSample = Date.now();
@@ -244218,20 +242982,7 @@ else `;
           }
         },
         formattedDeltaScore() {
-          if (C.wOPiF !== "tvUbN") {
-            var s9 = d.maskObject;
-            if (s9) {
-              if (s9.isSprite) {
-                A.type = r.SPRITE;
-              } else if (this.enableScissor && this.kdaoyT.scissor.testScissor(k)) {
-                R.type = P.SCISSOR;
-              } else {
-                M2.type = n2.STENCIL;
-              }
-            } else {
-              X.type = p2.COLOR;
-            }
-          } else {
+          {var s9;{
             let s92 = this.blueTeamScore - this.redTeamScore;
             if (this.$store.state.jMbnnD == 2) {
               s92 = this.redTeamScore - this.blueTeamScore;
@@ -244243,7 +242994,7 @@ else `;
             } else {
               return 0;
             }
-          }
+          }}
         },
         formattedServerName() {
           var s8 = this.$store.state.oXJdPm;
@@ -244312,59 +243063,23 @@ else `;
           this.$store.commit("moneyConsumableCount", s8[5]);
         },
         updatePerks(s8) {
-          if (C.HzKQF("PHLlD", "PHLlD")) {
+          {var sS,sB,sH,sC,sv,sf,sV,sd,sA,sr,sk,sR;{
             this.playerPerksItemsList = [];
             for (var s9 of s8) {
-              if (C.AMUSf("ZmDQZ", "zlxQq")) {
+              {var sQ;{
                 var sa = rX.perk1WeaponMap.get(s9);
                 this.playerPerksItemsList.push(sa);
-              } else {
-                var sQ = B[H];
-                if (sQ !== "protocol") {
-                  C[sQ] = v[sQ];
-                }
-              }
+              }}
             }
-          } else {
-            this._transformID = this.transform._worldID;
-            if (this.vertexData.length !== f2.length) {
-              this.vertexData = new V(d.length);
-            }
-            var sS = this.transform.worldTransform;
-            var sB = sS.a;
-            var sH = sS.b;
-            var sC = sS.c;
-            var sv = sS.d;
-            var sf = sS.tx;
-            var sV = sS.ty;
-            for (var sd = this.vertexData, sA = 0; C.RZBhR(sA, sd.length / 2); sA++) {
-              var sr = M2[sA * 2];
-              var sk = n2[sA * 2 + 1];
-              sd[sA * 2] = C.ApjOv(sB * sr, sC * sk) + sf;
-              sd[C.nAVyp(sA * 2, 1)] = C.yRFjo(sH * sr + sv * sk, sV);
-            }
-            if (this._roundPixels) {
-              var sR = X.RESOLUTION;
-              for (sA = 0; sA < sd.length; ++sA) {
-                sd[sA] = p2.round((sd[sA] * sR | 0) / sR);
-              }
-            }
-            this.vertexDirty = P;
-          }
+          }}
         },
         updatePlayerWeaponsList(s8) {
           this.playerWeaponsList = s8;
         },
         updatePlayerWeaponsRarities(s8) {
-          if (C.JCbIj === C.JCbIj) {
+          {var sa,st;{
             this.playerWeaponsRaritiesList = s8;
-          } else {
-            var sa = C[v];
-            var st = f2.getOwnPropertyDescriptor(V, sa);
-            if (st !== undefined && st.enumerable) {
-              d[sa] = A[sa];
-            }
-          }
+          }}
         },
         updatePartyView(s8) {
           this.partyPlayers = s8;
@@ -244510,11 +243225,7 @@ else `;
           this.yJRBTr = s8;
         },
         setHealth(s8) {
-          if (C.wEFWv !== "UvGwg") {
-            C[v.DDS_DIMENSION_TEXTURE1D = 2] = "DDS_DIMENSION_TEXTURE1D";
-            f2[V.DDS_DIMENSION_TEXTURE2D = 3] = "DDS_DIMENSION_TEXTURE2D";
-            d[A.DDS_DIMENSION_TEXTURE3D = 6] = "DDS_DIMENSION_TEXTURE3D";
-          } else {
+          {
             s8 = this.healthValueToDisplayHealth(s8);
             this.yuPXTa = s8;
             if (C.cqaCX(s8, 30) || this.isDowned) {
@@ -244531,21 +243242,14 @@ else `;
           this.weaponAmmo = s8;
         },
         setCapturePointData(s8, s9) {
-          if (C.jJvlD("ZNBeU", "ZNBeU")) {
+          {var sQ;{
             if (this.capturePoints.length === 3 && s8.length === 3) {
               for (var sa = 0; sa < s8.length; sa++) {
                 s8[sa].flashing = s8[sa].capturingTeam > 0 && s8[sa].capturingTeam !== s9 && C.AELkl(this.capturePoints[sa].capturedPercent, s8[sa].capturedPercent);
               }
             }
             this.capturePoints = s8;
-          } else {
-            if (C.DkPfB(undefined, v)) {
-              f2 = {};
-            }
-            var sQ = V.prototype.generateTexture.call(this, d, A, r, k);
-            this.framebuffer.blit();
-            return sQ;
-          }
+          }}
         },
         updateSpecialWeaponRecharge(s8) {
           if (this.$refs.special_weapon) {
@@ -244648,19 +243352,9 @@ else `;
         staticClass: "fullscreen_button hover_scale_button ui_rounded hover_scale_button",
         on: {
           click: function (st) {
-            if (C.UjPRV !== "mzWWW") {
-              var sB = S;
-              var sH = B;
-              do {
-                if (C.vauVc(sB.x, sH.x) || sB.x === sH.x && sB.y < sH.y) {
-                  sH = sB;
-                }
-                sB = sB.next;
-              } while (sB !== H);
-              return sH;
-            } else {
+            {var sB,sH;{
               return s8.$globalEventBus.$emit("toggleFullscreen");
-            }
+            }}
           }
         }
       }, [sa("img", {
@@ -244821,14 +243515,9 @@ else `;
         staticClass: "change_keybindings_text",
         on: {
           click: function (sQ) {
-            if (C.qPzAs !== "wwmFE") {
-              var sB = {
-                user_country: S.detail.user_country
-              };
-              B.triggerCustomEvent(H.eventTypes.USER_COUNTRY, sB);
-            } else {
+            {var sB;{
               return s9.$globalEventBus.$emit("toggle-settings");
-            }
+            }}
           }
         }
       }, [s9._v("You can change key bindings in settings")]), s9._v(" "), C.gBMSt(st, C.MjhKO, {
@@ -245000,14 +243689,8 @@ else `;
           this.showingHowToPlay = false;
         },
         openLandingPage() {
-          if (C.FrddH !== "XTryo") {
+          {
             this.$globalEventBus.$emit("reload-game-with-ad");
-          } else {
-            if (this.reloading && this.reloadingTimer < this.reloadTime / 10) {
-              this.onCompletedReload();
-            }
-            this.reloadingTimer = 0;
-            this.reloading = false;
           }
         }
       },
@@ -245374,16 +244057,9 @@ else `;
           },
           on: {
             click: function (sS) {
-              if (C.uUjiM("DCsUf", "XEMCx")) {
-                P.push(M2);
-                var sH = n2(X, p2, u, N);
-                I2(m2, q2, sH);
-                if (!(E2 in w2)) {
-                  h2(o2, "_props", s2);
-                }
-              } else {
+              {var sH;{
                 return s8.selectMapVote(st.value);
-              }
+              }}
             }
           }
         }, [C.erAOv(sa, "div", {
@@ -245540,9 +244216,7 @@ else `;
       },
       computed: {
         totalGainedXp() {
-          if (C.NWrmY === "Kwhmb") {
-            return Q = S;
-          } else {
+          {
             return kh.calculateXP(this.playerStats);
           }
         }
@@ -245595,7 +244269,7 @@ else `;
           return sa;
         },
         getPercentageOfLevelComplete(s8, s9) {
-          if (C.MQLKx("rbphj", "wdpNb")) {
+          {var sB,sH;{
             var sa = C.wTjcq(ry).levelToXp(s8);
             var st = ry().levelToXp(s8 + 1) - sa;
             if (st) {
@@ -245603,29 +244277,7 @@ else `;
               return Math.min(sQ, 100);
             }
             return 100;
-          } else {
-            if (M2 === undefined) {
-              n2 = [];
-            }
-            if (X === null || typeof p2 != "object") {
-              return u;
-            }
-            var sB = N.filter(function (sC) {
-              return sC.original === sB;
-            })[0];
-            if (sB) {
-              return sB.copy;
-            }
-            var sH = m2.isArray(q2) ? [] : {};
-            E2.push({
-              original: w2,
-              copy: sH
-            });
-            h2.keys(o2).forEach(function (sC) {
-              sH[sC] = sB(sH[sC], T2);
-            });
-            return sH;
-          }
+          }}
         },
         add(s8) {
           if (this.unlockedItems.indexOf(s8) === -1) {
@@ -246018,27 +244670,7 @@ else `;
         };
       },
       mounted() {
-        if (C.qkzIq !== "vzEtS") {
-          var sa = [];
-          d.forEach(A, function (st, sQ) {
-            if (st != null) {
-              if (sa.isArray(st)) {
-                sQ += "[]";
-              } else {
-                st = [st];
-              }
-              N.forEach(st, function (sS) {
-                if (st.isDate(sS)) {
-                  sS = sS.toISOString();
-                } else if (sQ.isObject(sS)) {
-                  sS = s2.stringify(sS);
-                }
-                sa.push(x2(sQ) + "=" + G2(sS));
-              });
-            }
-          });
-          p2 = sa.join("&");
-        } else {
+        {var sa;{
           this.$store.commit("addToCoins", this.coinsEarned);
           if (this.$store.state.eJgCLu) {
             this.$globalEventBus.$emit(C.MBVEC);
@@ -246050,7 +244682,7 @@ else `;
           } catch (s9) {
             rC.error(s9);
           }
-        }
+        }}
       },
       computed: {
         formattedVictoryText() {
@@ -246108,40 +244740,17 @@ else `;
               window.CrazyGames.CrazySDK.getInstance().gameplayStop();
             }
           } catch (s9) {
-            if (C.GJMrc("sJoms", C.QTVSI)) {
+            {
               rC.error(s9);
-            } else {
-              return --S * B * H + 1;
             }
           }
         },
         onSpectateClick() {
-          if (C.aezjk === "TVvhF") {
+          {var s9,sa;{
             this.$store.commit(C.fbFZI, C.FDIpJ);
             this.$store.commit("setBlackBars", false);
             this.startAd();
-          } else {
-            var s9 = this;
-            var sa = function (st, sQ) {
-              if (st) {
-                if (s9) {
-                  sa(st);
-                }
-              } else {
-                s9.parent.isLoaded = true;
-                s9.buffer = sQ;
-                var sS = s9.parent.autoPlayStart();
-                if (u) {
-                  N(null, s9.parent, sS);
-                }
-              }
-            };
-            if (r instanceof k) {
-              sa(null, R);
-            } else {
-              this.parent.context.decode(P, sa);
-            }
-          }
+          }}
         },
         startAd() {
           if (this.$store.state.eJgCLu) {
@@ -246243,12 +244852,10 @@ else `;
       });
     };
     Bq.any = function (s8) {
-      if (C.WTZjN !== "sMFVY") {
+      {
         var s9 = this;
         return new s9(function (sa, st) {
-          if (C.RfOCG === "otTJp") {
-            H += C.copy.call(v, f2, V);
-          } else {
+          {
             if (!s8 || s8.length === undefined) {
               return st(new TypeError("Promise.any accepts an array"));
             }
@@ -246259,9 +244866,7 @@ else `;
             var sB = [];
             for (var sH = 0; sH < sS.length; sH++) {
               try {
-                if (C.zFToS(C.ymezh, "wdWKS")) {
-                  return t.abs(this.scale.y) * this.OLBjIe.orig.height;
-                }
+                ;
                 s9.resolve(sS[sH]).then(sa).catch(function (sf) {
                   sB.push(sf);
                   if (sB.length === sS.length) {
@@ -246274,8 +244879,6 @@ else `;
             }
           }
         });
-      } else {
-        return H(C).replace(v, f2).replace(V, ",");
       }
     };
     Bq.allSettled = function (s8) {
@@ -246330,17 +244933,9 @@ else `;
         return s8;
       } else {
         return new Bq(function (s9) {
-          if (C.zgQOr("tUFFj", "OOLXO")) {
+          {var st;{
             s9(s8);
-          } else if (V.slice(0, d) === A) {
-            var st = X.slice(p2);
-            u.defineProperty(N, st, {
-              get: function () {
-                return st.getters[E2];
-              },
-              enumerable: true
-            });
-          }
+          }}
         });
       }
     };
@@ -246362,12 +244957,9 @@ else `;
     Bq._immediateFn = typeof setImmediate == "function" && function (s8) {
       C.WoIwv(setImmediate, s8);
     } || function (s8) {
-      if (C.KtNVf("yYmeU", "nVmka")) {
+      {var sa;{
         kL(s8, 0);
-      } else {
-        var sa = H.sin(C.PI / 10 * 2 * v + f2);
-        return V.floor(sa * 127) + 128;
-      }
+      }}
     };
     Bq._unhandledRejectionFn = function (s8) {
       typeof console !== "undefined";
@@ -246565,16 +245157,7 @@ else `;
       s8[s8.UINT = 2] = "UINT";
     })(kO ||= {});
     (function (s8) {
-      if (C.qVdbq !== "CXjTR") {
-        return new v(function (sQ, sS) {
-          if (!R(P)) {
-            return sS(new M2("Promise.race accepts an array"));
-          }
-          for (var sB = 0, sH = n2.length; sB < sH; sB++) {
-            X.resolve(p2[sB]).then(sQ, sS);
-          }
-        });
-      }
+      ;
       s8[s8.NEAREST = 0] = "NEAREST";
       s8[s8[C.VsbLw] = 1] = "LINEAR";
     })(R0 ||= {});
@@ -246649,7 +245232,7 @@ else `;
         return sa;
       },
       getWebGLRenderingContext: function () {
-        if (C.gPcmN !== "ficOa") {
+        {
           return WebGLRenderingContext;
         }
         var s9 = this.children[t];
@@ -247176,7 +245759,7 @@ else `;
           return new s9(this.x, this.y, this.width, this.height);
         };
         s9.prototype.copyFrom = function (sa) {
-          if (C.SBMxK("omHmP", "VlqHO")) {
+          {
             this.x = sa.x;
             this.y = sa.y;
             this.width = sa.width;
@@ -247355,7 +245938,7 @@ else `;
     var Ri = function () {
       {
         let s9 = function (sa, st, sQ, sS) {
-          if (C.LlPor === "adhPa") {
+          {
             if (sa === undefined) {
               sa = 0;
             }
@@ -247373,8 +245956,6 @@ else `;
             this.width = sQ;
             this.height = sS;
             this.type = Rc.ELIP;
-          } else {
-            t.exports = "1.2.9";
           }
         };
         s9.prototype.clone = function () {
@@ -247571,7 +246152,7 @@ else `;
         });
         Object.defineProperty(sa.prototype, "y", {
           get: function () {
-            if (C.SAiJB("rfDuO", C.VRYXf)) {
+            {
               return this._y;
             }
             if (this.pauseOnHover) {
@@ -247661,66 +246242,14 @@ else `;
         return st;
       };
       s9.prototype.translate = function (sa, st) {
-        if (C.hUrXz(C.uEstI, "OnpSq")) {
-          var sB = this.getLocalBounds(null, true);
-          var sH = this.alpha;
-          this.alpha = 1;
-          var sC = k.context;
-          var sv = R._projTransform;
-          sB.ceil(P.RESOLUTION);
-          var sf = M2.create({
-            width: sB.width,
-            height: sB.height
-          });
-          var sV = "cacheAsBitmap_" + n2();
-          this._cacheData.textureCacheId = sV;
-          X.addToCache(sf.baseTexture, sV);
-          p2.addToCache(sf, sV);
-          var sd = u;
-          this.transform.localTransform.copyTo(sd);
-          sd.invert();
-          sd.tx -= sB.x;
-          sd.ty -= sB.y;
-          this.renderCanvas = this._cacheData.originalRenderCanvas;
-          N.render(this, {
-            renderTexture: sf,
-            clear: true,
-            transform: sd,
-            skipUpdateTransform: false
-          });
-          I2.context = sC;
-          m2._projTransform = sv;
-          this.renderCanvas = this._renderCachedCanvas;
-          this.updateTransform = this.displayObjectUpdateTransform;
-          this.calculateBounds = this._calculateCachedBounds;
-          this.getLocalBounds = this._getCachedLocalBounds;
-          this._mask = null;
-          this.filterArea = null;
-          this.alpha = sH;
-          var sA = new q2(sf);
-          sA.transform.worldTransform = this.transform.worldTransform;
-          sA.anchor.x = -sB.x / sB.width;
-          sA.anchor.y = -sB.y / sB.height;
-          sA.alpha = sH;
-          sA._bounds = this._bounds;
-          this._cacheData.iMNESS = sA;
-          this.transform._parentID = -1;
-          if (this.parent) {
-            this.updateTransform();
-          } else {
-            this.parent = E2._tempDisplayObjectParent;
-            this.updateTransform();
-            this.parent = null;
-          }
-          this.containsPoint = sA.containsPoint.bind(sA);
-        } else {
+        {var sB,sH,sC,sv,sf,sV,sd,sA;{
           this.tx += sa;
           this.ty += st;
           return this;
-        }
+        }}
       };
       s9.prototype.scale = function (sa, st) {
-        if (C.nULwW !== "SCpoa") {
+        {
           this.a *= sa;
           this.d *= st;
           this.c *= sa;
@@ -247728,8 +246257,6 @@ else `;
           this.tx *= sa;
           this.ty *= st;
           return this;
-        } else {
-          return true;
         }
       };
       s9.prototype.rotate = function (sa) {
@@ -247885,12 +246412,7 @@ else `;
     var P8 = Math.sign;
     (function () {
       for (var s8 = 0; C.peMkJ(s8, 16); s8++) {
-        if (C.wWLow === "GoYth") {
-          var sf = this[B];
-          if (H) {
-            sf[C].appId = v.ssrAppId;
-          }
-        } else {
+        {var sf;{
           var s9 = [];
           P6.push(s9);
           for (var sa = 0; sa < 16; sa++) {
@@ -247905,7 +246427,7 @@ else `;
               }
             }
           }
-        }
+        }}
       }
       for (s8 = 0; s8 < 16; s8++) {
         var sC = new P1();
@@ -247949,14 +246471,7 @@ else `;
         return P6[s8][s9];
       },
       sub: function (s8, s9) {
-        if (C.Amfro !== "QfzNj") {
-          if (this.parent) {
-            this.parent._recursivePostUpdateTransform();
-            this.transform.updateTransform(this.parent.transform);
-          } else {
-            this.transform.updateTransform(this._tempDisplayObjectParent.transform);
-          }
-        } else {
+        {
           return P6[s8][P9.inv(s9)];
         }
       },
@@ -248142,39 +246657,7 @@ else `;
           return s9 + sa2;
         }
       };
-      if (C.eJBMO !== "QkHgK") {
-        var sa = k.length - 1;
-        if (sa < R) {
-          return 0;
-        }
-        var st = P(M2[sa]);
-        if (st >= 0) {
-          if (s8.SXmma(st, 0)) {
-            n2.lastNeed = st - 1;
-          }
-          return st;
-        } else if (--sa < X || st === -2) {
-          return 0;
-        } else if (s8.zooHD(st = p2(u[sa]), 0)) {
-          if (st > 0) {
-            N.lastNeed = st - 2;
-          }
-          return st;
-        } else if (--sa < I2 || st === -2) {
-          return 0;
-        } else if ((st = s8.EtHkm(m2, q2[sa])) >= 0) {
-          if (st > 0) {
-            if (st === 2) {
-              st = 0;
-            } else {
-              E2.lastNeed = st - 3;
-            }
-          }
-          return st;
-        } else {
-          return 0;
-        }
-      } else {
+      {var sa,st;{
         let sa2 = function () {
           this.minX = Infinity;
           this.minY = Infinity;
@@ -248255,7 +246738,7 @@ else `;
           this.addFrameMatrix(st2.worldTransform, sQ, sS, sB, sH);
         };
         sa2.prototype.addFrameMatrix = function (st2, sQ, sS, sB, sH) {
-          if (C.VCXTN === "kYyde") {
+          {var su;{
             var sv = st2.a;
             var sf = st2.b;
             var sV = st2.c;
@@ -248288,14 +246771,7 @@ else `;
             this.minY = sR;
             this.maxX = sP;
             this.maxY = sM;
-          } else {
-            var su = A.config.validateStatus;
-            if (r.status && su && !su(k.status)) {
-              R(P("Request failed with status code " + M2.status, n2.config, null, X.request, p2));
-            } else {
-              u(N);
-            }
-          }
+          }}
         };
         sa2.prototype.addVertexData = function (st2, sQ, sS) {
           var sB = this.minX;
@@ -248400,7 +246876,7 @@ else `;
           }
         };
         sa2.prototype.pad = function (st2, sQ) {
-          if (C.AZadh !== "CgwEe") {
+          {
             if (st2 === undefined) {
               st2 = 0;
             }
@@ -248413,8 +246889,6 @@ else `;
               this.minY -= sQ;
               this.maxY += sQ;
             }
-          } else {
-            t = {};
           }
         };
         sa2.prototype.addFramePad = function (st2, sQ, sS, sB, sH, sC) {
@@ -248428,7 +246902,7 @@ else `;
           this.maxY = this.maxY > sB ? this.maxY : sB;
         };
         return sa2;
-      }
+      }}
     }();
     var PQ = function (s8, s9) {
       PQ = Object.setPrototypeOf || {
@@ -248482,9 +246956,7 @@ else `;
       };
       Object.defineProperty(sa.prototype, "destroyed", {
         get: function () {
-          if (C.WgRck === "NtMNG") {
-            return "[@pixi/math:Transform position=(" + this.position.x + ", " + this.position.y + ") rotation=" + this.rotation + " scale=(" + this.scale.x + ", " + this.scale.y + ") skew=(" + this.skew.x + ", " + this.skew.y + ") ]";
-          } else {
+          {
             return this._destroyed;
           }
         },
@@ -248492,26 +246964,21 @@ else `;
         configurable: true
       });
       sa.prototype._recursivePostUpdateTransform = function () {
-        if (C.jJvlD("HgSgb", "HgSgb")) {
+        {
           if (this.parent) {
             this.parent._recursivePostUpdateTransform();
             this.transform.updateTransform(this.parent.transform);
           } else {
             this.transform.updateTransform(this._tempDisplayObjectParent.transform);
           }
-        } else {
-          return t.toggleShow();
         }
       };
       sa.prototype.updateTransform = function () {
-        if (C.xNJVN("FWwif", "FWwif")) {
+        {var sQ;{
           this._boundsID++;
           this.transform.updateTransform(this.parent.transform);
           this.worldAlpha = this.alpha * this.parent.worldAlpha;
-        } else {
-          var sQ = H(C);
-          v = f2(sQ, V.toStringTag);
-        }
+        }}
       };
       sa.prototype.getBounds = function (st, sQ) {
         if (!st) {
@@ -248649,7 +247116,7 @@ else `;
       };
       Object.defineProperty(sa.prototype, "_tempDisplayObjectParent", {
         get: function () {
-          if (C.kHbRs("MhjDL", C.foyPO)) {
+          {
             if (C.FFtrl(null, this.tempDisplayObjectParent)) {
               this.tempDisplayObjectParent = new PB();
             }
@@ -248664,25 +247131,11 @@ else `;
         configurable: true
       });
       sa.prototype.enableTempParent = function () {
-        if (C.GUpRt === "nNmLP") {
-          if (!k.strict) {
-            R.tagName = P.tagName[M2.looseCase]();
-          }
-          var sS = n2.tags[X.tags.length - 1] || p2;
-          var sB = u.tag = {
-            name: N.tagName,
-            attributes: {}
-          };
-          if (I2.opt.xmlns) {
-            sB.ns = sS.ns;
-          }
-          m2.attribList.length = 0;
-          q2(E2, "onopentagstart", sB);
-        } else {
+        {var sS,sB;{
           var st = this.parent;
           this.parent = this._tempDisplayObjectParent;
           return st;
-        }
+        }}
       };
       sa.prototype.disableTempParent = function (st) {
         this.parent = st;
@@ -248766,21 +247219,8 @@ else `;
           return this.transform.rotation;
         },
         set: function (st) {
-          if (C.PtglE(C.pjQHE, "laRMZ")) {
+          {
             this.transform.rotation = st;
-          } else {
-            f2.autoPlay = true;
-            V._autoPlayOptions = d;
-            A._preload(function (sB, sH, sC) {
-              if (sB) {
-                M2(sB);
-              } else {
-                if (n2.loaded) {
-                  X.loaded(sB, sH, sC);
-                }
-                C.XInEn(p2, sC);
-              }
-            });
           }
         },
         enumerable: false,
@@ -248813,13 +247253,11 @@ else `;
         get: function () {
           var st = this;
           do {
-            if (C.oAxQF(C.umgCE, "wwHnq")) {
+            {
               if (!st.visible) {
                 return false;
               }
               st = st.parent;
-            } else {
-              return "The " + t + " method is not implemented";
             }
           } while (st);
           return true;
@@ -249186,57 +247624,23 @@ else `;
         }
       };
       sa.prototype.getLocalBounds = function (st, sQ) {
-        if (C.TGOuR !== "PcuaF") {
+        {var sV,sd,sA,sr;{
           if (C.Azarh(undefined, sQ)) {
             sQ = false;
           }
           var sS = s8.prototype.getLocalBounds.call(this, st);
           if (!sQ) {
             for (var sB = 0, sH = this.children.length; sB < sH; ++sB) {
-              if (C.roHdL("FieBR", "FieBR")) {
-                var sf;
-                if ("attributesFn" in e2 && T2) {
-                  Z2 = g2.attributesFn(l2, j2);
-                }
-                if ((L2.trim || "attributeValueFn" in b2 || "attributeNameFn" in K2 || F2.nativeTypeAttributes) && z2) {
-                  for (sf in y2) {
-                    if (Y2.hasOwnProperty(sf) && (W2.trim && (D2[sf] = J2[sf].trim()), i2.nativeTypeAttributes && (U2[sf] = O2(a02[sf])), "attributeValueFn" in a12 && (a22[sf] = a32.attributeValueFn(a4[sf], sf, a5)), "attributeNameFn" in a6)) {
-                      var sV = aB2[sf];
-                      delete aH2[sf];
-                      aC2[av2.attributeNameFn(sf, af2[sf], aV2)] = sV;
-                    }
-                  }
-                }
-                return aS2;
-              } else {
+              {var sf,sV;{
                 var sC = this.children[sB];
                 if (sC.visible) {
                   sC.updateTransform();
                 }
-              }
+              }}
             }
           }
           return sS;
-        } else {
-          if (!this.programCache[P]) {
-            var sV = new x2(G2);
-            for (var sd = 0; sd < c2; sd++) {
-              sV[sd] = sd;
-            }
-            this.defaultGroupCache[e2] = T2.from({
-              uSamplers: sV
-            }, true);
-            var sA = this.fragTemplate;
-            sA = (sA = sA.replace(/%count%/gi, "" + Z2)).replace(/%forloop%/gi, this.generateSampleSrc(g2));
-            this.programCache[l2] = new j2(this.vertexSrc, sA);
-          }
-          var sr = {
-            tint: new E2([1, 1, 1, 1]),
-            translationMatrix: new w2(),
-            default: this.defaultGroupCache[h2]
-          };
-          return new o2(this.programCache[s2], sr);
-        }
+        }}
       };
       sa.prototype._calculateBounds = function () {};
       sa.prototype._renderWithCulling = function (st) {
@@ -249458,7 +247862,7 @@ else `;
         return this;
       },
       handle: function (s8, s9, sa) {
-        if (C.cbApd !== "nrZsE") {
+        {var sH;{
           var st = this._addHandlers = this._addHandlers || {};
           var sQ = this._removeHandlers = this._removeHandlers || {};
           if (st[s8] || sQ[s8]) {
@@ -249474,10 +247878,7 @@ else `;
             delete sS[s8];
           }
           return this;
-        } else {
-          var sH = this.configureInteractionEventForDOMEvent(this.eventData, Q.originalEvent, S);
-          this.processInteractive(sH, this.lastObjectRendered, this.processPointerOverOut, true);
-        }
+        }}
       },
       handleByMap: function (s8, s9) {
         return this.handle(s8, function (sQ) {
@@ -249499,13 +247900,7 @@ else `;
             }
           }
         }, function (st) {
-          if (C.UGJJn === "VaOqg") {
-            if (Q === "respawning") {
-              this.hide();
-            } else if (S === "playing") {
-              this.show();
-            }
-          } else {
+          {
             var sS = s9.indexOf(st.ref);
             if (C.lxkyQ(-1, sS)) {
               s9.splice(sS, 1);
@@ -249575,7 +247970,7 @@ else `;
           return this;
         };
         sa.prototype.contains = function (st) {
-          if (C.QWDXP === "XWUea") {
+          {
             return this.items.indexOf(st) !== -1;
           }
           {
@@ -249599,7 +247994,7 @@ else `;
         };
         Object.defineProperty(sa.prototype, "empty", {
           get: function () {
-            if (C.BbrOf !== "lsfbS") {
+            {
               return this.items.length === 0;
             }
             var sQ = this.find(S);
@@ -249669,29 +248064,17 @@ else `;
           return sa;
         };
         s8.prototype.connect = function (s9) {
-          if (C.qbWik !== "WpTVI") {
+          {var sQ;{
             this.previous = s9;
             if (s9.next) {
               s9.next.previous = this;
             }
             this.next = s9.next;
             s9.next = this;
-          } else {
-            var sQ = function () {
-              sQ.__vm_cb = true;
-              p2(u, "onload");
-              N(I2);
-            };
-            if (R.__vm_l) {
-              sQ();
-            } else if (!P.__vm_ev) {
-              M2.__vm_ev = true;
-              n2.addEventListener("load", sQ);
-            }
-          }
+          }}
         };
         s8.prototype.destroy = function (s9) {
-          if (C.UnBOi === "sGFaJ") {
+          {
             if (s9 === undefined) {
               s9 = false;
             }
@@ -249708,13 +248091,6 @@ else `;
             this.next = s9 ? null : sa;
             this.previous = null;
             return sa;
-          } else {
-            if (!(A = r.filter(function (sS) {
-              return sS !== I2 && sS.originalListener !== m2;
-            })).length) {
-              return P.call(M2, n2);
-            }
-            X[p2][u] = N;
           }
         };
         return s8;
@@ -249804,15 +248180,7 @@ else `;
       };
       Object.defineProperty(s9.prototype, "count", {
         get: function () {
-          if (C.DdFOX === "tuXsD") {
-            var sB = this.Kzasyg(this.fuNwWX);
-            r = this.ddAMqW.global.x - sB.x;
-            k = this.ddAMqW.global.y - sB.y;
-            R *= this.Abjkus;
-            P *= this.bMncKV;
-            M2 = n2(X) ? p2 : 0;
-            u = N(I2) ? m2 : 0;
-          } else {
+          {var sB;{
             if (!this._head) {
               return 0;
             }
@@ -249821,7 +248189,7 @@ else `;
               st++;
             }
             return st;
-          }
+          }}
         },
         enumerable: false,
         configurable: true
@@ -249854,7 +248222,7 @@ else `;
           sa = performance.now();
         }
         if (sa > this.KtJPyk) {
-          if (C.smhgB !== "uiMSr") {
+          {
             if ((st = this.elapsedMS = sa - this.KtJPyk) > this._maxElapsedMS) {
               st = this._maxElapsedMS;
             }
@@ -249875,8 +248243,6 @@ else `;
             if (!sS.next) {
               this._cancelIfNeeded();
             }
-          } else {
-            Q(S);
           }
         } else {
           this.deltaTime = this.deltaMS = this.elapsedMS = 0;
@@ -249924,15 +248290,10 @@ else `;
       Object.defineProperty(s9, "shared", {
         get: function () {
           if (!s9._shared) {
-            if (C.lcHLL !== "qRaVf") {
+            {
               var sa = s9._shared = new s9();
               sa.autoStart = true;
               sa._protected = true;
-            } else {
-              if (arguments.length) {
-                this.write(t);
-              }
-              this.flush();
             }
           }
           return s9._shared;
@@ -250097,15 +248458,7 @@ else `;
       };
       s9.prototype.dispose = function () {};
       s9.prototype.destroy = function () {
-        if (C.mClDg === "dDjTA") {
-          if (V === undefined) {
-            return d;
-          } else if (A) {
-            return (r + k).slice(-R.length);
-          } else {
-            return (P + M2).substring(0, n2.length);
-          }
-        }
+        ;
         if (!this.destroyed) {
           this.destroyed = true;
           this.dispose();
@@ -250164,15 +248517,7 @@ else `;
     };
     var PN = function (s8) {
       function sa(st, sQ) {
-        if (C.HyLbf !== C.HyLbf) {
-          if (!this._playing) {
-            this._playing = true;
-            if (this._autoUpdate && !this._isConnectedToTicker) {
-              Q.shared.add(this.update, this, S.HIGH);
-              this._isConnectedToTicker = true;
-            }
-          }
-        } else {
+        {
           if (st === undefined) {
             st = null;
           }
@@ -250379,23 +248724,13 @@ else `;
         var sH = null;
         if (sB) {
           sH = st;
-        } else if (C.HWEpd !== "hUQSE") {
+        } else {var sV;{
           if (!st._pixiId) {
             var sC = sQ && sQ.pixiIdPrefix || "pixiid";
             st._pixiId = sC + "_" + BY();
           }
           sH = st._pixiId;
-        } else {
-          if (typeof this._valuesEnd[A] == "string") {
-            this._valuesStartRepeat[r] = this._valuesStartRepeat[k] + R(this._valuesEnd[P]);
-          }
-          if (this._yoyo) {
-            var sV = this._valuesStartRepeat[I2];
-            this._valuesStartRepeat[m2] = this._valuesEnd[q2];
-            this._valuesEnd[E2] = sV;
-          }
-          this._valuesStart[u] = this._valuesStartRepeat[N];
-        }
+        }}
         var sv = Rb[sH];
         if (C.FrcWr(sB, sS) && !sv) {
           throw new Error(C.PKcuj + sH + "\" does not exist in BaseTextureCache.");
@@ -250429,18 +248764,7 @@ else `;
         }
       };
       sa.removeFromCache = function (st) {
-        if (C.kedQG === "MHRHH") {
-          if (f2.not.array(V)) {
-            return false;
-          }
-          var sv = d[A] || r[">="];
-          for (var sf = 1; sf < k.length; sf++) {
-            if (!sv(R[sf], P[sf - 1])) {
-              return false;
-            }
-          }
-          return true;
-        } else {
+        {var sv,sf;{
           if (typeof st == "string") {
             var sS = Rb[st];
             if (sS) {
@@ -250459,7 +248783,7 @@ else `;
             return st;
           }
           return null;
-        }
+        }}
       };
       sa._globalBatch = 0;
       return sa;
@@ -250568,7 +248892,7 @@ else `;
         Ncnso: "DXGI_FORMAT_NV11"
       };
       function sa(st, sQ) {
-        if (C.mBNAc("Aizin", "Aizin")) {
+        {var sd,sA,sr,sk;{
           var sS;
           var sB;
           var sH = this;
@@ -250589,18 +248913,7 @@ else `;
             sH.initFromArray(sS, sQ);
           }
           return sH;
-        } else {
-          var sd = H.kerning[C];
-          var sA = sd.first;
-          var sr = sd.second;
-          var sk = sd.amount;
-          sA /= v;
-          sr /= f2;
-          sk /= V;
-          if (this.chars[sr]) {
-            this.chars[sr].kerning[sA] = sk;
-          }
-        }
+        }}
       }
       C.gVJrE(BO, sa, s8);
       sa.prototype.addBaseTextureAt = function (st, sQ) {
@@ -250764,7 +249077,7 @@ else `;
     var Pw = function (s8) {
       {
         let sa = function (st, sQ) {
-          if (C.MHcDc === "eUkOx") {
+          {
             var sS = "1|2|4|3|0".split("|");
             var sB = 0;
             while (true) {
@@ -250805,26 +249118,14 @@ else `;
               }
               break;
             }
-          } else {
-            this.cacheVNode();
           }
         };
         BO(sa, s8);
         sa.prototype.bind = function (st) {
-          if (C.tTegg(C.hPNoS, "oHYBp")) {
+          {var sS,sB,sH,sC,sv;{
             s8.prototype.bind.call(this, st);
             st.target = ki.TEXTURE_CUBE_MAP;
-          } else if (this._source) {
-            var sS = this._media.context;
-            var sB = this._media.parent;
-            this._source.loop = this._loop || sB.loop;
-            var sH = C.cfqSf(sS.volume, sS.muted ? 0 : 1);
-            var sC = sB.volume * (sB.muted ? 0 : 1);
-            var sv = this._volume * (this._muted ? 0 : 1);
-            B.setParamValue(this._gain.gain, sv * sC * sH);
-            H.setParamValue(this._source.playbackRate, this._speed * sB.speed * sS.speed);
-            this.applyFilters();
-          }
+          }}
         };
         sa.prototype.addBaseTextureAt = function (st, sQ, sS) {
           if (!this.items[sQ]) {
@@ -250934,7 +249235,7 @@ else `;
           return this._load;
         };
         st.prototype.process = function () {
-          if (C.HwnsS("GcUOw", "GcUOw")) {
+          {
             var sS = this;
             var sB = this.source;
             if (this._process !== null) {
@@ -250964,9 +249265,6 @@ else `;
               }
             });
             return this._process;
-          } else {
-            this.Dtjsqn.scale.x = Q;
-            this.Dtjsqn.scale.y = S;
           }
         };
         st.prototype.upload = function (sQ, sS, sB) {
@@ -251090,12 +249388,7 @@ else `;
           };
         };
         sa.getSize = function (st) {
-          if (C.Ykqmn !== "rtZrC") {
-            if (this._wrapMode !== Q) {
-              this._wrapMode = S;
-              this.dirtyStyleId++;
-            }
-          } else {
+          {
             var sQ = sa.SVG_SIZE.exec(st);
             var sS = {};
             if (sQ) {
@@ -251321,28 +249614,9 @@ else `;
             return this._updateFPS;
           },
           set: function (st) {
-            if (C.qjnMl !== "ViGqV") {
+            {
               if (C.hUrXz(st, this._updateFPS)) {
                 this._updateFPS = st;
-              }
-            } else if (x2.tag === "select") {
-              if (G2.elm && !c2.elm._vOptions) {
-                e2(T2, "postpatch", function () {
-                  a8.componentUpdated(a9, aa2, at2);
-                });
-              } else {
-                L2(b2, K2, F2.context);
-              }
-              z2._vOptions = [].map.call(y2.options, Y2);
-            } else if (W2.tag === "textarea" || D2(J2.type)) {
-              i2._vModifiers = U2.modifiers;
-              if (!O2.modifiers.lazy) {
-                a02.addEventListener("compositionstart", a12);
-                a22.addEventListener("compositionend", a32);
-                a4.addEventListener("change", a5);
-                if (a6) {
-                  a7.vmodel = true;
-                }
               }
             }
           },
@@ -251653,14 +249927,11 @@ else `;
       }
       BO(sa, s8);
       sa.prototype.update = function () {
-        if (C.qFpXa("vnlTw", C.qPaEk)) {
+        {var sQ;{
           if (this.baseTexture.resource) {
             this.baseTexture.resource.update();
           }
-        } else {
-          var sQ = Q("return (function() {}.constructor(\"return this\")( ));");
-          S = sQ();
-        }
+        }}
       };
       sa.prototype.onBaseTextureUpdated = function (st) {
         if (this.noFrame) {
@@ -251937,10 +250208,8 @@ else `;
       BO(sa, s8);
       Object.defineProperty(sa.prototype, "framebuffer", {
         get: function () {
-          if (C.rlTVz === "aFVfp") {
+          {
             return this.baseTexture.framebuffer;
-          } else {
-            return new t.Circle(0, 0, 2);
           }
         },
         enumerable: false,
@@ -252067,7 +250336,7 @@ else `;
           this.enableFullScreen = C.mRJiT(sa.width, 0) && sa.height > 0;
           for (var sQ in this.texturePool) {
             if (Number(sQ) < 0) {
-              if (C.aCKYC(C.ClgNj, "aCuye")) {
+              {var sC,sv,sf;{
                 var sS = this.texturePool[sQ];
                 if (sS) {
                   for (var sB = 0; sB < sS.length; sB++) {
@@ -252075,32 +250344,7 @@ else `;
                   }
                 }
                 this.texturePool[sQ] = [];
-              } else {
-                if (s2 & 1) {
-                  x2 = this(G2);
-                }
-                if (c2 & 8) {
-                  return e2;
-                }
-                if (typeof T2 == "object" && Z2) {
-                  if (a6 & 4 && a7.__esModule) {
-                    return a8;
-                  }
-                  if (a9 & 16 && typeof aa2.then == "function") {
-                    return at2;
-                  }
-                }
-                var sC = F2.create(null);
-                z2.r(sC);
-                var sv = {};
-                y2 = Y2 || [null, W2({}), D2([]), C.KZCnF(J2, i2)];
-                for (var sf = U2 & 2 && O2; typeof sf == "object" && !~a02.indexOf(sf); sf = a12(sf)) {
-                  a22.getOwnPropertyNames(sf).forEach(sV => sv[sV] = () => sv[sV]);
-                }
-                sv.default = () => sC;
-                a5.d(sC, sv);
-                return sC;
-              }
+              }}
             }
           }
           this._pixelsWidth = sa.width;
@@ -252228,13 +250472,11 @@ else `;
           }
           var sV = st.split("|");
           if (sV.length > 1) {
-            if (C.wJqhI("KImET", C.OfwAc)) {
+            {
               for (var sd = 0; sd < sV.length; sd++) {
                 this.addAttribute(sV[sd], sQ, sS, sB, sH);
               }
               return this;
-            } else {
-              this.onVideoAdComplete(this);
             }
           }
           var sA = this.buffers.indexOf(sQ);
@@ -252250,21 +250492,9 @@ else `;
           return this.attributes[st];
         };
         sa.prototype.getBuffer = function (st) {
-          if (C.PXmOX("mWWpo", "IPPws")) {
-            if (this.team === 3) {
-              var sS = "zombieShadow";
-            } else {
-              sS = "enemyPlayerShadow";
-            }
-            this.enemyIndicatorShadow = new t(this.JsRwiq.vvnkQF["entities/" + sS]);
-            this.enemyIndicatorShadow.anchor.set(0.5, 0.5);
-            this.enemyIndicatorShadow.alpha = 1;
-            this.enemyIndicatorShadow.scale.set(0.95);
-            this.enemyIndicatorShadow.zIndex = -15;
-            this.addChildAt(this.enemyIndicatorShadow, 0);
-          } else {
+          {var sS;{
             return this.buffers[this.getAttribute(st).buffer];
-          }
+          }}
         };
         sa.prototype.addIndex = function (st) {
           if (!(st instanceof Py)) {
@@ -252335,34 +250565,15 @@ else `;
           return this;
         };
         sa.prototype.getSize = function () {
-          if (C.gQxNp("phVnx", C.YcWQN)) {
+          {var sC;{
             for (var sQ in this.attributes) {
-              if (C.JdwPt(C.HAFTU, "JfGpS")) {
-                var sH = S(4867);
-                var sC = B(5655);
-                H.exports = function (sv, sf, sV) {
-                  var sd = this || sC;
-                  sH.forEach(sV, function (sA) {
-                    sv = sA.call(sd, sv, sf);
-                  });
-                  return sv;
-                };
-              } else {
+              {var sH,sC;{
                 var sS = this.attributes[sQ];
                 return C.JWAir(this.buffers[sS.buffer].data.length, sS.stride / 4 || sS.size);
-              }
+              }}
             }
             return 0;
-          } else {
-            var sC = this;
-            this.Zwcfhg.children.forEach(sv => {
-              sv.visible = sv.bullet.visible;
-              sv.update();
-              if (!sv.bullet.parent && sv.trailPoints && sv.trailPoints[0] && sv.trailPoints[sv.size - 1] && sv.trailPoints[0].x === sv.trailPoints[sv.size - 1].x && sv.trailPoints[0].y === sv.trailPoints[sv.size - 1].y) {
-                sC.removeTrail(sv);
-              }
-            });
-          }
+          }}
         };
         sa.prototype.dispose = function () {
           this.disposeRunner.emit(this, false);
@@ -252449,11 +250660,7 @@ else `;
       }
     }();
     var PU = function (s8) {
-      if (C.ocPOi === "puWXs") {
-        if (S.CrazyGames != null && this.UKjsAh == B().GpEDfA) {
-          H.CrazyGames.CrazySDK.getInstance().gameplayStart();
-        }
-      } else {
+      {
         let sa = function () {
           var st = s8.call(this) || this;
           st.addAttribute("aVertexPosition", new Float32Array([0, 0, 1, 0, 1, 1, 0, 1])).addIndex([0, 1, 3, 2]);
@@ -252509,34 +250716,7 @@ else `;
     var M1 = function () {
       {
         let sa = function (st, sQ, sS) {
-          if (C.hppXy === "ezIXx") {
-            var sH;
-            var sC = r.entity;
-            var sv = sC.toLowerCase();
-            var sf = "";
-            if (k.ShDsLb[sC]) {
-              return R.ShDsLb[sC];
-            } else if (P.ShDsLb[sv]) {
-              return M2.ShDsLb[sv];
-            } else {
-              if ((sC = sv).charAt(0) === "#") {
-                if (sC.charAt(1) === "x") {
-                  sC = sC.slice(2);
-                  sf = (sH = n2(sC, 16)).toString(16);
-                } else {
-                  sC = sC.slice(1);
-                  sf = (sH = X(sC, 10)).toString(10);
-                }
-              }
-              sC = sC.replace(/^0+/, "");
-              if (p2(sH) || sf.toLowerCase() !== sC) {
-                u(N, "Invalid character entity");
-                return "&" + I2.entity + ";";
-              } else {
-                return m2.fromCodePoint(sH);
-              }
-            }
-          } else {
+          {var sH,sC,sv,sf;{
             this.group = true;
             this.syncUniforms = {};
             this.dirtyId = 0;
@@ -252556,7 +250736,7 @@ else `;
                 this.autoManage = true;
               }
             }
-          }
+          }}
         };
         sa.prototype.update = function () {
           this.dirtyId++;
@@ -252605,14 +250785,7 @@ else `;
     var M3 = [new RY(), new RY(), new RY(), new RY()];
     var M4 = new P1();
     var M5 = function () {
-      if (C.ZRqzt !== "QVOio") {
-        var sa = A.multiple ? r.value.some(function (st) {
-          return sa(st, m2);
-        }) : P.value !== M2.oldValue && n2(X.value, p2);
-        if (sa) {
-          u(N, "change");
-        }
-      } else {
+      {var sa;{
         let sa2 = function (st) {
           this.kdaoyT = st;
           this.defaultFilterStack = [{}];
@@ -252636,9 +250809,7 @@ else `;
           this.useMaxPadding = false;
         };
         sa2.prototype.push = function (st, sQ) {
-          if (C.scLeu === "onhuH") {
-            return "  " + t;
-          }
+          ;
           var sS;
           var sB;
           var sH = this.kdaoyT;
@@ -252724,15 +250895,13 @@ else `;
           sv[2] = sQ.sourceFrame.width * sH[2] - C.wwSpM(0.5, sC[2]);
           sv[3] = sQ.sourceFrame.height * sH[3] - sC[3] * 0.5;
           if (sQ.legacy) {
-            if (C.TWuye === "ejnyE") {
+            {
               var sf = sB.filterArea;
               sf[0] = sQ.destinationFrame.width;
               sf[1] = sQ.destinationFrame.height;
               sf[2] = sQ.sourceFrame.x;
               sf[3] = sQ.sourceFrame.y;
               sB.filterClamp = sB.inputClamp;
-            } else {
-              return this._context.toggleMute();
             }
           }
           this.globalUniforms.update();
@@ -252742,17 +250911,13 @@ else `;
             sS[0].apply(this, sQ.renderTexture, sV.renderTexture, R4.BLEND, sQ);
             this.returnFilterTexture(sQ.renderTexture);
           } else {
-            if (C.QZUyu === "JWRbV") {
-              return Q.from(S);
-            }
+            ;
             var sd = sQ.renderTexture;
             var sA = this.getOptimalFilterTexture(sd.width, sd.height, sQ.resolution);
             sA.filterFrame = sd.filterFrame;
             var sr = 0;
             for (sr = 0; sr < sS.length - 1; ++sr) {
-              if (C.inWcy === "LUfFf") {
-                return Q.charAt(5) === ":" && S.slice(0, 5) === "xlink";
-              }
+              ;
               if (sr === 1 && sQ.multisample > 1) {
                 (sA = this.getOptimalFilterTexture(sd.width, sd.height, sQ.resolution)).filterFrame = sd.filterFrame;
               }
@@ -252772,7 +250937,7 @@ else `;
           this.statePool.push(sQ);
         };
         sa2.prototype.bindAndClear = function (st, sQ) {
-          if (C.WZOTt("RjLCF", "TeIlo")) {
+          {
             if (sQ === undefined) {
               sQ = R4.CLEAR;
             }
@@ -252800,12 +250965,10 @@ else `;
             if (sQ === R4.CLEAR || sQ === R4.BLIT && sv) {
               this.kdaoyT.framebuffer.clear(0, 0, 0, 0);
             }
-          } else {
-            this.wdCnnZ = t;
           }
         };
         sa2.prototype.applyFilter = function (st, sQ, sS, sB) {
-          if (C.eLsSM !== "UrCBz") {
+          {var sv;{
             var sH = this.kdaoyT;
             sH.state.set(st.state);
             this.bindAndClear(sS, sB);
@@ -252821,12 +250984,7 @@ else `;
               sH.geometry.bind(this.quad);
               sH.geometry.draw(kD.TRIANGLE_STRIP);
             }
-          } else {
-            var sv = -B * this.anchor._y;
-            if (H.y >= sv && C.y < sv + v) {
-              return true;
-            }
-          }
+          }}
         };
         sa2.prototype.calculateSpriteMatrix = function (st, sQ) {
           var sS = {
@@ -252863,10 +251021,8 @@ else `;
           return sH;
         };
         sa2.prototype.returnFilterTexture = function (st) {
-          if (C.FkGNl("KMXIM", "KMXIM")) {
+          {
             this.texturePool.returnTexture(st);
-          } else {
-            return t(4, 2);
           }
         };
         sa2.prototype.emptyPool = function () {
@@ -252915,7 +251071,7 @@ else `;
           }
         };
         return sa2;
-      }
+      }}
     }();
     var M6 = function () {
       function s8(s9) {
@@ -252962,13 +251118,7 @@ else `;
           }
         };
         s9.prototype.boundArray = function (sa, st, sQ, sS) {
-          if (C.LThlh === "Xtjoj") {
-            if (Q) {
-              return S.toUpperCase();
-            } else {
-              return "";
-            }
-          }
+          ;
           var sB = sa.elements;
           var sH = sa.ids;
           for (var sC = sa.count, sv = 0, sf = 0; C.BNIkE(sf, sC); sf++) {
@@ -253092,14 +251242,12 @@ else `;
           }, 0);
         };
         sa.prototype.handleContextRestored = function () {
-          if (C.bUijw("RhLRD", "RhLRD")) {
+          {
             this.kdaoyT.runners.contextChange.emit(this.gl);
-          } else {
-            B[H] = C[v];
           }
         };
         sa.prototype.destroy = function () {
-          if (C.jMZPK(C.KUGPz, "HNMIJ")) {
+          {
             var st = this.kdaoyT.view;
             this.kdaoyT = null;
             st.removeEventListener("webglcontextlost", this.handleContextLost);
@@ -253108,8 +251256,6 @@ else `;
             if (this.extensions.loseContext) {
               this.extensions.loseContext.loseContext();
             }
-          } else {
-            return S(B.getClientIp(H));
           }
         };
         sa.prototype.postrender = function () {
@@ -253270,12 +251416,7 @@ else `;
         configurable: true
       });
       s9.prototype.clear = function (sa, st, sQ, sS, sB) {
-        if (C.WUiyk === "lcxaI") {
-          if (this._roundPixels !== Q) {
-            this._transformID = -1;
-          }
-          this._roundPixels = S;
-        } else {
+        {
           if (sB === undefined) {
             sB = kY.COLOR | kY.DEPTH;
           }
@@ -253493,13 +251634,7 @@ else `;
       s9.prototype.forceStencil = function () {
         var sa = this.current;
         if (sa) {
-          if (C.SsqMx === C.vUsCs) {
-            if (typeof Q !== "undefined") {
-              return S.hostname;
-            } else {
-              return "";
-            }
-          }
+          ;
           var st = sa.glFramebuffers[this.CONTEXT_UID];
           if (st && !st.stencil) {
             sa.stencil = true;
@@ -254325,9 +252460,9 @@ else `;
     var MP = 0;
     var MM = {};
     var Mn = function () {
-      if (C.TbuPz("CLDyG", "CLDyG")) {
+      {
         let s9 = function (sa, st, sQ) {
-          if (C.fLhAf("kBLUF", "kBLUF")) {
+          {
             if (sQ === undefined) {
               sQ = "pixi-shader";
             }
@@ -254380,10 +252515,6 @@ ${this.fragmentSrc}`;
             }
             this.glPrograms = {};
             this.syncUniforms = null;
-          } else {
-            this.mapGraphics.filters = null;
-            this.mapWallTilesContainer.filters = [this.minimapBuildingOutlineFilter];
-            this.entityContainer.filters = [this.minimapEntitiesOutlineFilter];
           }
         };
         Object.defineProperty(s9, C.cxTqx, {
@@ -254415,8 +252546,6 @@ void main(void){
           return sH;
         };
         return s9;
-      } else {
-        return this._style;
       }
     }();
     var MX = function () {
@@ -254489,7 +252618,7 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "culling", {
         get: function () {
-          if (C.tcbsU === "aXaDC") {
+          {
             return !!C.qLhIE(4, this.data);
           }
           this.$loading(t);
@@ -254507,12 +252636,10 @@ void main(void){
           return !!C.JRxGr(8, this.data);
         },
         set: function (sa) {
-          if (C.bqyld(C.NcDbU, C.NcDbU)) {
+          {
             if (C.Dxqqr(!!(this.data & 8), sa)) {
               this.data ^= 8;
             }
-          } else {
-            return this._blurFilter.quality;
           }
         },
         enumerable: false,
@@ -254520,25 +252647,16 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "depthMask", {
         get: function () {
-          if (C.decTl === "iGRsg") {
+          {
             return !!(this.data & 32);
           }
           this.windowWidth = Q.innerWidth;
           this.windowHeight = S.innerHeight;
         },
         set: function (sa) {
-          if (C.iVUDK !== "AfLOL") {
-            var sS = f2.keys(V);
-            var sB = sS.length;
-            d[sB < 16 ? C.dvBrt(128, sB) : sB <= 65535 ? 222 : 223](A, sB);
-            var sH = r.codec.encode;
-            sS.forEach(function (sC) {
-              sH(sS, sC);
-              sH(sB, sH[sC]);
-            });
-          } else if (!!(this.data & 32) !== sa) {
+          {var sS,sB,sH;if (!!(this.data & 32) !== sa) {
             this.data ^= 32;
-          }
+          }}
         },
         enumerable: false,
         configurable: true
@@ -254557,7 +252675,7 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "blendMode", {
         get: function () {
-          if (C.vwblE("JnxoB", "JnxoB")) {
+          {
             return this._blendMode;
           }
           if (i2) {
@@ -254622,12 +252740,7 @@ void main(void){
         configurable: true
       });
       s9.prototype.toString = function () {
-        if (C.nAYku === "yejPX") {
-          if (!H.__context) {
-            C.__context = v._canvas.getContext("2d", f2);
-          }
-          return V.__context;
-        } else {
+        {
           return C.nKHbO(C.cXDuB(C.cXDuB(C.BKNgb(C.OjDtm("[@pixi/core:State blendMode=", this.blendMode) + C.NCSZR, this.clockwiseFrontFace) + " culling=" + this.culling, " depthMask=") + this.depthMask, " polygonOffset=") + this.polygonOffset, "]");
         }
       };
@@ -254683,7 +252796,7 @@ void main(void){
             },
             qxCEE: C.ndxSF
           };
-          if (C.RmdmD !== "EQBRT") {
+          {
             return `attribute vec2 aVertexPosition;
 
 uniform mat3 projectionMatrix;
@@ -254711,8 +252824,6 @@ void main(void)
     vTextureCoord = filterTextureCoord();
 }
 `;
-          } else {
-            return st.toPqv(st.qxCEE, Q(S));
           }
         },
         enumerable: false,
@@ -254753,19 +252864,10 @@ void main(void){
             return this.OLBjIe;
           },
           set: function (st) {
-            if (C.AZnGq !== "FhkTC") {
-              this.ZKyXip = {};
-              this.EdcjKU = {};
-              for (var sS = 0; sS < B.length; sS++) {
-                this.ZKyXip[H[sS]] = sS + 1;
-              }
-              for (sS = 0; sS < C.length; sS++) {
-                this.EdcjKU[sS + 1] = v[sS];
-              }
-            } else {
+            {var sS;{
               this.OLBjIe = st;
               this._textureID = -1;
-            }
+            }}
           },
           enumerable: false,
           configurable: true
@@ -254781,11 +252883,7 @@ void main(void){
           return sQ;
         };
         sa.prototype.update = function (st) {
-          if (C.zgQOr("GxXGr", C.FpnZP)) {
-            var sk = C.depthTexture;
-            this.kdaoyT.texture.bind(sk, 0);
-            v.framebufferTexture2D(f2.FRAMEBUFFER, V.DEPTH_ATTACHMENT, d.TEXTURE_2D, sk._glTextures[this.CONTEXT_UID].texture, A);
-          } else {
+          {var sk;{
             var sQ = C.HtevC.split("|");
             var sS = 0;
             while (true) {
@@ -254841,15 +252939,13 @@ void main(void){
               }
               break;
             }
-          }
+          }}
         };
         return sa;
       }
     }();
     var Mm = function (s8) {
-      if (C.OpKIz === "jdCWe") {
-        this.uavSprite.alpha = t.max(0, this.uavSprite.alpha - 0.01);
-      } else {
+      {
         let sa = function (st, sQ, sS) {
           var sB = this;
           var sH = null;
@@ -255166,15 +253262,10 @@ void main(void)
       };
       s9.prototype._useCurrent = function () {};
       s9.prototype.destroy = function () {
-        if (C.ZJEHA === "UvdsH") {
-          var st = Q("%AsyncGeneratorFunction%");
-          if (st) {
-            S = st.prototype;
-          }
-        } else {
+        {var st;{
           this.kdaoyT = null;
           this.maskStack = null;
-        }
+        }}
       };
       return s9;
     }();
@@ -255240,7 +253331,7 @@ void main(void)
         }
       };
       sa.prototype.push = function (st) {
-        if (C.EOjJb(C.iKsKI, "KgstW")) {
+        {
           if (!st._scissorRectLocal) {
             this.calcScissorRect(st);
           }
@@ -255251,12 +253342,10 @@ void main(void)
           st._scissorCounter++;
           st._scissorRect = st._scissorRectLocal;
           this._useCurrent();
-        } else {
-          return this.$vnode && this.$vnode.ssrContext;
         }
       };
       sa.prototype.pop = function (st) {
-        if (C.GLUMI === "AuuSS") {
+        {
           var sQ = this.kdaoyT.gl;
           if (st) {
             Mh.push(st._scissorRectLocal);
@@ -255266,10 +253355,6 @@ void main(void)
           } else {
             sQ.disable(sQ.SCISSOR_TEST);
           }
-        } else {
-          this.stopped = true;
-          this.stopPropagationHint = true;
-          this.stopsPropagatingAt = this.currentTarget;
         }
       };
       sa.prototype._useCurrent = function () {
@@ -255348,22 +253433,11 @@ void main(void)
           }
         };
         st.prototype._useCurrent = function () {
-          if (C.xHQYo !== C.xHQYo) {
-            var sH = this.$createElement;
-            var sC = this._self._c || sH;
-            return sC("div", {
-              staticClass: "center_circle menu_element_background"
-            }, [sC("img", {
-              staticClass: "center_x_image centered_image",
-              attrs: {
-                src: "\\assets\\sprites\\ui\\comms\\x.png"
-              }
-            })]);
-          } else {
+          {var sH,sC;{
             var sS = this.kdaoyT.gl;
             sS.stencilFunc(sS.EQUAL, this.getStackLength(), 4294967295);
             sS.stencilOp(sS.KEEP, sS.KEEP, sS.KEEP);
-          }
+          }}
         };
         return st;
       }
@@ -255639,14 +253713,12 @@ void main(void)
     };
     var Mg = function () {
       function s8(s9, sa) {
-        if (C.mHFIV("oHhWp", "NQvGE")) {
+        {
           this.program = s9;
           this.uniformData = sa;
           this.uniformGroups = {};
           this.uniformDirtyGroups = {};
           this.uniformBufferBindings = {};
-        } else {
-          return /android/.test(Q) && !/mobile/.test(S);
         }
       }
       s8.prototype.destroy = function () {
@@ -256382,9 +254454,7 @@ void main(void)
         }
       };
       s9.prototype.reset = function () {
-        if (C.uVLKb !== C.uVLKb) {
-          return t(2, 0.5);
-        }
+        ;
         this._unknownBoundTextures = true;
         this.hasIntegerTextures = false;
         this.currentLocation = -1;
@@ -256605,7 +254675,7 @@ void main(void)
         configurable: true
       });
       sa.prototype.resize = function (st, sQ) {
-        if (C.QMmLy("UvPkG", "UvPkG")) {
+        {
           this.view.width = Math.round(C.mdAix(st, this.resolution));
           this.view.height = Math.round(sQ * this.resolution);
           var sS = C.jyRcD(this.view.width, this.resolution);
@@ -256617,8 +254687,6 @@ void main(void)
             this.view.style.height = sB + "px";
           }
           this.emit(C.vRmAB, sS, sB);
-        } else {
-          this._blurFilter.kernels = t;
         }
       };
       sa.prototype.generateTexture = function (st, sQ, sS, sB) {
@@ -256723,12 +254791,7 @@ void main(void)
     var MJ = function () {
       {
         let s9 = function (sa) {
-          if (C.BPldo("xJfnq", "MKhdj")) {
-            if (this._letterSpacing !== Q) {
-              this._letterSpacing = S;
-              this.styleID++;
-            }
-          } else {
+          {
             this.kdaoyT = sa;
             this.managedBuffers = {};
             this.boundBufferBases = {};
@@ -257150,7 +255213,7 @@ void main(void)
       return s8;
     }();
     var n1 = function () {
-      if (C.uZjjG("HtErJ", "HtErJ")) {
+      {
         let s9 = function (sa) {
           if (typeof sa == "number") {
             this.rawBinaryData = new ArrayBuffer(sa);
@@ -257164,7 +255227,7 @@ void main(void)
         };
         Object.defineProperty(s9.prototype, C.GxqdG, {
           get: function () {
-            if (C.QGEiu(C.SzxDt, "CgHRS")) {
+            {
               this._int8View ||= new Int8Array(this.rawBinaryData);
               return this._int8View;
             }
@@ -257199,19 +255262,9 @@ void main(void)
         });
         Object.defineProperty(s9.prototype, "int32View", {
           get: function () {
-            if (C.DOLfX("KLtfs", C.nPmCD)) {
+            {
               this._int32View ||= new Int32Array(this.rawBinaryData);
               return this._int32View;
-            } else {
-              return {
-                type: 1,
-                tag: H,
-                attrsList: C,
-                attrsMap: v(f2),
-                rawAttrsMap: {},
-                parent: V,
-                children: []
-              };
             }
           },
           enumerable: false,
@@ -257247,8 +255300,6 @@ void main(void)
           }
         };
         return s9;
-      } else if (this.baseTexture.resource) {
-        this.baseTexture.resource.update();
       }
     }();
     var n22 = function (s8) {
@@ -257481,20 +255532,7 @@ void main(void)
         this._iIndex = sr;
       };
       sa.prototype.bindAndClearTexArray = function (st) {
-        if (C.iyBDx("jwazd", "mqeXk")) {
-          a7 = a8.min(a9, aa2);
-          at2 = aQ2.max(aS2, aB2);
-          aH2.fillStyle = aC2;
-          av2.globalAlpha = 1;
-          af2.fillRect(0, 0, aV2, ad2);
-          aA2.fillStyle = ar2;
-          ak2.fillText(C.OmdiJ(aR2(aP2), " ") + aM2 + " (" + an2(aX2) + "-" + ap2(au2) + ")", aN2, aI2);
-          am2.drawImage(aq2, C.OmdiJ(aE2, aw2), ah, ao - as, ax, aG, ac, ae - aT2, aZ2);
-          ag2.fillRect(C.dRmHi(al2 + aj2, aL2), ab2, aK2, aF);
-          az.fillStyle = ay;
-          aY.globalAlpha = 0.9;
-          aW.fillRect(aD + aJ - ai, aU, aO, t0((1 - t1 / t2) * t3));
-        } else {
+        {
           var sS = this.kdaoyT.texture;
           for (var sB = 0; sB < st.count; sB++) {
             sS.bind(st.elements[sB], st.ids[sB]);
@@ -257649,7 +255687,7 @@ void main(void)
       return sa;
     }(M6);
     var n3 = function () {
-      if (C.CaYWa("MyTzf", C.NfAnA)) {
+      {
         let s8 = function (s9, sa) {
           this.vertexSrc = s9;
           this.fragTemplate = sa;
@@ -257707,8 +255745,6 @@ else `;
 `;
         };
         return s8;
-      } else {
-        Q.error(C.eHNPg("Error reading tilemap: ", S));
       }
     }();
     var n4 = function (s8) {
@@ -257807,9 +255843,7 @@ void main(void){
     });
     var n9 = {};
     var na = function (s8) {
-      if (C.VHrnw !== C.VHrnw) {
-        return C.WwoAb(1, C.HzGUd(--B * H * C, v));
-      }
+      ;
       Object.defineProperty(n9, s8, {
         get: function () {
           BW(0, "PIXI.systems." + s8 + " has moved to PIXI." + s8);
@@ -257999,7 +256033,7 @@ void main(void){
           }
         };
         sa.prototype.deactivate = function () {
-          if (C.CGoWt("fGzQS", "fGzQS")) {
+          {
             var st;
             if (this._isActive && !this._isMobileAccessibility) {
               this._isActive = false;
@@ -258010,8 +256044,6 @@ void main(void){
                 st.removeChild(this.div);
               }
             }
-          } else {
-            return t.selectSort(s8.zSKcV);
           }
         };
         sa.prototype.updateAccessibleObjects = function (st) {
@@ -258338,14 +256370,11 @@ void main(void){
           this.data = null;
         };
         s9.prototype.stopPropagation = function () {
-          if (C.pNtVd("psARv", C.xiTwb)) {
+          {var st;{
             this.stopped = true;
             this.stopPropagationHint = true;
             this.stopsPropagatingAt = this.currentTarget;
-          } else {
-            var st = S.match(/iphone(?:.+?os (\d+))?/);
-            return st !== null && B(st[1] || 1, H);
-          }
+          }}
         };
         s9.prototype.reset = function () {
           this.stopped = false;
@@ -258384,9 +256413,7 @@ void main(void){
       });
       Object.defineProperty(s8.prototype, "none", {
         get: function () {
-          if (C.odqVE !== "jeoyc") {
-            return !!d && !!A && r.texture.baseTexture === k.texture.baseTexture && R.color + P.alpha === M2.color + n2.alpha && !!X.native == !!p2.native;
-          } else {
+          {
             return this._flags === s8.FLAGS.NONE;
           }
         },
@@ -258640,14 +256667,9 @@ void main(void){
       })(sa, s8);
       Object.defineProperty(sa.prototype, "useSystemTicker", {
         get: function () {
-          if (C.IEGnV !== "aYYCM") {
-            var sQ = S(this.bBPMpt, this.x, this.y);
-            if (sQ) {
-              sQ.volume = sQ.volume * B.min(1, H / 3);
-            }
-          } else {
+          {var sQ;{
             return this._useSystemTicker;
-          }
+          }}
         },
         set: function (st) {
           this._useSystemTicker = st;
@@ -258696,7 +256718,7 @@ void main(void){
       };
       sa.prototype.addEvents = function () {
         if (!this.eventsAdded && this.interactionDOMElement) {
-          if (C.NokpA !== "vYyNZ") {
+          {
             var st = this.interactionDOMElement.style;
             if (globalThis.navigator.msPointerEnabled) {
               st.msContentZooming = C.TAwIx;
@@ -258725,8 +256747,6 @@ void main(void){
               this.interactionDOMElement.addEventListener("touchmove", this.onPointerMove, this._eventListenerOptions);
             }
             this.eventsAdded = true;
-          } else {
-            return s9.fPeEs === Q.call(S);
           }
         }
       };
@@ -258841,7 +256861,7 @@ void main(void){
         }
       };
       sa.prototype.dispatchEvent = function (st, sQ, sS) {
-        if (C.XKLuw("qlOPE", "OTGmX")) {
+        {
           if (!sS.stopPropagationHint || st === sS.stopsPropagatingAt) {
             sS.currentTarget = st;
             sS.type = sQ;
@@ -258850,9 +256870,6 @@ void main(void){
               st[sQ](sS);
             }
           }
-        } else {
-          Q();
-          S();
         }
       };
       sa.prototype.delayDispatchEvent = function (st, sQ, sS) {
@@ -258863,27 +256880,7 @@ void main(void){
         });
       };
       sa.prototype.mapPositionToPoint = function (st, sQ, sS) {
-        if (C.cTXxJ !== "AJryo") {
-          for (var sv = this.flagUiContainer.children, sf = 0; sf < sv.length; sf++) {
-            var sV = sv[sf];
-            if (sV instanceof f2) {
-              var sd = 0;
-              var sA = this.TOrUkn.ShDsLb.get(sV.id);
-              if (sA && this.TOrUkn.bbLHOq.qjSDua().contains(sA.x, sA.y)) {
-                sV.visible = false;
-              } else {
-                var sr = this.TOrUkn.bbLHOq.yjGOSI(sV, [sV.IkpaAb.x, sV.IkpaAb.y]);
-                sV.x = sr.x;
-                sV.y = sr.y;
-                var sk = 1 / sr.distance * 3000;
-                sV.alpha = P.min(M2.max(sk, 0.4), 1);
-                sd = sr.angle;
-                sV.visible = true;
-              }
-              sV.update(R, sd);
-            }
-          }
-        } else {
+        {var sv,sf,sV,sd,sA,sr,sk;{
           var sB;
           sB = this.interactionDOMElement.parentElement ? this.interactionDOMElement.getBoundingClientRect() : {
             x: 0,
@@ -258896,7 +256893,7 @@ void main(void){
           var sH = 1 / this.resolution;
           st.x = C.TbULi(sQ - sB.left, this.interactionDOMElement.width / sB.width) * sH;
           st.y = (sS - sB.top) * (this.interactionDOMElement.height / sB.height) * sH;
-        }
+        }}
       };
       sa.prototype.processInteractive = function (st, sQ, sS, sB) {
         var sH = this.search.findHit(st, sQ, sS, sB);
@@ -258926,10 +256923,7 @@ void main(void){
             st.preventDefault();
           }
           for (var sS = sQ.length, sB = 0; C.FlEQJ(sB, sS); sB++) {
-            if (C.hUrXz("hVTLM", "hVTLM")) {
-              this._output = Q;
-              this._input = S;
-            } else {
+            {
               var sH = sQ[sB];
               var sC = this.getInteractionDataForPointerId(sH);
               var sv = this.configureInteractionEventForDOMEvent(this.eventData, sH, sC);
@@ -258955,9 +256949,7 @@ void main(void){
           if (sB.pointerType === "touch") {
             this.dispatchEvent(sQ, C.uuOBm, st);
           } else if (sB.pointerType === "mouse" || sB.pointerType === "pen") {
-            if (C.xxGJo === "YUcGd") {
-              return this.x + this.width;
-            }
+            ;
             var sC = sB.button === 2;
             if (sC) {
               sQ.trackedPointers[sH].rightDown = true;
@@ -259230,9 +257222,7 @@ void main(void){
         var sS = [];
         if (this.supportsTouchEvents && st instanceof TouchEvent) {
           for (var sB = 0, sH = st.changedTouches.length; sB < sH; sB++) {
-            if (C.cgWXb("xWwLD", "qItrB")) {
-              return Q(S) === "[object Set Iterator]";
-            }
+            ;
             var sC = st.changedTouches[sB];
             if (sC.button === undefined) {
               sC.button = st.touches.length ? 1 : 0;
@@ -259360,7 +257350,7 @@ void main(void){
           return this.canvas(sa).toDataURL(st, sQ);
         };
         s9.prototype.canvas = function (sa, st) {
-          if (C.uaxZi("QfbqG", "QfbqG")) {
+          {
             var sQ = this._rawPixels(sa, st);
             var sS = sQ.pixels;
             var sB = sQ.width;
@@ -259378,10 +257368,6 @@ void main(void){
               sv = sV;
             }
             return sv.canvas;
-          } else {
-            Q.wrapListeners = function (sr) {
-              return "_g(" + sr + "," + B.value + ")";
-            };
           }
         };
         s9.prototype.pixels = function (sa, st) {
@@ -259450,7 +257436,7 @@ void main(void){
           this.kdaoyT = null;
         };
         s9.arrayPostDivide = function (sa, st) {
-          if (C.sRBbZ("gnDOm", "gnDOm")) {
+          {
             for (var sQ = 0; C.jwMMm(sQ, sa.length); sQ += 4) {
               var sS = st[sQ + 3] = sa[sQ + 3];
               if (sS !== 0) {
@@ -259463,8 +257449,6 @@ void main(void){
                 st[sQ + 2] = sa[sQ + 2];
               }
             }
-          } else {
-            return this.find(t).pause();
           }
         };
         s9.extension = {
@@ -259503,13 +257487,11 @@ void main(void){
         return sQ;
       };
       s9.prototype.has = function (sa) {
-        if (C.kFuuU(C.gCZmz, C.OWhVr)) {
+        {
           if (!(sa instanceof nn)) {
             throw new Error(C.mjQUu);
           }
           return sa._owner === this;
-        } else {
-          this.baseTexture = null;
         }
       };
       s9.prototype.dispatch = function () {
@@ -259772,25 +257754,13 @@ void main(void){
         }
       };
       s9.prototype._finish = function () {
-        if (C.uFyoJ === "fWAPG") {
+        {
           if (this.isComplete) {
             throw new Error("Complete called again for an already completed resource.");
           }
           this._setFlag(s9.STATUS_FLAGS.COMPLETE, true);
           this._setFlag(s9.STATUS_FLAGS.LOADING, false);
           this.onComplete.dispatch(this);
-        } else {
-          if (this.ticking) {
-            t.system.remove(this.tick, this);
-          }
-          this.ticking = false;
-          this.addHooks = null;
-          this.uploadHooks = null;
-          this.kdaoyT = null;
-          this.completes = null;
-          this.queue = null;
-          this.limiter = null;
-          this.uploadHookHelper = null;
         }
       };
       s9.prototype._loadElement = function (sa) {
@@ -260303,7 +258273,7 @@ void main(void){
           return this.workers;
         };
         sa.prototype.idle = function () {
-          if (C.Rvxez !== "IdKyY") {
+          {
             return this._tasks.length + this.workers === 0;
           }
           s8.YULFO(d)({
@@ -260401,15 +258371,7 @@ void main(void){
         this.onStart = new nX();
         this.onComplete = new nX();
         for (var sS = 0; C.NUSDc(sS, s9._plugins.length); ++sS) {
-          if (C.uAzeI("erqLl", "erqLl")) {
-            return this.parent.play({
-              complete: t,
-              speed: this.speed || this.parent.speed,
-              end: this.end,
-              start: this.start,
-              loop: this.loop
-            });
-          }
+          ;
           var sB = s9._plugins[sS];
           var sH = sB.pre;
           var sC = sB.use;
@@ -260423,14 +258385,7 @@ void main(void){
         this._protected = false;
       }
       s9.prototype._add = function (sa, st, sQ, sS) {
-        if (C.irALL !== "eKAzG") {
-          var sV = function sd() {
-            return sV.apply(sd, arguments);
-          };
-          sV._styles = B;
-          sV.__proto__ = H;
-          return sV;
-        } else {
+        {var sV;{
           if (this.loading && (!sQ || !sQ.parentResource)) {
             throw new Error("Cannot add resources while the loader is running.");
           }
@@ -260459,7 +258414,7 @@ void main(void){
           }
           this._queue.push(this.resources[sa]);
           return this;
-        }
+        }}
       };
       s9.prototype.pre = function (sa) {
         this._beforeMiddleware.push(sa);
@@ -260512,9 +258467,7 @@ void main(void){
           return this._queue.concurrency;
         },
         set: function (sa) {
-          if (C.DFPKw("PqgxB", "Ivokt")) {
-            this.vbInts = null;
-          } else {
+          {
             this._queue.concurrency = sa;
           }
         },
@@ -260528,9 +258481,7 @@ void main(void){
         });
         sQ = sS.protocol || !sS.path || C.Qpzai(0, sa.indexOf("//")) ? sa : this.baseUrl.length && this.baseUrl.lastIndexOf("/") !== this.baseUrl.length - 1 && sa.charAt(0) !== "/" ? C.GOqzg(this.baseUrl, "/") + sa : this.baseUrl + sa;
         if (this.defaultQueryString) {
-          if (C.cHNbz !== "LVWEO") {
-            Q(S);
-          } else {
+          {
             var sB = nm.exec(sQ)[0];
             if ((sQ = sQ.slice(0, sQ.length - sB.length)).indexOf("?") !== -1) {
               sQ += "&" + this.defaultQueryString;
@@ -260564,14 +258515,11 @@ void main(void){
         this.onStart.dispatch(this);
       };
       s9.prototype._onComplete = function () {
-        if (C.SHqRW === "QRGKV") {
-          var st = "callback for watcher \"" + this.expression + "\"";
-          S(this.cb, this.vm, [B, H], this.vm, st);
-        } else {
+        {var st;{
           this.progress = 100;
           this.loading = false;
           this.onComplete.dispatch(this, this.resources);
-        }
+        }}
       };
       s9.prototype._onLoad = function (sa) {
         var st = this;
@@ -260663,16 +258611,12 @@ void main(void){
           this.loader = sa.sharedLoader ? nq.shared : new nq();
         };
         s9.destroy = function () {
-          if (C.BToXi === "tDoHd") {
+          {var sQ,sS;{
             if (this.loader) {
               this.loader.destroy();
               this.loader = null;
             }
-          } else if (this.transform) {
-            var sQ = this.x + (X.random() * p2.width - u.width / 2);
-            var sS = this.y + (N.random() * I2.height - m2.height / 2);
-            this.TOrUkn.JsKJNK.createNewParticle(q2, true, sQ, sS, E2.random() * w2.PI * 2);
-          }
+          }}
         };
         s9.extension = PC.Application;
         return s9;
@@ -260686,7 +258630,7 @@ void main(void){
           nu.setExtensionXhrType("svg", nu.XHR_RESPONSE_TYPE.TEXT);
         };
         s9.use = function (sa, st) {
-          if (C.lbkrq("lQrJH", "jQFOB")) {
+          {
             if (!sa.data || sa.type !== nu.TYPE.IMAGE && sa.extension !== "svg") {
               st();
             } else {
@@ -260699,53 +258643,6 @@ void main(void){
                 st();
               }).catch(st);
             }
-          } else {
-            return K2("div", {
-              key: F2
-            }, [z2("div", {
-              staticClass: "party_player_container ui_rounded menu_element_hard_shadow",
-              class: {
-                empty_member_slot: !y2.exists
-              }
-            }, [Y2("div", {
-              staticClass: "party_player_name",
-              class: {
-                party_leader: W2.partyLeaderUsername == D2.userId
-              }
-            }, [J2.partyLeaderUsername == i2.userId ? U2("span", [O2._v("👑 ")]) : a02._e(), a12._v(`${a22._s(a32.username)}
-                        `)]), a4._v(" "), C.XOUBf(a5, "div", {
-              staticClass: "part_player_cosmetic_container"
-            }, [a6("CosmeticsButton", {
-              attrs: {
-                srcBack: a7.body.src,
-                srcFront: a8.hat.src,
-                rarity: a9.hat.rarity
-              }
-            })], 1), aa2._v(" "), at2.isPartyLeader && aQ2.exists && aS2.userId !== aB2.$store.state.username ? aH2("div", {
-              staticClass: "kick_button hover_scale_button ui_rounded menu_element_hard_shadow",
-              attrs: {
-                title: "Kick Player"
-              },
-              on: {
-                click: function (sf) {
-                  return au2.kickPlayer(aN2.userId);
-                }
-              }
-            }, [af2._v(`
-                            ✕
-                        `)]) : aV2._e(), ad2._v(" "), aA2.isPartyLeader && ar2.exists && ak2.userId !== aR2.$store.state.username ? aP2("div", {
-              staticClass: "change_leader_button hover_scale_button ui_rounded menu_element_hard_shadow",
-              attrs: {
-                title: "Make Leader"
-              },
-              on: {
-                click: function (sf) {
-                  return au2.changeLeader(aN2.userId);
-                }
-              }
-            }, [aX2._v(`
-                            👑
-                        `)]) : ap2._e()])]);
           }
         };
         s9.extension = PC.Loader;
@@ -261057,18 +258954,9 @@ void main(void){
           return true;
         };
         sa.prototype.onBlobLoaded = function () {
-          if (C.Spfbl(C.gmNMB, "cOOOV")) {
+          {var sQ;{
             this._levelBuffers = sa._createLevelBuffers(this.buffer.uint8View, this.format, this.levels, 4, 4, this.width, this.height);
-          } else if (d.error) {
-            A(r.error);
-          } else {
-            var sQ = new u(N.texture, I2.data, m2.url);
-            sQ.parse().then(function () {
-              sQ.JsRwiq = sQ;
-              o2.vvnkQF = sQ.vvnkQF;
-              s2();
-            });
-          }
+          }}
         };
         sa._formatToExtension = function (st) {
           if (st >= 33776 && st <= 33779) {
@@ -261786,17 +259674,12 @@ void main(void){
       };
       sa.prototype.dispose = function () {
         if (this._buffers) {
-          if (C.Qeewt("gHWeU", "gHWeU")) {
+          {var sS;{
             for (var st = 0; st < this._buffers.length; ++st) {
               this._buffers[st].destroy();
             }
             this._buffers = null;
-          } else {
-            var sS = B[H];
-            if (sS && sS._glTextures[C].samplerType !== v.FLOAT) {
-              this.kdaoyT.texture.unbind(sS);
-            }
-          }
+          }}
         }
       };
       sa.prototype.destroy = function (st) {
@@ -261986,7 +259869,7 @@ void main(void){
         };
         HA(st, s8);
         st.prototype.render = function (sQ) {
-          if (C.QaKqG("ovXAU", "ovXAU")) {
+          {var sq,sE,sw,sh;{
             var sS = sQ.children;
             var sB = sQ._maxSize;
             var sH = sQ._batchSize;
@@ -262033,29 +259916,7 @@ void main(void){
                 sP.drawElements(sP.TRIANGLES, C.MsmpD(6, su), sP.UNSIGNED_SHORT, 0);
               }
             }
-          } else {
-            var sq;
-            var sE;
-            var sw = N.isArray(I2);
-            if ((!!sw || !!m2(q2)) && !E2.isFrozen(w2) && !(h2 instanceof o2)) {
-              if (F2.__ob__) {
-                var sh = a32.__ob__.dep.id;
-                if (a4.has(sh)) {
-                  return;
-                }
-                a5.add(sh);
-              }
-              if (sw) {
-                for (sq = W2.length; sq--;) {
-                  D2(J2[sq], i2);
-                }
-              } else {
-                for (sq = (sE = U2.keys(O2)).length; sq--;) {
-                  a02(a12[sE[sq]], a22);
-                }
-              }
-            }
-          }
+          }}
         };
         st.prototype.generateBuffers = function (sQ) {
           var sS = [];
@@ -262070,13 +259931,13 @@ void main(void){
           return new X3(this.properties, sB, sS);
         };
         st.prototype.uploadVertices = function (sQ, sS, sB, sH, sC, sv) {
-          if (C.IVamE !== "tGJYS") {
+          {
             var sf = 0;
             var sV = 0;
             var sd = 0;
             var sA = 0;
             for (var sr = 0; C.efNKy(sr, sB); ++sr) {
-              if (C.ayoSY !== "MURwJ") {
+              {var su;{
                 var sk = sQ[C.YLLgg(sS, sr)];
                 var sR = sk.OLBjIe;
                 var sP = sk.scale.x;
@@ -262101,32 +259962,13 @@ void main(void){
                 sH[sv + sC * 3] = sV * sP;
                 sH[C.TroNy(sv + sC * 3, 1)] = sd * sM;
                 sv += sC * 4;
-              } else {
-                V.update(d);
-                if (A.modules) {
-                  for (var su in r.modules) {
-                    if (!X.getChild(su)) {
-                      return;
-                    }
-                    p2(u.concat(su), N.getChild(su), I2.modules[su]);
-                  }
-                }
-              }
-            }
-          } else if (!r.prefinished && !k.finalCalled) {
-            if (typeof R._final != "function" || P.destroyed) {
-              M2.prefinished = true;
-              n2.emit("prefinish");
-            } else {
-              X.pendingcb++;
-              p2.finalCalled = true;
-              u.nextTick(N, I2, m2);
+              }}
             }
           }
         };
         st.prototype.uploadPosition = function (sQ, sS, sB, sH, sC, sv) {
           for (var sf = 0; C.epczc(sf, sB); sf++) {
-            if (C.KezKG !== "dnovh") {
+            {
               var sV = sQ[C.wXzKq(sS, sf)].position;
               sH[sv] = sV.x;
               sH[sv + 1] = sV.y;
@@ -262137,18 +259979,11 @@ void main(void){
               sH[sv + C.irtZu(3, sC)] = sV.x;
               sH[sv + sC * 3 + 1] = sV.y;
               sv += sC * 4;
-            } else {
-              return Q >= 200 && s9.SgeYx(S, 300);
             }
           }
         };
         st.prototype.uploadRotation = function (sQ, sS, sB, sH, sC, sv) {
-          if (C.kwSry("kigFo", "kigFo")) {
-            if (!(this instanceof H)) {
-              return new C(v);
-            }
-            f2.call(this, V);
-          } else {
+          {
             for (var sf = 0; sf < sB; sf++) {
               var sV = sQ[sS + sf].rotation;
               sH[sv] = sV;
@@ -262290,13 +260125,7 @@ void main(void){
         Lwpyl: C.mNSuF,
         ZGnET: "touchstart"
       };
-      if (C.gQxNp("MeCMc", "JXCjC")) {
-        var sQ = S.points;
-        var sS = B.points;
-        var sB = sS.length / 2;
-        sS.push(sQ[0], sQ[1], sQ[2], sQ[3], sQ[6], sQ[7], sQ[4], sQ[5]);
-        H.indices.push(sB, sB + 1, sB + 2, C.RJKCC(sB, 1), sB + 2, sB + 3);
-      } else {
+      {var sQ,sS,sB;{
         X9 = Object.setPrototypeOf || {
           __proto__: []
         } instanceof Array && function (sQ2, sS2) {
@@ -262309,7 +260138,7 @@ void main(void){
           }
         };
         return X9(s8, s9);
-      }
+      }}
     };
     var Xa = {
       build: function (s8) {
@@ -262376,12 +260205,7 @@ void main(void){
         var sH;
         var sC = s8.points;
         if (s8.type === Rc.CIRC) {
-          if (C.kMRkH === "GnKOJ") {
-            if (f2 === undefined) {
-              V = C.FrcWr(!d, !A) && C.TahTi(undefined, r.g) && k.g.process && C.bRxew("server", R.g.process.env.VUE_ENV);
-            }
-            return P;
-          }
+          ;
           var sv = s8.shape;
           sa = sv.x;
           st = sv.y;
@@ -262702,9 +260526,7 @@ void main(void){
           },
           UWebO: C.axPve
         };
-        if (C.gpJcW("DhHaH", C.VkONR)) {
-          return s9.Vjxpu(s9.UWebO + Q.map(S).join("&&"), ")return null;");
-        }
+        ;
         this.reset();
       }
       s8.prototype.begin = function (s9, sa, st) {
@@ -262741,20 +260563,13 @@ void main(void){
         sB.push(sa, st, sa + sQ, st, sa + sQ, st + sS, sa, st + sS);
       },
       triangulate: function (s8, s9) {
-        if (C.XrMEg === "LKnje") {
-          var sB = this.kdaoyT.texture;
-          for (var sH = 0; sH < H.count; sH++) {
-            sB.bind(C.elements[sH], v.ids[sH]);
-            f2.elements[sH] = null;
-          }
-          V.count = 0;
-        } else {
+        {var sB,sH;{
           var sa = s8.points;
           var st = s9.points;
           var sQ = st.length / 2;
           st.push(sa[0], sa[1], sa[2], sa[3], sa[6], sa[7], sa[4], sa[5]);
           s9.indices.push(sQ, sQ + 1, sQ + 2, sQ + 1, sQ + 2, sQ + 3);
-        }
+        }}
       }
     };
     X5[Rc.RREC] = XQ;
@@ -262826,16 +260641,7 @@ void main(void){
           return C.NGMKz(sa, st);
         }
       };
-      if (C.yLXcV("XKiEf", C.uabgT)) {
-        if (S.setDisableHeaderCheck) {
-          B.setDisableHeaderCheck(true);
-        }
-        for (let st in this.opts.extraHeaders) {
-          if (this.opts.extraHeaders.hasOwnProperty(st)) {
-            C.setRequestHeader(st, this.opts.extraHeaders[st]);
-          }
-        }
-      } else {
+      {
         let st = function () {
           var sQ = s8.call(this) || this;
           sQ.closePointEps = 0.0001;
@@ -262863,9 +260669,7 @@ void main(void){
         C.gRmLX(Hr, st, s8);
         Object.defineProperty(st.prototype, "bounds", {
           get: function () {
-            if (C.qCFcy === "OmtKZ") {
-              return this.shader;
-            } else {
+            {
               this.updateBatches();
               if (C.mPbpx(this.boundsDirty, this.dirty)) {
                 this.boundsDirty = this.dirty;
@@ -262894,9 +260698,7 @@ void main(void){
           this.drawCalls.length = 0;
           sQ = 0;
           for (; sQ < this.batches.length; sQ++) {
-            if (C.zulAh !== "bUkxt") {
-              return t(5, 1.4, [0, 0]);
-            }
+            ;
             var sS = this.batches[sQ];
             sS.reset();
             Xf.push(sS);
@@ -263188,7 +260990,7 @@ void main(void){
           this.packAttributes();
         };
         st.prototype.packAttributes = function () {
-          if (C.WQeyt("gwRqQ", "UGPYP")) {
+          {
             for (var sQ = this.points, sS = this.uvs, sB = this.colors, sH = this.textureIds, sC = new ArrayBuffer(sQ.length * 3 * 4), sv = new Float32Array(sC), sf = new Uint32Array(sC), sV = 0, sd = 0; sd < sQ.length / 2; sd++) {
               sv[sV++] = sQ[C.NZOpZ(2, sd)];
               sv[sV++] = sQ[C.vUqCd(2, sd) + 1];
@@ -263199,8 +261001,6 @@ void main(void){
             }
             this._buffer.update(sC);
             this._indexBuffer.update(this.indicesUint16);
-          } else {
-            return false;
           }
         };
         st.prototype.processFill = function (sQ) {
@@ -263271,12 +261071,10 @@ void main(void){
             var sA = sQ[(sH + sf) * 2];
             var sr = sQ[(sH + sf) * 2 + 1];
             if (sv) {
-              if (C.QXQPZ("Smgac", "Smgac")) {
+              {
                 var sk = sv.a * sA + sv.c * sr + sv.tx;
                 sr = sv.b * sA + sv.d * sr + sv.ty;
                 sA = sk;
-              } else {
-                Q.exports = S.parse("{\"compressionlevel\":-1,\"height\":130,\"infinite\":false,\"layers\":[{\"color\":\"#0055ff\",\"draworder\":\"topdown\",\"id\":8,\"name\":\"Terrain_Ice\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#e3d464\",\"draworder\":\"topdown\",\"id\":9,\"name\":\"Terrain_Sand\",\"objects\":[{\"height\":9100.00035511364,\"id\":4231,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":10500.0009469697,\"x\":-0.00520833333337123,\"y\":0.00485321969699726}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#9f875f\",\"draworder\":\"topdown\",\"id\":24,\"name\":\"Terrain_LightDirt\",\"objects\":[{\"height\":0,\"id\":4785,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":38,\"y\":294},{\"x\":214,\"y\":582},{\"x\":458,\"y\":704},{\"x\":836,\"y\":798},{\"x\":1168,\"y\":790},{\"x\":1382,\"y\":704},{\"x\":1496,\"y\":768},{\"x\":1542,\"y\":914},{\"x\":1656,\"y\":1122},{\"x\":1870,\"y\":1186},{\"x\":2104,\"y\":1214},{\"x\":2354,\"y\":1178},{\"x\":2444,\"y\":1098},{\"x\":2498,\"y\":990},{\"x\":2518,\"y\":890},{\"x\":2536,\"y\":798},{\"x\":2602,\"y\":718},{\"x\":2834,\"y\":732},{\"x\":2938,\"y\":814},{\"x\":3216,\"y\":916},{\"x\":3412,\"y\":900},{\"x\":3598,\"y\":822},{\"x\":3754,\"y\":680},{\"x\":3802,\"y\":506},{\"x\":3796,\"y\":292},{\"x\":3820,\"y\":52},{\"x\":3868,\"y\":-4},{\"x\":2574,\"y\":-10},{\"x\":2546,\"y\":-20},{\"x\":2506,\"y\":-88},{\"x\":2496,\"y\":-172},{\"x\":2498,\"y\":-218},{\"x\":2508,\"y\":-296},{\"x\":2510,\"y\":-368},{\"x\":2514,\"y\":-468},{\"x\":2526,\"y\":-604},{\"x\":2580,\"y\":-752},{\"x\":2636,\"y\":-852},{\"x\":2794,\"y\":-912},{\"x\":2966,\"y\":-868},{\"x\":3074,\"y\":-870},{\"x\":3168,\"y\":-876},{\"x\":3420,\"y\":-906},{\"x\":3454,\"y\":-1172},{\"x\":3286,\"y\":-1248},{\"x\":3284,\"y\":-1284},{\"x\":3374,\"y\":-1390},{\"x\":3510,\"y\":-1446},{\"x\":3608,\"y\":-1422},{\"x\":3694,\"y\":-1392},{\"x\":3694,\"y\":-1778},{\"x\":3622,\"y\":-1786},{\"x\":3512,\"y\":-1830},{\"x\":3484,\"y\":-1944},{\"x\":3480,\"y\":-2110},{\"x\":3492,\"y\":-2248},{\"x\":3494,\"y\":-2408},{\"x\":3476,\"y\":-2636},{\"x\":3486,\"y\":-2754},{\"x\":3552,\"y\":-2794},{\"x\":3552,\"y\":-2976},{\"x\":3516,\"y\":-2980},{\"x\":3498,\"y\":-3032},{\"x\":3516,\"y\":-3064},{\"x\":3550,\"y\":-3090},{\"x\":3636,\"y\":-3130},{\"x\":3698,\"y\":-3146},{\"x\":3690,\"y\":-3522},{\"x\":3666,\"y\":-3518},{\"x\":3574,\"y\":-3462},{\"x\":3512,\"y\":-3458},{\"x\":3452,\"y\":-3452},{\"x\":3378,\"y\":-3470},{\"x\":3282,\"y\":-3514},{\"x\":3078,\"y\":-3524},{\"x\":3096,\"y\":-3496},{\"x\":3098,\"y\":-3456},{\"x\":3072,\"y\":-3406},{\"x\":3028,\"y\":-3394},{\"x\":2980,\"y\":-3420},{\"x\":2912,\"y\":-3470},{\"x\":2822,\"y\":-3584},{\"x\":2758,\"y\":-3700},{\"x\":2660,\"y\":-3838},{\"x\":2546,\"y\":-3906},{\"x\":2446,\"y\":-4026},{\"x\":2434,\"y\":-4168},{\"x\":2464,\"y\":-4272},{\"x\":2506,\"y\":-4458},{\"x\":2532,\"y\":-4602},{\"x\":2516,\"y\":-4704},{\"x\":2530,\"y\":-4822},{\"x\":2572,\"y\":-4896},{\"x\":3910,\"y\":-4900},{\"x\":3894,\"y\":-5044},{\"x\":3814,\"y\":-5202},{\"x\":3666,\"y\":-5416},{\"x\":3404,\"y\":-5650},{\"x\":3306,\"y\":-5708},{\"x\":3162,\"y\":-5740},{\"x\":2976,\"y\":-5754},{\"x\":2856,\"y\":-5710},{\"x\":2732,\"y\":-5700},{\"x\":2621,\"y\":-5673},{\"x\":2543,\"y\":-5687},{\"x\":2451,\"y\":-5769},{\"x\":2434,\"y\":-5882},{\"x\":2426,\"y\":-5990},{\"x\":2378,\"y\":-6082},{\"x\":2330,\"y\":-6124},{\"x\":2224,\"y\":-6184},{\"x\":2144,\"y\":-6198},{\"x\":2062,\"y\":-6204},{\"x\":1954,\"y\":-6196},{\"x\":1830,\"y\":-6186},{\"x\":1706,\"y\":-6172},{\"x\":1550,\"y\":-6130},{\"x\":1484,\"y\":-6052},{\"x\":1456,\"y\":-5986},{\"x\":1438,\"y\":-5926},{\"x\":1432,\"y\":-5888},{\"x\":1434,\"y\":-5838},{\"x\":1454,\"y\":-5800},{\"x\":1470,\"y\":-5764},{\"x\":1500,\"y\":-5718},{\"x\":1514,\"y\":-5688},{\"x\":1510,\"y\":-5656},{\"x\":1490,\"y\":-5634},{\"x\":1460,\"y\":-5618},{\"x\":1416,\"y\":-5596},{\"x\":1310,\"y\":-5590},{\"x\":1242,\"y\":-5586},{\"x\":1158,\"y\":-5580},{\"x\":1030,\"y\":-5570},{\"x\":896,\"y\":-5564},{\"x\":752,\"y\":-5532},{\"x\":654,\"y\":-5498},{\"x\":554,\"y\":-5442},{\"x\":480,\"y\":-5368},{\"x\":416,\"y\":-5300},{\"x\":374,\"y\":-5250},{\"x\":344,\"y\":-5170},{\"x\":322,\"y\":-5114},{\"x\":298,\"y\":-4998},{\"x\":304,\"y\":-4910},{\"x\":302,\"y\":-4894},{\"x\":322,\"y\":-4852},{\"x\":1570,\"y\":-4892},{\"x\":1596,\"y\":-4874},{\"x\":1596,\"y\":-4826},{\"x\":1604,\"y\":-4728},{\"x\":1612,\"y\":-4678},{\"x\":1608,\"y\":-4614},{\"x\":1588,\"y\":-4584},{\"x\":1586,\"y\":-4538},{\"x\":1576,\"y\":-4470},{\"x\":1576,\"y\":-4400},{\"x\":1594,\"y\":-4326},{\"x\":1610,\"y\":-4252},{\"x\":1646,\"y\":-4202},{\"x\":1674,\"y\":-4112},{\"x\":1656,\"y\":-4038},{\"x\":1638,\"y\":-3964},{\"x\":1588,\"y\":-3878},{\"x\":1544,\"y\":-3828},{\"x\":1504,\"y\":-3784},{\"x\":1418,\"y\":-3734},{\"x\":1316,\"y\":-3706},{\"x\":1268,\"y\":-3682},{\"x\":1216,\"y\":-3676},{\"x\":1140,\"y\":-3704},{\"x\":1092,\"y\":-3728},{\"x\":730,\"y\":-3734},{\"x\":718,\"y\":-3696},{\"x\":704,\"y\":-3670},{\"x\":632,\"y\":-3658},{\"x\":588,\"y\":-3660},{\"x\":518,\"y\":-3668},{\"x\":480,\"y\":-3718},{\"x\":468,\"y\":-3728},{\"x\":96,\"y\":-3724},{\"x\":90,\"y\":-3696},{\"x\":88,\"y\":-3658},{\"x\":82,\"y\":-3586},{\"x\":26.5,\"y\":-3505.5},{\"x\":14.5,\"y\":-3484.5},{\"x\":-13,\"y\":-3480},{\"x\":-37,\"y\":-3479.5},{\"x\":-59,\"y\":-3488.5},{\"x\":-90,\"y\":-3496},{\"x\":-158,\"y\":-3518},{\"x\":-214,\"y\":-3526},{\"x\":-306,\"y\":-3488},{\"x\":-374,\"y\":-3426},{\"x\":-426,\"y\":-3338},{\"x\":-440,\"y\":-3262},{\"x\":-440,\"y\":-3168},{\"x\":-428,\"y\":-3090},{\"x\":-398,\"y\":-3018},{\"x\":-386,\"y\":-2986},{\"x\":-374,\"y\":-2846},{\"x\":-354,\"y\":-2768},{\"x\":-352,\"y\":-2662},{\"x\":-386,\"y\":-2610},{\"x\":-476,\"y\":-2568},{\"x\":-538,\"y\":-2552},{\"x\":-538,\"y\":-2356},{\"x\":-502,\"y\":-2350},{\"x\":-456,\"y\":-2330},{\"x\":-390,\"y\":-2278},{\"x\":-380,\"y\":-2262},{\"x\":-364,\"y\":-2154},{\"x\":-338,\"y\":-2032},{\"x\":-272,\"y\":-1890},{\"x\":-198,\"y\":-1788},{\"x\":-138,\"y\":-1684},{\"x\":-98,\"y\":-1618},{\"x\":-24,\"y\":-1568},{\"x\":30,\"y\":-1470},{\"x\":66,\"y\":-1356},{\"x\":90,\"y\":-1248},{\"x\":104,\"y\":-1174},{\"x\":472,\"y\":-1172},{\"x\":478,\"y\":-1218},{\"x\":504,\"y\":-1240},{\"x\":578,\"y\":-1256},{\"x\":664,\"y\":-1250},{\"x\":714,\"y\":-1234},{\"x\":738,\"y\":-1174},{\"x\":1106,\"y\":-1172},{\"x\":1132,\"y\":-1214},{\"x\":1172,\"y\":-1226},{\"x\":1264,\"y\":-1234},{\"x\":1332,\"y\":-1226},{\"x\":1396,\"y\":-1196},{\"x\":1604,\"y\":-1132},{\"x\":1736,\"y\":-1004},{\"x\":1752,\"y\":-934},{\"x\":1764,\"y\":-854},{\"x\":1792,\"y\":-762},{\"x\":1736,\"y\":-618},{\"x\":1680,\"y\":-510},{\"x\":1622,\"y\":-356},{\"x\":1606,\"y\":-284},{\"x\":1610,\"y\":-168},{\"x\":1630,\"y\":-100},{\"x\":1626,\"y\":-24},{\"x\":1562,\"y\":-8},{\"x\":10,\"y\":-18}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3040,\"y\":7000}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#59a60d\",\"draworder\":\"topdown\",\"id\":7,\"name\":\"Terrain_Grass\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":29,\"name\":\"Terrain_LightGrass\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#8c5032\",\"draworder\":\"topdown\",\"id\":6,\"name\":\"Terrain_Roads\",\"objects\":[{\"height\":334,\"id\":4790,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2162,\"x\":2452,\"y\":6652},{\"height\":4253.90909090909,\"id\":4791,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":349.181818181818,\"x\":2170.72727272727,\"y\":2450.09090909091},{\"height\":1958.70454545455,\"id\":4792,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":629.625,\"x\":1540.25,\"y\":3570.54545454545},{\"height\":348.456439393939,\"id\":4793,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2164.09848484848,\"x\":2455.33333333333,\"y\":2100.9375},{\"height\":347.393939393939,\"id\":4794,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2158.66666666667,\"x\":5601.33333333333,\"y\":2101.27272727273},{\"height\":1538.5,\"id\":4795,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":347.5,\"x\":7701,\"y\":2380.5},{\"height\":346.909090909091,\"id\":4796,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":630.09090909091,\"x\":8048.90909090909,\"y\":3571},{\"height\":1610,\"id\":4797,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":343.333333333332,\"x\":8336,\"y\":3918.66666666667},{\"height\":349.333333333332,\"id\":4798,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":630.666666666666,\"x\":7705.33333333333,\"y\":5179.33333333333},{\"height\":1181.33333333333,\"id\":4799,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":347.333333333333,\"x\":7701.33333333333,\"y\":5530.66666666667},{\"height\":349.429166666668,\"id\":4800,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":2170.04305555556,\"x\":5599.95694444444,\"y\":6650.4375}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#565656\",\"draworder\":\"topdown\",\"id\":12,\"name\":\"Terrain_Asphalt\",\"objects\":[{\"height\":442,\"id\":4786,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":441,\"x\":4888,\"y\":4330}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":23,\"name\":\"Terrain_WhiteLine\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3cXW7aUBAGUJbSPTR94I1d5LVLYWldWqEOKnEAD2Gufcc+R7pCkQi++vJlAPOz2wEAAAAAAAAAAAAAAAAAQD/eg4sYeQ7kkEueAznkkudADrnkOaiYw6/R6knFPFuomINe9a9iDnrVv4o56FX/KuagV/2rmINeAQDA+u13u9/XK3KdyO+wbXpVwynnPxlrhn1e1uWY/35+u7HG17mxZtnzlukVLegVLegVLay8V4vuecv0ii3TK1raB85FeT8Cz4r06jyL3h9cwneYV9sw9/vlzKv1i3Yqs1vm1fot0aur+bQzr9bJvKKVy9x4tPa5xxvPq0+XTPsZWEubu1fm1ev06r9IFj3l0rOW+WX9j+tVPT30aup6r/TqmW7rVZ4W+T37HG7cj1sr6/dezUKvYnrr1b01/vz8eEVvJ2P/TKvUq3vm6tXbE7exdXp1f//j+1G9itOr+P71Kk6v4vvXqzi9iu9fr+L0Kr5/vYqr1CvnGerorVcLnxc9PLO+Ec1mtDyvHP17Tl1vxtdx9CpJD72aMuPrznqVpGWvsuhVPXr11en2Do9W4qFY0FSvLo/RE493PPdn/9Gj8WXioVhI9Hlg8jHNq5Wb8/7v4sa8Ol5fNjgkM1uiV+bVNkx1K9t4PplXZDCvaMG8ogXzilfc+g7Ij++BPEbWgltfveh3cfb6XZ161afqvTrTq/6svFeHO0uvGqveq4n7Qb1aSMVe3Xu8rlf9qNirM71ibqfO/Hi0lt4fNekVAAA9mXq/XKv3zb1i/Pn5nlTMs4WKOehV/yrmoFf9q5iDXvWvYg561b+KOehV/+SQS54DOeSS50AOueQ5kEMueQIAAAAAAAAAAAAAAAAAsAZ/ARoNn4awMAEA\",\"encoding\":\"base64\",\"height\":130,\"id\":20,\"name\":\"Floor\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":150,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3c3W3CMBiGUW/ICtmj6S4ZJaO1lRJRcVE+N3+86JwbC4GML+CRHSJaAwAAAAAAAAAAAAAAAAAAen1cvQCAoltr09VrAKjQKyCFXgEp9ApIoVdACr0CUugVkGJsbVjG6dqVANTYZwEp9ApIsfZqvD/+c3R+BI7yrEPfz8/L46ky32257gWwt44OVV83bFgO8Eaq57LquO6fntEroNdV17+r77veB+H6FvDqvTprHuD1nf19H+/jvNN8w8/od0Z4f2f1au9O9bIPg3xHf4+v7tRKryBf9Tx19O+Fv9ZTnXfqmVevgL307sN6+6NXwFb/PS/qFXCWrde1Os6x85b3AbDf4Qg+V0AKvQJS6BWQQq+AFHoFpNArIIVeASke78vzvxxACvstIIVeASn0CkihV0AKvQJS6BWQQq+AFHoFpPj0P40AAAAAAAAAAAAAAAAABPgCkHm0SrAwAQA=\",\"encoding\":\"base64\",\"height\":130,\"id\":39,\"name\":\"Railroad\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":150,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":27,\"name\":\"Vehicles\",\"objects\":[{\"gid\":144,\"height\":207,\"id\":4244,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":294,\"x\":6989,\"y\":3665.5},{\"gid\":144,\"height\":207,\"id\":4290,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":294,\"x\":6961,\"y\":5426.5},{\"gid\":147,\"height\":160,\"id\":4382,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":3328,\"y\":3051},{\"gid\":147,\"height\":160,\"id\":4402,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":3331,\"y\":6068},{\"gid\":147,\"height\":160,\"id\":4383,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":3965,\"y\":3047},{\"gid\":147,\"height\":160,\"id\":4401,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":3962,\"y\":6070}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":26,\"name\":\"ObjectTiles\",\"objects\":[{\"gid\":140,\"height\":160,\"id\":4246,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6824,\"y\":3417},{\"gid\":140,\"height\":160,\"id\":4295,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6826,\"y\":5170},{\"gid\":90,\"height\":120,\"id\":4247,\"name\":\"\",\"rotation\":197.354751549592,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6838.41234827462,\"y\":3918.76505456372},{\"gid\":90,\"height\":120,\"id\":4291,\"name\":\"\",\"rotation\":197.354751549592,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":6835.41234827462,\"y\":5668.76505456372},{\"gid\":76,\"height\":64,\"id\":4248,\"name\":\"\",\"rotation\":88.7195044970505,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7214,\"y\":3736},{\"gid\":76,\"height\":64,\"id\":4293,\"name\":\"\",\"rotation\":88.7195044970505,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7211,\"y\":5502},{\"gid\":76,\"height\":64,\"id\":4249,\"name\":\"\",\"rotation\":92.7742773113008,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7212,\"y\":3588},{\"gid\":76,\"height\":64,\"id\":4294,\"name\":\"\",\"rotation\":90.080835756282,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7209,\"y\":5354},{\"gid\":13,\"height\":87,\"id\":4250,\"name\":\"\",\"rotation\":116.022897476726,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7199.5,\"y\":3939.5},{\"gid\":13,\"height\":87,\"id\":4292,\"name\":\"\",\"rotation\":116.022897476726,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7201.5,\"y\":5691.5},{\"gid\":9,\"height\":70,\"id\":4254,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7001,\"y\":3336},{\"gid\":9,\"height\":70,\"id\":4296,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6999,\"y\":5763},{\"gid\":9,\"height\":70,\"id\":4297,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7000,\"y\":5101},{\"gid\":9,\"height\":70,\"id\":4255,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7000.5,\"y\":4014},{\"gid\":26,\"height\":26,\"id\":4262,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6230,\"y\":2730},{\"gid\":26,\"height\":26,\"id\":4263,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5950,\"y\":3010},{\"gid\":26,\"height\":26,\"id\":4265,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5950,\"y\":3220},{\"gid\":9,\"height\":70,\"id\":4266,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6230,\"y\":3493},{\"gid\":9,\"height\":70,\"id\":4268,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6590,\"y\":4130},{\"gid\":139,\"height\":100,\"id\":4275,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":143,\"x\":7186.5,\"y\":4379},{\"gid\":139,\"height\":100,\"id\":4276,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":143,\"x\":7186.5,\"y\":4547},{\"gid\":139,\"height\":100,\"id\":4277,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":143,\"x\":7186.5,\"y\":4725},{\"gid\":141,\"height\":323,\"id\":4278,\"name\":\"\",\"rotation\":66.8796444126923,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6748,\"y\":4408.5},{\"gid\":36,\"height\":70,\"id\":4283,\"name\":\"\",\"rotation\":55.4935970759562,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6809,\"y\":4776},{\"gid\":13,\"height\":87,\"id\":4285,\"name\":\"\",\"rotation\":246.21377948834,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7339.5,\"y\":4070.5},{\"gid\":13,\"height\":87,\"id\":4286,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7248.5,\"y\":4069.5},{\"gid\":50,\"height\":90,\"id\":4287,\"name\":\"\",\"rotation\":355.971736333515,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7314,\"y\":4189},{\"gid\":10,\"height\":137,\"id\":4288,\"name\":\"\",\"rotation\":355.085414221041,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":7293.89406462416,\"y\":4937.3802948876},{\"gid\":26,\"height\":26,\"id\":4289,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6580,\"y\":4970},{\"gid\":66,\"height\":140,\"id\":4298,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7307,\"y\":3095},{\"gid\":66,\"height\":140,\"id\":4302,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7308,\"y\":5993},{\"gid\":68,\"height\":70,\"id\":4299,\"name\":\"\",\"rotation\":10.2966433888116,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7310,\"y\":2983},{\"gid\":68,\"height\":70,\"id\":4303,\"name\":\"\",\"rotation\":10.2966433888116,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7311,\"y\":5881},{\"gid\":68,\"height\":70,\"id\":4300,\"name\":\"\",\"rotation\":175.676844366273,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7303,\"y\":3205},{\"gid\":68,\"height\":70,\"id\":4301,\"name\":\"\",\"rotation\":175.676844366273,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7304,\"y\":6103},{\"gid\":13,\"height\":87,\"id\":4306,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6806.5,\"y\":2813.5},{\"gid\":13,\"height\":87,\"id\":4307,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7200.5,\"y\":2813.5},{\"gid\":10,\"height\":137,\"id\":4308,\"name\":\"\",\"rotation\":355.477573937968,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":6836.5,\"y\":3244.5},{\"gid\":13,\"height\":87,\"id\":4312,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6804.5,\"y\":6281.5},{\"gid\":13,\"height\":87,\"id\":4313,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7197.5,\"y\":6283.5},{\"gid\":10,\"height\":137,\"id\":4314,\"name\":\"\",\"rotation\":350.728772957578,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":6841.5,\"y\":5853.5},{\"gid\":138,\"height\":512,\"id\":4315,\"name\":\"\",\"rotation\":23.8088845776744,\"type\":\"\",\"visible\":true,\"width\":512,\"x\":6196.66666666667,\"y\":5918.66666666667},{\"gid\":133,\"height\":70,\"id\":4320,\"name\":\"\",\"rotation\":14.6584859059884,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":6193.66666666667,\"y\":5575.33333333333},{\"gid\":133,\"height\":70,\"id\":4321,\"name\":\"\",\"rotation\":301.534868271988,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5904.33333333333,\"y\":5761.33333333333},{\"gid\":133,\"height\":70,\"id\":4322,\"name\":\"\",\"rotation\":35.1654276623415,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5985.33333333333,\"y\":6138},{\"gid\":13,\"height\":87,\"id\":4323,\"name\":\"\",\"rotation\":291.733246301091,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6172.5,\"y\":2957.5},{\"gid\":13,\"height\":87,\"id\":4324,\"name\":\"\",\"rotation\":109.781077107035,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6287.5,\"y\":3204.5},{\"gid\":26,\"height\":26,\"id\":4325,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3360,\"y\":4690},{\"gid\":26,\"height\":26,\"id\":4326,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3360,\"y\":4550},{\"gid\":26,\"height\":26,\"id\":4327,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3360,\"y\":4410},{\"gid\":26,\"height\":26,\"id\":4331,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4410,\"y\":4690},{\"gid\":26,\"height\":26,\"id\":4332,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4410,\"y\":4550},{\"gid\":26,\"height\":26,\"id\":4333,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4410,\"y\":4410},{\"gid\":26,\"height\":26,\"id\":4334,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4970,\"y\":5530},{\"gid\":26,\"height\":26,\"id\":4335,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5110,\"y\":5530},{\"gid\":26,\"height\":26,\"id\":4336,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5250,\"y\":5530},{\"gid\":26,\"height\":26,\"id\":4337,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4970,\"y\":3570},{\"gid\":26,\"height\":26,\"id\":4338,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5110,\"y\":3570},{\"gid\":26,\"height\":26,\"id\":4340,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5250,\"y\":3570},{\"gid\":26,\"height\":26,\"id\":4341,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6090,\"y\":4690},{\"gid\":26,\"height\":26,\"id\":4342,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6090,\"y\":4550},{\"gid\":26,\"height\":26,\"id\":4343,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6090,\"y\":4410},{\"gid\":13,\"height\":87,\"id\":4345,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":4773.83333333333,\"y\":3717.16666666667},{\"gid\":13,\"height\":87,\"id\":4346,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":5444.5,\"y\":3774.5},{\"gid\":13,\"height\":87,\"id\":4347,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":5885.83333333333,\"y\":4206.5},{\"gid\":13,\"height\":87,\"id\":4348,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":5881.83333333333,\"y\":4889.16666666667},{\"gid\":133,\"height\":70,\"id\":4350,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5584,\"y\":5618},{\"gid\":133,\"height\":70,\"id\":4351,\"name\":\"\",\"rotation\":17.2151539917251,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5726.07610650011,\"y\":5120.71104196104},{\"gid\":74,\"height\":110,\"id\":4352,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4592,\"y\":4287.33333333333},{\"gid\":74,\"height\":110,\"id\":4353,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4593.33333333333,\"y\":4814},{\"gid\":74,\"height\":110,\"id\":4354,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4844,\"y\":5063.33333333333},{\"gid\":74,\"height\":110,\"id\":4355,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5373.33333333333,\"y\":5080.66666666667},{\"gid\":74,\"height\":110,\"id\":4356,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5656,\"y\":4815.33333333333},{\"gid\":74,\"height\":110,\"id\":4357,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5649.33333333333,\"y\":4288.66666666667},{\"gid\":74,\"height\":110,\"id\":4358,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5372,\"y\":4031.33333333333},{\"gid\":74,\"height\":110,\"id\":4359,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4845.33333333333,\"y\":4028.66666666667},{\"gid\":36,\"height\":70,\"id\":4360,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4596,\"y\":4720.66666666667},{\"gid\":36,\"height\":70,\"id\":4361,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4596,\"y\":4382},{\"gid\":36,\"height\":70,\"id\":4362,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5290.66666666667,\"y\":4039.33333333333},{\"gid\":36,\"height\":70,\"id\":4363,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5282.66666666667,\"y\":5078},{\"gid\":36,\"height\":70,\"id\":4364,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4934.66666666667,\"y\":5067.33333333333},{\"gid\":36,\"height\":70,\"id\":4365,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4936,\"y\":4032.66666666667},{\"gid\":36,\"height\":70,\"id\":4366,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5650.66666666667,\"y\":4379.33333333333},{\"gid\":36,\"height\":70,\"id\":4367,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5665.33333333333,\"y\":4722},{\"gid\":25,\"height\":100,\"id\":4368,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6548,\"y\":2954},{\"gid\":24,\"height\":40,\"id\":4369,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6549.33333333333,\"y\":3296.66666666667},{\"gid\":142,\"height\":160,\"id\":4370,\"name\":\"\",\"rotation\":16.638871780458,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4118.66666666667,\"y\":4352.66666666667},{\"gid\":142,\"height\":160,\"id\":4371,\"name\":\"\",\"rotation\":5.94409573396417,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3897.33333333333,\"y\":4778},{\"gid\":142,\"height\":160,\"id\":4372,\"name\":\"\",\"rotation\":353.835752599629,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3788,\"y\":4352.66666666667},{\"gid\":68,\"height\":70,\"id\":4373,\"name\":\"\",\"rotation\":192.455695312195,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4052,\"y\":4820.66666666667},{\"gid\":68,\"height\":70,\"id\":4374,\"name\":\"\",\"rotation\":153.465514720003,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4161.33333333333,\"y\":4816.66666666667},{\"gid\":68,\"height\":70,\"id\":4375,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":3468,\"y\":4279.33333333333},{\"gid\":68,\"height\":70,\"id\":4376,\"name\":\"\",\"rotation\":12.5550390359271,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":3558.66666666667,\"y\":4286},{\"gid\":13,\"height\":87,\"id\":4379,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":4775.16666666667,\"y\":5323.83333333333},{\"gid\":13,\"height\":87,\"id\":4380,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":4775.16666666667,\"y\":5323.83333333333},{\"gid\":90,\"height\":120,\"id\":4386,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3522,\"y\":2952},{\"gid\":90,\"height\":120,\"id\":4400,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3516,\"y\":6135},{\"gid\":90,\"height\":120,\"id\":4387,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3753,\"y\":2952},{\"gid\":90,\"height\":120,\"id\":4399,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":3764,\"y\":6137},{\"gid\":128,\"height\":120,\"id\":4389,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":214,\"x\":3099,\"y\":3010},{\"gid\":128,\"height\":120,\"id\":4398,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":214,\"x\":3099,\"y\":6088},{\"gid\":128,\"height\":120,\"id\":4390,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":214,\"x\":4180,\"y\":3010},{\"gid\":128,\"height\":120,\"id\":4397,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":214,\"x\":4184,\"y\":6088},{\"gid\":28,\"height\":140,\"id\":4404,\"name\":\"\",\"rotation\":356.642797323012,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3926,\"y\":5090},{\"gid\":28,\"height\":140,\"id\":4405,\"name\":\"\",\"rotation\":348.82185301293,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4514,\"y\":3960},{\"gid\":28,\"height\":140,\"id\":4406,\"name\":\"\",\"rotation\":15.7877334492783,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3935,\"y\":4025},{\"gid\":136,\"height\":180,\"id\":4415,\"name\":\"\",\"rotation\":16.4402435361606,\"type\":\"\",\"visible\":true,\"width\":180,\"x\":2846.54591457623,\"y\":3763.59363281584},{\"gid\":134,\"height\":80,\"id\":4416,\"name\":\"\",\"rotation\":9.88474417378922,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":2885.86613354068,\"y\":3557.65848163875},{\"gid\":134,\"height\":80,\"id\":4414,\"name\":\"\",\"rotation\":269.360680776739,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":2653.78952191869,\"y\":3799.40914995752},{\"gid\":141,\"height\":323,\"id\":4422,\"name\":\"\",\"rotation\":232.943835540523,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":4387.87878787879,\"y\":3114.13636363636},{\"gid\":31,\"height\":142,\"id\":4423,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":4633.33333333333,\"y\":2874.24242424242},{\"gid\":31,\"height\":142,\"id\":4424,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":5609.09090909091,\"y\":2983.33333333333},{\"gid\":31,\"height\":142,\"id\":4425,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":5751.51515151515,\"y\":2813.63636363636},{\"gid\":31,\"height\":142,\"id\":4427,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":4490.90909090909,\"y\":6259.09090909091},{\"gid\":31,\"height\":142,\"id\":4428,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":4687.87878787879,\"y\":6080.30303030303},{\"gid\":31,\"height\":142,\"id\":4429,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":5993.93939393939,\"y\":6337.87878787879},{\"gid\":31,\"height\":142,\"id\":4430,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":2930.30303030303,\"y\":5498.48484848485},{\"gid\":63,\"height\":320,\"id\":4432,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":4451.51515151515,\"y\":5989.39393939394},{\"gid\":63,\"height\":320,\"id\":4433,\"name\":\"\",\"rotation\":53.4573474174092,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":3618.18181818182,\"y\":5710.60606060606},{\"gid\":63,\"height\":320,\"id\":4434,\"name\":\"\",\"rotation\":232.060311938788,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":3630.30303030303,\"y\":3395.45454545455},{\"gid\":64,\"height\":270,\"id\":4436,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5642.42424242424,\"y\":4001.51515151515},{\"gid\":64,\"height\":270,\"id\":4439,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4445.45454545455,\"y\":5183.33333333333},{\"gid\":28,\"height\":140,\"id\":4570,\"name\":\"\",\"rotation\":15.3289217273054,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7793.93939393939,\"y\":4095.45454545455},{\"gid\":28,\"height\":140,\"id\":4571,\"name\":\"\",\"rotation\":356.119145372031,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7790.90909090909,\"y\":4983.33333333333},{\"gid\":133,\"height\":70,\"id\":4572,\"name\":\"\",\"rotation\":76.9187883757681,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":7769.69696969697,\"y\":4531.81818181818},{\"gid\":141,\"height\":323,\"id\":4573,\"name\":\"\",\"rotation\":236.059854265708,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":8066.66666666667,\"y\":4274.74242424242},{\"gid\":141,\"height\":323,\"id\":4574,\"name\":\"\",\"rotation\":312.362302762072,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":8109.09090909091,\"y\":4929.28787878788},{\"gid\":31,\"height\":142,\"id\":4575,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":2742.42424242424,\"y\":5337.87878787879},{\"gid\":31,\"height\":142,\"id\":4576,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":2681.81818181818,\"y\":5568.18181818182},{\"gid\":63,\"height\":320,\"id\":4579,\"name\":\"\",\"rotation\":206.824514623641,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6584.84848484848,\"y\":3465.15151515152},{\"gid\":63,\"height\":320,\"id\":4580,\"name\":\"\",\"rotation\":300.473028359194,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6618.18181818182,\"y\":5622.72727272727},{\"gid\":13,\"height\":87,\"id\":4581,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6921.71212121212,\"y\":4323.22727272727},{\"gid\":13,\"height\":87,\"id\":4582,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":6909.59090909091,\"y\":4465.65151515152},{\"gid\":26,\"height\":26,\"id\":4585,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4970,\"y\":6860},{\"gid\":26,\"height\":26,\"id\":4586,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5250,\"y\":6860},{\"gid\":9,\"height\":70,\"id\":4587,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5109,\"y\":6660},{\"gid\":50,\"height\":90,\"id\":4589,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5108,\"y\":6998},{\"gid\":50,\"height\":90,\"id\":4601,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5109,\"y\":2103},{\"gid\":26,\"height\":26,\"id\":4604,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4970,\"y\":2240},{\"gid\":26,\"height\":26,\"id\":4605,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5250,\"y\":2240},{\"gid\":9,\"height\":70,\"id\":4606,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5110,\"y\":2444},{\"gid\":63,\"height\":320,\"id\":4609,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":2754.54545454545,\"y\":6237.87878787879},{\"gid\":63,\"height\":320,\"id\":4610,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":3763.63636363636,\"y\":6498.48484848485},{\"gid\":63,\"height\":320,\"id\":4611,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6518.18181818182,\"y\":6525.75757575758},{\"gid\":63,\"height\":320,\"id\":4612,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":7472.72727272727,\"y\":5471.21212121212},{\"gid\":63,\"height\":320,\"id\":4613,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":7466.66666666667,\"y\":3722.72727272727},{\"gid\":63,\"height\":320,\"id\":4614,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6530.30303030303,\"y\":2771.21212121212},{\"gid\":63,\"height\":320,\"id\":4615,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":4239.39393939394,\"y\":2601.51515151515},{\"gid\":63,\"height\":320,\"id\":4616,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":2700,\"y\":2737.87878787879},{\"gid\":141,\"height\":323,\"id\":4632,\"name\":\"\",\"rotation\":20.6387515565141,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":5706.06060606061,\"y\":7247.4696969697},{\"gid\":141,\"height\":323,\"id\":4647,\"name\":\"\",\"rotation\":177.660531528279,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":5712.12121212121,\"y\":1898.98484848485},{\"gid\":141,\"height\":323,\"id\":4633,\"name\":\"\",\"rotation\":340.457452120813,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6127.27272727273,\"y\":7302.01515151515},{\"gid\":141,\"height\":323,\"id\":4643,\"name\":\"\",\"rotation\":167.437588536882,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":5981.81818181818,\"y\":1908.07575757576},{\"gid\":141,\"height\":323,\"id\":4646,\"name\":\"\",\"rotation\":-170.954274960616,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6275.75757575758,\"y\":1874.74242424242},{\"gid\":141,\"height\":323,\"id\":4635,\"name\":\"\",\"rotation\":355.757689413994,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6487.87878787879,\"y\":7195.95454545454},{\"gid\":141,\"height\":323,\"id\":4644,\"name\":\"\",\"rotation\":170.430001924033,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6593.93939393939,\"y\":1908.07575757576},{\"gid\":141,\"height\":323,\"id\":4636,\"name\":\"\",\"rotation\":343.420536829737,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":4312.12121212121,\"y\":7189.89393939394},{\"gid\":141,\"height\":323,\"id\":4645,\"name\":\"\",\"rotation\":-169.409750131329,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":4321.21212121212,\"y\":1868.68181818182},{\"gid\":141,\"height\":323,\"id\":4637,\"name\":\"\",\"rotation\":338.705165460587,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":3939.39393939394,\"y\":7302.01515151515},{\"gid\":141,\"height\":323,\"id\":4640,\"name\":\"\",\"rotation\":158.705165460587,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":4075.75757575758,\"y\":1856.56060606061},{\"gid\":141,\"height\":323,\"id\":4641,\"name\":\"\",\"rotation\":184.487794446603,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":3827.27272727273,\"y\":1877.77272727273},{\"gid\":141,\"height\":323,\"id\":4639,\"name\":\"\",\"rotation\":27.8714958421483,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":3481.81818181818,\"y\":7280.80303030303},{\"gid\":141,\"height\":323,\"id\":4642,\"name\":\"\",\"rotation\":166.276051075044,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":3551.51515151515,\"y\":1868.68181818182},{\"gid\":9,\"height\":70,\"id\":4653,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2380.33333333333,\"y\":4190.33333333333},{\"gid\":132,\"height\":95,\"id\":4656,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":83,\"x\":2397.5,\"y\":3965.5},{\"gid\":131,\"height\":80,\"id\":4659,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2232,\"y\":4108},{\"gid\":131,\"height\":80,\"id\":4660,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2230,\"y\":3989},{\"gid\":129,\"height\":120,\"id\":4664,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":1951,\"y\":4601},{\"gid\":129,\"height\":120,\"id\":4665,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":1951,\"y\":4831},{\"gid\":129,\"height\":120,\"id\":4666,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":1951,\"y\":5060},{\"gid\":128,\"height\":120,\"id\":4667,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":214,\"x\":1944,\"y\":4032},{\"gid\":128,\"height\":120,\"id\":4668,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":214,\"x\":1945,\"y\":4250},{\"gid\":36,\"height\":70,\"id\":4669,\"name\":\"\",\"rotation\":261.538929251691,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2044,\"y\":4021},{\"gid\":36,\"height\":70,\"id\":4670,\"name\":\"\",\"rotation\":278.152677522221,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2039,\"y\":4257},{\"gid\":66,\"height\":140,\"id\":4671,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2377,\"y\":4862},{\"gid\":68,\"height\":70,\"id\":4672,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2402,\"y\":4732},{\"gid\":68,\"height\":70,\"id\":4673,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2258,\"y\":4850},{\"gid\":68,\"height\":70,\"id\":4674,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":2386,\"y\":4988},{\"gid\":114,\"height\":70,\"id\":4675,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2510,\"y\":4550.25},{\"gid\":133,\"height\":70,\"id\":4677,\"name\":\"\",\"rotation\":83.1594237369923,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":2526.66666666667,\"y\":4995.33333333333},{\"gid\":133,\"height\":70,\"id\":4678,\"name\":\"\",\"rotation\":100.674830990917,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":2539.33333333333,\"y\":4774},{\"gid\":130,\"height\":160,\"id\":4679,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":5724,\"y\":6408.66666666667},{\"gid\":140,\"height\":160,\"id\":4680,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1958.66666666667,\"y\":6774},{\"gid\":140,\"height\":160,\"id\":4688,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1954.66666666667,\"y\":1873},{\"gid\":140,\"height\":160,\"id\":4693,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7842.9696969697,\"y\":1877.09090909091},{\"gid\":140,\"height\":160,\"id\":4698,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7837.30303030303,\"y\":6774.42424242424},{\"gid\":140,\"height\":160,\"id\":4681,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2378.66666666667,\"y\":6772.66666666667},{\"gid\":140,\"height\":160,\"id\":4689,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2374.66666666667,\"y\":1871.66666666667},{\"gid\":140,\"height\":160,\"id\":4694,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8262.9696969697,\"y\":1875.75757575758},{\"gid\":140,\"height\":160,\"id\":4699,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8257.30303030303,\"y\":6773.09090909091},{\"gid\":140,\"height\":160,\"id\":4682,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2384,\"y\":7230},{\"gid\":140,\"height\":160,\"id\":4685,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2380,\"y\":2329},{\"gid\":140,\"height\":160,\"id\":4690,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8268.30303030303,\"y\":2333.09090909091},{\"gid\":140,\"height\":160,\"id\":4695,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8262.63636363636,\"y\":7230.42424242424},{\"gid\":140,\"height\":160,\"id\":4683,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1958.66666666667,\"y\":7223.33333333333},{\"gid\":140,\"height\":160,\"id\":4686,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":1954.66666666667,\"y\":2322.33333333333},{\"gid\":140,\"height\":160,\"id\":4691,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7842.9696969697,\"y\":2326.42424242424},{\"gid\":140,\"height\":160,\"id\":4696,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7837.30303030303,\"y\":7223.75757575758},{\"gid\":10,\"height\":137,\"id\":4684,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2169.83333333333,\"y\":6981.16666666667},{\"gid\":10,\"height\":137,\"id\":4687,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":2165.83333333333,\"y\":2080.16666666667},{\"gid\":10,\"height\":137,\"id\":4692,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8054.13636363636,\"y\":2084.25757575758},{\"gid\":10,\"height\":137,\"id\":4697,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8048.4696969697,\"y\":6981.59090909091},{\"gid\":63,\"height\":320,\"id\":4701,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":1736,\"y\":6208},{\"gid\":63,\"height\":320,\"id\":4702,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":524,\"y\":7148},{\"gid\":63,\"height\":320,\"id\":4703,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":952,\"y\":6260},{\"gid\":63,\"height\":320,\"id\":4704,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":716,\"y\":8292},{\"gid\":63,\"height\":320,\"id\":4706,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":2032,\"y\":8532},{\"gid\":63,\"height\":320,\"id\":4707,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":2872,\"y\":7740},{\"gid\":63,\"height\":320,\"id\":4709,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":3708,\"y\":8088},{\"gid\":63,\"height\":320,\"id\":4711,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":7236,\"y\":7848},{\"gid\":63,\"height\":320,\"id\":4714,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9492,\"y\":8532},{\"gid\":63,\"height\":320,\"id\":4715,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":8488,\"y\":7860},{\"gid\":63,\"height\":320,\"id\":4716,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":8504,\"y\":6340},{\"gid\":63,\"height\":320,\"id\":4717,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9584,\"y\":5908},{\"gid\":63,\"height\":320,\"id\":4718,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9264,\"y\":6648},{\"gid\":63,\"height\":320,\"id\":4721,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9676,\"y\":4256},{\"gid\":63,\"height\":320,\"id\":4722,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":8684,\"y\":3060},{\"gid\":63,\"height\":320,\"id\":4724,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9580,\"y\":2412},{\"gid\":63,\"height\":320,\"id\":4725,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9024,\"y\":2084},{\"gid\":63,\"height\":320,\"id\":4726,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":9320,\"y\":1064},{\"gid\":63,\"height\":320,\"id\":4727,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":8076,\"y\":384},{\"gid\":63,\"height\":320,\"id\":4729,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6828,\"y\":1012},{\"gid\":63,\"height\":320,\"id\":4730,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":8524,\"y\":724},{\"gid\":63,\"height\":320,\"id\":4731,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":7244,\"y\":1672},{\"gid\":63,\"height\":320,\"id\":4733,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6136,\"y\":520},{\"gid\":63,\"height\":320,\"id\":4734,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":3608,\"y\":1320},{\"gid\":63,\"height\":320,\"id\":4735,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":4292,\"y\":496},{\"gid\":63,\"height\":320,\"id\":4737,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":2672,\"y\":628},{\"gid\":63,\"height\":320,\"id\":4738,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":2972,\"y\":1660},{\"gid\":63,\"height\":320,\"id\":4739,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":1316,\"y\":732},{\"gid\":63,\"height\":320,\"id\":4743,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":356,\"y\":1196},{\"gid\":63,\"height\":320,\"id\":4744,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":604,\"y\":2988},{\"gid\":63,\"height\":320,\"id\":4745,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":792,\"y\":4148},{\"gid\":63,\"height\":320,\"id\":4746,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":320,\"y\":4664},{\"gid\":63,\"height\":320,\"id\":4747,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":1328,\"y\":5072},{\"gid\":63,\"height\":320,\"id\":4748,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":1548,\"y\":2864},{\"gid\":63,\"height\":320,\"id\":4749,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":380,\"y\":1896},{\"gid\":63,\"height\":320,\"id\":4751,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":4256,\"y\":8852},{\"gid\":63,\"height\":320,\"id\":4752,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":5944,\"y\":8708},{\"gid\":63,\"height\":320,\"id\":4753,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":320,\"x\":6472,\"y\":7984},{\"gid\":31,\"height\":142,\"id\":4754,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1452,\"y\":8020},{\"gid\":31,\"height\":142,\"id\":4756,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":3728,\"y\":8716},{\"gid\":31,\"height\":142,\"id\":4758,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7556,\"y\":8776},{\"gid\":31,\"height\":142,\"id\":4759,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7828,\"y\":7844},{\"gid\":31,\"height\":142,\"id\":4760,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8888,\"y\":8404},{\"gid\":31,\"height\":142,\"id\":4761,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8928,\"y\":7040},{\"gid\":31,\"height\":142,\"id\":4763,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9644,\"y\":5212},{\"gid\":31,\"height\":142,\"id\":4764,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9084,\"y\":4120},{\"gid\":31,\"height\":142,\"id\":4766,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9024,\"y\":2612},{\"gid\":31,\"height\":142,\"id\":4769,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6084,\"y\":1328},{\"gid\":31,\"height\":142,\"id\":4770,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":3392,\"y\":732},{\"gid\":31,\"height\":142,\"id\":4771,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":2368,\"y\":1416},{\"gid\":31,\"height\":142,\"id\":4772,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1044,\"y\":1056},{\"gid\":31,\"height\":142,\"id\":4773,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":792,\"y\":1972},{\"gid\":31,\"height\":142,\"id\":4775,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":356,\"y\":3920},{\"gid\":31,\"height\":142,\"id\":4778,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":500,\"y\":6504},{\"gid\":31,\"height\":142,\"id\":4779,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":1272,\"y\":6868},{\"gid\":31,\"height\":142,\"id\":4780,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":684,\"y\":7616},{\"gid\":67,\"height\":140,\"id\":4781,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7352,\"y\":1096},{\"gid\":67,\"height\":140,\"id\":4782,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8844,\"y\":6464},{\"gid\":67,\"height\":140,\"id\":4783,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3140,\"y\":8108},{\"gid\":67,\"height\":140,\"id\":4784,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":464,\"y\":5976},{\"gid\":137,\"height\":800,\"id\":4910,\"name\":\"\",\"rotation\":189.517790351159,\"type\":\"\",\"visible\":true,\"width\":1000,\"x\":5594.66666666667,\"y\":5353.33333333334},{\"gid\":142,\"height\":160,\"id\":4918,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":160,\"x\":4830,\"y\":5670},{\"gid\":133,\"height\":70,\"id\":4947,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4942,\"y\":6512},{\"gid\":133,\"height\":70,\"id\":4948,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5290,\"y\":6514},{\"gid\":133,\"height\":70,\"id\":4949,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5278,\"y\":2598},{\"gid\":133,\"height\":70,\"id\":4950,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4958,\"y\":2598},{\"gid\":133,\"height\":70,\"id\":4951,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4900,\"y\":2240},{\"gid\":133,\"height\":70,\"id\":4952,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5320,\"y\":2240},{\"gid\":133,\"height\":70,\"id\":4953,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":4900,\"y\":6860},{\"gid\":133,\"height\":70,\"id\":4954,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":210,\"x\":5320,\"y\":6860},{\"gid\":143,\"height\":420,\"id\":4955,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":420,\"x\":5110,\"y\":4550}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3dUZKiOhSA4by0/drVzmxjyr34OP3gUu5SXIpLmaVcMsh0iDnhJAQI4f+qUm1L0OR4xAgBjQEAAAAAAAAAAAAAAAAAAAAAAAAAAADq8duY+1f3dyjXZ3Hv6+o8NmvgzhDPXtfPm6LOffmWtIF49ohDWcSzRxzKIp696w7j8Nm159yNUWz5rGysosmra2XxXII2r9xx51QxCXVj60vj27PzupyF9j/Hzw9FKd2vYHtcR8grTRy2MqdttW1jXTW3rRTyan01t62UmseZUts0n4O1tdmrc1++JdvqxiEmNO4wzv1dnduXM9ZRjlvcx0lax33eUJs/x7eDdaR+hfoXGGcltdONi/u8UqykfrXOf88d4f1VCrGTEZt8xE5GbPIROxmxyUfsZK3H5s3pz5uw79XWOXXLQkVax2o9diW1FpuT05+T8N3sFOmztI5FXskCsbmFa/Zi721b3rvyEVk+tQ0oxWnnfbjP5kioPR+R9sTaTF7JUvMq9t5+Lr9p6qgaV8Dc7VVsXfJKlhqbveVVKeRVmi3yag2l20BeLWsveVWaZhtLXn1Lfc9141cb4yB7fzcGNu8Tdd4YXzWv1dgM+R/4Pmj88u7cduqOSui9UPO8o621mlcD9l9to/XYvI1v30J1yKvyiE0cefXKPx83VPx5ZzXEZjgHR1q+5rk5KXk1Nb/wOc/vsWyLl5eTI1vn1VRODdbKrZS80mhhrL/HvDonPL80372kBfLqPqM5Vdhjv+189rNTfO4yab57SeTVq8Dn/2i8ZUxwzHVfsYlBmm1WyW1V7vfBnPFUDfGdy++D1Cc3djX0ey95pXGE74zk1VhoLtmwrNScsRbzStunEnl16dYbvsvZ72mXGd/V1t5eaeRut46cVx+KOlN+9Tn1d137mv+KPI6bf/6yi/M4MfY5Qrkbe+w5yKtvOX3K6bd7LSH7/3A7Vmy9H8Kyn06dELtMWtfN7ancco5NB+dfTB131iCv9HV8KfucvPVuuY+nWbfUZ+WcXCCv9HVqlpvjS2lh/7rviHm1hJnbq3vs/z1qcRu8hZJxa+E1IK/KYHw1xudgGeTVWE6fNNe2rdkS43byamytvNr7foaTMX9iy8mrsbXyyp3bYsx4LotUrJ/Csh9OnZBzZF1vv2i0L/7xQX85xwfD1vwcTDyOI86fuhj99uoSWD/22HNwHOfbmnll88F9TUOvuRbHneu213H7ivNkXs4/HWjOS9Ugr/R1lrbBvL4/kWWznqfFvPI9582KxZg6+r32Mb7cvNL8Lk+N59HNldOHrfvtzrnRnO+1NM6beLXHftc2H4HzB1/tdHsV3Xe1NvLq1dR46su8/u7f1nll1ZRbiefRJ4+3WnWE7ytzcN2PPMSG6xQtgdgUzSux7tEcLRb++abPY8r/jj9L9ULHnY8WuzmmYjW8BqFl9n739yakOrlzA5aSe91a3xG39ZLUz8Gp1+B5bdjJOqrGVUS4HvI99v+RkVc6Ql7dvP/vKzWneuSVDnmVhrzidwGWkBqb0Jwlt7i/NyGV3LlMJQjtidX/T2ozeSUjNuwXXQL7YOLb4Ni2lbzSIzZ6gf0Mt21aUh/ec/nIIxl5lY/YyYhNPmLXk34vxzi3f/fzz/6ZmhcYegxFeUzNLxx8Oq+VdF3HyO8APRbowzBHb/S80rot/B7OFM14YKv3nPS8mustbDXOqTmea6p5nDkn/q32ay9ajX+r/doLzTnyX4q5/255rqOu7687rC+dT6D5HPTOD5nVpsT1J+N5Ja/+qu395V4DaY3f70pBXvUYZ5ZFPHvEoSzi2SMOZRHPnv87jNdnce87yvm4JRBPAAAAAAAAAAAAAAAAAAAAAAAAAAAAtOB/T1gOK7AwAQA=\",\"encoding\":\"base64\",\"height\":130,\"id\":21,\"name\":\"Props\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":150,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":17,\"name\":\"HouseVisibilityPolygons\",\"objects\":[{\"height\":0,\"id\":4802,\"name\":\"\",\"polygon\":[{\"x\":-0.4375,\"y\":-0.625},{\"x\":-0.666666666666515,\"y\":665.333333333333},{\"x\":140.666666666667,\"y\":666},{\"x\":140.666666666667,\"y\":806},{\"x\":315.666666666667,\"y\":806},{\"x\":315,\"y\":667},{\"x\":839.333333333333,\"y\":666.666666666666},{\"x\":839.333333333333,\"y\":734.666666666666},{\"x\":1016.18181818182,\"y\":734.969696969697},{\"x\":1016,\"y\":664.666666666666},{\"x\":1396.66666666667,\"y\":664},{\"x\":1395.33333333333,\"y\":1048},{\"x\":1330,\"y\":1048},{\"x\":1330,\"y\":1225.15151515152},{\"x\":1399.33333333333,\"y\":1224.66666666667},{\"x\":1400,\"y\":1296.66666666667},{\"x\":1903.33333333333,\"y\":1294.66666666667},{\"x\":1873.33333333333,\"y\":1256.5},{\"x\":1878.66666666667,\"y\":1219},{\"x\":1914,\"y\":1202},{\"x\":1892.5,\"y\":1186.83333333333},{\"x\":1899.5,\"y\":1167},{\"x\":1897.5,\"y\":1150.16666666667},{\"x\":1894.66666666667,\"y\":1130.66666666667},{\"x\":1886.5,\"y\":1084.16666666667},{\"x\":1874.16666666667,\"y\":1051.33333333333},{\"x\":1899.33333333333,\"y\":1032.66666666667},{\"x\":1926.66666666667,\"y\":1018.16666666667},{\"x\":1931.33333333333,\"y\":999.833333333333},{\"x\":1952,\"y\":982.333333333333},{\"x\":1991.33333333333,\"y\":980},{\"x\":2043.33333333333,\"y\":978},{\"x\":2063.33333333333,\"y\":980},{\"x\":2066.66666666667,\"y\":954.666666666666},{\"x\":2066.66666666667,\"y\":664},{\"x\":2449.33333333333,\"y\":664.666666666666},{\"x\":2449.33333333333,\"y\":736.166666666666},{\"x\":2626.5,\"y\":735.166666666666},{\"x\":2626.66666666667,\"y\":664},{\"x\":2694,\"y\":664},{\"x\":2696.66666666667,\"y\":-0.33333333333394},{\"x\":2627,\"y\":-0.16666666666697},{\"x\":2626.66666666667,\"y\":-70.666666666667},{\"x\":2449.16666666667,\"y\":-70.5},{\"x\":2449.33333333333,\"y\":-0.16666666666697},{\"x\":2067.33333333333,\"y\":-0.66666666666697},{\"x\":2066.66666666667,\"y\":-385.333333333333},{\"x\":2134.83333333333,\"y\":-385},{\"x\":2134.66666666667,\"y\":-562.666666666667},{\"x\":2065.5,\"y\":-563},{\"x\":2065.33333333333,\"y\":-630.666666666667},{\"x\":1399.66666666667,\"y\":-632.666666666667},{\"x\":1399.66666666667,\"y\":-560.666666666667},{\"x\":1327.33333333333,\"y\":-561},{\"x\":1327.81818181818,\"y\":-384.848484848485},{\"x\":1398.18181818182,\"y\":-384.363636363636},{\"x\":1399.33333333333,\"y\":-0.66666666666697},{\"x\":1014.83333333333,\"y\":-0.54166666666697},{\"x\":1014.25,\"y\":-71.166666666667},{\"x\":839,\"y\":-71.3333333333339},{\"x\":839.333333333333,\"y\":-1.33333333333394},{\"x\":315.166666666667,\"y\":-1.58333333333394},{\"x\":314,\"y\":-141.333333333333},{\"x\":139.833333333333,\"y\":-141.083333333333},{\"x\":139.541666666667,\"y\":-0.54166666666697}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3377.33333333333,\"y\":4218},{\"height\":0,\"id\":4803,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-0.727272727272521,\"y\":387.636363636363},{\"x\":612.363636363636,\"y\":387.636363636363},{\"x\":611.818181818182,\"y\":-1.27272727272702}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3027.63636363636,\"y\":5827.63636363636},{\"height\":0,\"id\":4805,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-0.727272727272521,\"y\":387.636363636363},{\"x\":612.363636363636,\"y\":387.636363636363},{\"x\":611.818181818182,\"y\":-1.27272727272702}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3028.78787878788,\"y\":2888.63636363636},{\"height\":0,\"id\":4804,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-614.136363636364,\"y\":-1.04545454545405},{\"x\":-613.190217391304,\"y\":387.663043478261},{\"x\":0.25,\"y\":385.25}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4253,\"y\":5827.5},{\"height\":0,\"id\":4806,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-614.136363636364,\"y\":-1.04545454545405},{\"x\":-613.190217391304,\"y\":387.663043478261},{\"x\":0.25,\"y\":385.25}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4254.15151515152,\"y\":2888.5},{\"height\":0,\"id\":4810,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":525.926136363637,\"y\":-1.35227272727252},{\"x\":523.926136363637,\"y\":-666.806818181818},{\"x\":0.0625,\"y\":-667.125}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6737.4375,\"y\":4008.625},{\"height\":0,\"id\":4811,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":805.333333333333,\"y\":-1},{\"x\":805.333333333333,\"y\":-247.666666666667},{\"x\":717.666666666666,\"y\":-247},{\"x\":718.666666666666,\"y\":-840},{\"x\":806,\"y\":-840.666666666667},{\"x\":805.333333333333,\"y\":-1086.66666666667},{\"x\":0.66666666666606,\"y\":-1086.33333333333},{\"x\":-1,\"y\":-840.666666666667},{\"x\":256.333333333333,\"y\":-840.666666666667},{\"x\":254,\"y\":-246},{\"x\":1.66666666666606,\"y\":-245.333333333334}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6597,\"y\":5094},{\"height\":0,\"id\":4812,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":526,\"y\":-0.66666666666697},{\"x\":525.229166666667,\"y\":-666.770833333333},{\"x\":-0.787878787878071,\"y\":-666.060606060606}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6737.33333333333,\"y\":5759.33333333333},{\"height\":0,\"id\":4813,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":523.636363636363,\"y\":-1.31818181818198},{\"x\":524.636363636363,\"y\":-141.318181818182},{\"x\":664.136363636363,\"y\":-140.818181818182},{\"x\":662.636363636363,\"y\":-596.818181818182},{\"x\":0.136363636363058,\"y\":-595.818181818182}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6738.36363636364,\"y\":6353.81818181818},{\"height\":0,\"id\":4814,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-369.318181818182,\"y\":-1.77272727272702},{\"x\":-364.818181818182,\"y\":-51.772727272727},{\"x\":-311.818181818182,\"y\":-77.772727272727},{\"x\":-276.318181818182,\"y\":-95.772727272727},{\"x\":-252.818181818182,\"y\":-120.272727272727},{\"x\":-267.318181818182,\"y\":-158.772727272727},{\"x\":-263.818181818182,\"y\":-179.272727272727},{\"x\":-281.818181818182,\"y\":-206.772727272727},{\"x\":-240.318181818182,\"y\":-224.772727272727},{\"x\":-245.818181818182,\"y\":-257.272727272727},{\"x\":-226.318181818182,\"y\":-296.272727272727},{\"x\":-254.818181818182,\"y\":-338.272727272727},{\"x\":-242.318181818182,\"y\":-368.772727272727},{\"x\":-289.318181818182,\"y\":-389.272727272727},{\"x\":-318.318181818182,\"y\":-410.272727272727},{\"x\":-364.318181818182,\"y\":-459.772727272727},{\"x\":-1.31818181818198,\"y\":-457.272727272727}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6739.81818181818,\"y\":6215.27272727273},{\"height\":0,\"id\":4815,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1.5,\"y\":632},{\"x\":631,\"y\":630.5},{\"x\":629.5,\"y\":0}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7734.5,\"y\":6686},{\"height\":0,\"id\":4816,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-0.5,\"y\":284.5},{\"x\":2100.5,\"y\":285.5},{\"x\":2101,\"y\":1}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5636.5,\"y\":6684.5},{\"height\":0,\"id\":4817,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-282.5,\"y\":-0.5},{\"x\":-283.5,\"y\":-1476},{\"x\":347.5,\"y\":-1474.5},{\"x\":345.5,\"y\":-2804.5},{\"x\":-281.5,\"y\":-2804.5},{\"x\":-280.5,\"y\":-4275},{\"x\":1.03125,\"y\":-4274.1875},{\"x\":-1,\"y\":-3082.5},{\"x\":627,\"y\":-3080},{\"x\":627,\"y\":-1194.5},{\"x\":-3.5,\"y\":-1194.5}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8017.5,\"y\":6688},{\"height\":0,\"id\":4818,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":631.5,\"y\":2},{\"x\":629.5,\"y\":627.5},{\"x\":2,\"y\":628.5}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7734,\"y\":1786},{\"height\":0,\"id\":4819,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1.63636363636306,\"y\":278.363636363636},{\"x\":-2101.0303030303,\"y\":280},{\"x\":-2102.36363636364,\"y\":-3.33333333333348}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7736.36363636364,\"y\":2136},{\"height\":0,\"id\":4820,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-1.33333333333394,\"y\":279.333333333333},{\"x\":-2103.33333333333,\"y\":279.333333333333},{\"x\":-2099.33333333333,\"y\":-2.66666666666697}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4584,\"y\":2134},{\"height\":0,\"id\":4821,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":632,\"y\":2},{\"x\":629.333333333333,\"y\":628},{\"x\":-4,\"y\":628}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1855.33333333333,\"y\":1784.66666666667},{\"height\":0,\"id\":4822,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-1.33333333333348,\"y\":1192.66666666667},{\"x\":-630,\"y\":1196},{\"x\":-628.666666666667,\"y\":3085.33333333333},{\"x\":0,\"y\":3086.66666666667},{\"x\":0.363636363636488,\"y\":4277.39393939394},{\"x\":285.333333333333,\"y\":4277.33333333333},{\"x\":282.666666666667,\"y\":2802},{\"x\":-347.090909090909,\"y\":2803.21212121212},{\"x\":-347.237154150198,\"y\":1477.23847167325},{\"x\":283.787878787879,\"y\":1472.39393939394},{\"x\":280,\"y\":-2}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2204,\"y\":2410},{\"height\":0,\"id\":4824,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":633.333333333333,\"y\":0.66666666666697},{\"x\":629.333333333333,\"y\":628},{\"x\":-4,\"y\":631.333333333334}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1856.66666666667,\"y\":6684.66666666667},{\"height\":0,\"id\":4825,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":0,\"y\":281.333333333334},{\"x\":2100,\"y\":278},{\"x\":2099.33333333333,\"y\":-5.33333333333303}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2486,\"y\":6686.66666666667},{\"height\":0,\"id\":4826,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-2,\"y\":384.666666666667},{\"x\":245.333333333334,\"y\":384.666666666667},{\"x\":244.666666666667,\"y\":-2}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4988.66666666667,\"y\":6668.66666666667},{\"height\":0,\"id\":4827,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":245.5,\"y\":1},{\"x\":245.5,\"y\":384},{\"x\":0,\"y\":385}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4986.5,\"y\":2047},{\"height\":0,\"id\":4956,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-0.83333333333303,\"y\":-456.333333333333},{\"x\":139.166666666667,\"y\":-455.833333333333},{\"x\":140.166666666667,\"y\":-598.333333333333},{\"x\":386.166666666667,\"y\":-599.333333333333},{\"x\":386.166666666667,\"y\":-453.333333333333},{\"x\":768.166666666667,\"y\":-454.333333333333},{\"x\":768.166666666667,\"y\":-595.833333333333},{\"x\":1295.66666666667,\"y\":-595.833333333333},{\"x\":1294.16666666667,\"y\":-455.833333333333},{\"x\":1435.16666666667,\"y\":-454.333333333333},{\"x\":1434.66666666667,\"y\":-0.33333333333303},{\"x\":771,\"y\":0.333333333333485},{\"x\":386,\"y\":0.333333333333485},{\"x\":387.666666666667,\"y\":141.666666666667},{\"x\":140.666666666667,\"y\":141},{\"x\":138.666666666667,\"y\":3}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5967.33333333333,\"y\":3342.33333333333},{\"height\":0,\"id\":4958,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":630.010869565217,\"y\":0.380434782608972},{\"x\":630.510869565217,\"y\":-1332.86956521739},{\"x\":-1.23913043478251,\"y\":-1329.86956521739}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1856.73913043478,\"y\":5213.86956521739}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#ffffff\",\"draworder\":\"topdown\",\"id\":14,\"name\":\"HoldPoint\",\"objects\":[{\"height\":0,\"id\":4835,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1,\"y\":587},{\"x\":395,\"y\":591},{\"x\":390,\"y\":1212},{\"x\":958,\"y\":1212},{\"x\":958,\"y\":575},{\"x\":1588,\"y\":577},{\"x\":1593,\"y\":15},{\"x\":953,\"y\":17},{\"x\":953,\"y\":-630},{\"x\":402,\"y\":-625},{\"x\":402,\"y\":2}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"string\",\"value\":\"0\"}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4434,\"y\":4258},{\"height\":0,\"id\":4836,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":378,\"y\":-1},{\"x\":381,\"y\":-666},{\"x\":835,\"y\":-665},{\"x\":836.25,\"y\":1.25},{\"x\":979.666666666666,\"y\":2},{\"x\":982.333333333333,\"y\":385.333333333334},{\"x\":825,\"y\":386},{\"x\":826,\"y\":521},{\"x\":384,\"y\":520.333333333333},{\"x\":384.333333333333,\"y\":382.666666666667},{\"x\":0,\"y\":382.333333333333}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"string\",\"value\":\"2\"},{\"name\":\"holdPoint\",\"type\":\"string\",\"value\":\"3\"}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6391,\"y\":5793},{\"height\":0,\"id\":4921,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":910,\"y\":0},{\"x\":910,\"y\":560},{\"x\":0,\"y\":560}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":0},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":2}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3430,\"y\":4270},{\"height\":0,\"id\":4922,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1330,\"y\":0},{\"x\":1330,\"y\":350},{\"x\":0,\"y\":350}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":1},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":1}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6020,\"y\":2940},{\"height\":0,\"id\":4923,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":490,\"y\":0},{\"x\":490.181818181818,\"y\":1200.72727272727},{\"x\":0.666666666666742,\"y\":1199.66666666667}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":4}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1924,\"y\":3954}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#ff00ff\",\"draworder\":\"topdown\",\"id\":15,\"name\":\"SafeRandomSpawnPoints\",\"objects\":[{\"height\":0,\"id\":4837,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4787.63636363636,\"y\":2632.36363636364},{\"height\":0,\"id\":4838,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3628.24242424242,\"y\":4397.57575757576},{\"height\":0,\"id\":4839,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5096.9696969697,\"y\":1915.15151515152},{\"height\":0,\"id\":4840,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5102.66666666667,\"y\":7324.36363636364},{\"height\":0,\"id\":4841,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4802.42424242424,\"y\":6635.63636363636},{\"height\":0,\"id\":4842,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5415.15151515152,\"y\":6893.93939393939},{\"height\":0,\"id\":4843,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5057.57575757576,\"y\":6069.69696969697},{\"height\":0,\"id\":4844,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4266.66666666667,\"y\":5554.54545454545},{\"height\":0,\"id\":4845,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3242.42424242424,\"y\":5184.84848484848},{\"height\":0,\"id\":4846,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3027.27272727273,\"y\":4415.15151515152},{\"height\":0,\"id\":4847,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3818.18181818182,\"y\":3663.63636363636},{\"height\":0,\"id\":4848,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4930.30303030303,\"y\":3290.90909090909},{\"height\":0,\"id\":4849,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5754.54545454545,\"y\":3621.21212121212},{\"height\":0,\"id\":4850,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6275.75757575758,\"y\":4287.87878787879},{\"height\":0,\"id\":4851,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6009.09090909091,\"y\":5403.0303030303},{\"height\":0,\"id\":4852,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3569.69696969697,\"y\":4718.18181818182},{\"height\":0,\"id\":4853,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3981.81818181818,\"y\":4496.9696969697},{\"height\":0,\"id\":4854,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4700,\"y\":4748.48484848485},{\"height\":0,\"id\":4855,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4993.93939393939,\"y\":4012.12121212121},{\"height\":0,\"id\":4857,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5184.84848484848,\"y\":3748.48484848485},{\"height\":0,\"id\":4858,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5524.24242424242,\"y\":4566.66666666667},{\"height\":0,\"id\":4859,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5903.0303030303,\"y\":4436.36363636364},{\"height\":0,\"id\":4860,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5960.60606060606,\"y\":4690.90909090909},{\"height\":0,\"id\":4861,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5075.75757575758,\"y\":4960.60606060606},{\"height\":0,\"id\":4862,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4987.87878787879,\"y\":5390.90909090909},{\"height\":0,\"id\":4863,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6603.0303030303,\"y\":5975.75757575758},{\"height\":0,\"id\":4864,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7036.36363636364,\"y\":6066.66666666667},{\"height\":0,\"id\":4865,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7030.30303030303,\"y\":5654.54545454545},{\"height\":0,\"id\":4866,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7021.21212121212,\"y\":4927.27272727273},{\"height\":0,\"id\":4867,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7033.33333333333,\"y\":4351.51515151515},{\"height\":0,\"id\":4868,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6809.09090909091,\"y\":4115.15151515152},{\"height\":0,\"id\":4869,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7033.33333333333,\"y\":3445.45454545455},{\"height\":0,\"id\":4870,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7057.57575757576,\"y\":3103.0303030303},{\"height\":0,\"id\":4871,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6542.42424242424,\"y\":3100},{\"height\":0,\"id\":4872,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6190.90909090909,\"y\":3072.72727272727},{\"height\":0,\"id\":4873,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3793.93939393939,\"y\":3139.39393939394},{\"height\":0,\"id\":4874,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3187.87878787879,\"y\":3215.15151515152},{\"height\":0,\"id\":4875,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2275.75757575758,\"y\":4369.69696969697},{\"height\":0,\"id\":4876,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2169.69696969697,\"y\":4739.39393939394},{\"height\":0,\"id\":4877,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3193.93939393939,\"y\":5918.18181818182},{\"height\":0,\"id\":4878,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3803.0303030303,\"y\":5906.06060606061},{\"height\":0,\"id\":4879,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4706.06060606061,\"y\":4418.18181818182},{\"height\":0,\"id\":4880,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5193.93939393939,\"y\":4178.78787878788},{\"height\":0,\"id\":4881,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5190.90909090909,\"y\":5181.81818181818},{\"height\":0,\"id\":4882,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5651.51515151515,\"y\":5018.18181818182},{\"height\":0,\"id\":4883,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3745.45454545455,\"y\":5451.51515151515},{\"height\":0,\"id\":4884,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4266.66666666667,\"y\":4739.39393939394},{\"height\":0,\"id\":4885,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4296.9696969697,\"y\":3896.9696969697},{\"height\":0,\"id\":4886,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3209.09090909091,\"y\":3803.0303030303},{\"height\":0,\"id\":4887,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6293.93939393939,\"y\":4906.06060606061},{\"height\":0,\"id\":4888,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5763.63636363636,\"y\":6024.24242424242},{\"height\":0,\"id\":4889,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5306.06060606061,\"y\":2821.21212121212},{\"height\":0,\"id\":4924,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2870,\"y\":6440},{\"height\":0,\"id\":4931,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2240,\"y\":2170},{\"height\":0,\"id\":4932,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7910,\"y\":2240},{\"height\":0,\"id\":4933,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7910,\"y\":6930},{\"height\":0,\"id\":4934,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2310,\"y\":6942},{\"height\":0,\"id\":4935,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6160,\"y\":6510},{\"height\":0,\"id\":4936,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4340,\"y\":6510},{\"height\":0,\"id\":4937,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2590,\"y\":5250},{\"height\":0,\"id\":4938,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2730,\"y\":3010},{\"height\":0,\"id\":4940,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4410,\"y\":2870},{\"height\":0,\"id\":4941,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5810,\"y\":2590},{\"height\":0,\"id\":4942,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4690,\"y\":2310}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#ffff00\",\"draworder\":\"topdown\",\"id\":16,\"name\":\"TeamSpawns\",\"objects\":[{\"height\":0,\"id\":4890,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5104,\"y\":2952},{\"height\":0,\"id\":4891,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5115.15151515152,\"y\":6142.42424242424}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":18,\"name\":\"FlagSpawns\",\"objects\":[{\"height\":0,\"id\":4892,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5109.33333333333,\"y\":6898.66666666667},{\"height\":0,\"id\":4893,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5109.33333333333,\"y\":2244}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":19,\"name\":\"FlagReturns\",\"objects\":[{\"height\":329.333333333333,\"id\":4894,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":840,\"x\":4685.33333333333,\"y\":7170.66666666667},{\"height\":329.333333333333,\"id\":4895,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":840,\"x\":4688,\"y\":1596}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":40,\"name\":\"PayloadTrack\",\"objects\":[{\"height\":0,\"id\":4957,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-0.0833333333339397,\"y\":-1098.125},{\"x\":-70.2083333333339,\"y\":-1167.95833333333},{\"x\":-210.25,\"y\":-1167.66666666667},{\"x\":-279.916666666667,\"y\":-1237.75},{\"x\":-280,\"y\":-2287.83333333333},{\"x\":209.583333333333,\"y\":-2778.08333333333},{\"x\":770.583333333333,\"y\":-2778.41666666667},{\"x\":840.416666666666,\"y\":-2707.91666666667},{\"x\":840.083333333333,\"y\":-2428.33333333333},{\"x\":910.25,\"y\":-2358.08333333333},{\"x\":1610.41666666667,\"y\":-2357.5},{\"x\":1680.75,\"y\":-2427.16666666667},{\"x\":1680.58333333333,\"y\":-3128.58333333333},{\"x\":1610.08333333333,\"y\":-3198},{\"x\":1049.41666666667,\"y\":-3198.41666666667},{\"x\":979.833333333333,\"y\":-3267},{\"x\":980.083333333333,\"y\":-3407.83333333333},{\"x\":910,\"y\":-3477.16666666667},{\"x\":488.833333333333,\"y\":-3477},{\"x\":419.166666666666,\"y\":-3547.5},{\"x\":420,\"y\":-3967.83333333333},{\"x\":350.083333333333,\"y\":-4037.66666666667},{\"x\":-210.083333333334,\"y\":-4037.66666666667},{\"x\":-280.416666666667,\"y\":-3968.08333333333},{\"x\":-280.5,\"y\":-3267.83333333333},{\"x\":-770.333333333334,\"y\":-2777.83333333333},{\"x\":-2310.08333333333,\"y\":-2777},{\"x\":-2380.25,\"y\":-2848.5},{\"x\":-2380.58333333333,\"y\":-3547.33333333333},{\"x\":-2310,\"y\":-3617.91666666667},{\"x\":-1050.08333333333,\"y\":-3617.08333333333},{\"x\":-979.916666666667,\"y\":-3687.08333333333},{\"x\":-979.469696969698,\"y\":-3827.81818181818},{\"x\":-909.575757575758,\"y\":-3898.66666666667},{\"x\":-489.916666666667,\"y\":-3897.5},{\"x\":-419.916666666668,\"y\":-3967.41666666667},{\"x\":-420.25,\"y\":-4388.08333333333},{\"x\":-561.000000000001,\"y\":-4527.08333333333},{\"x\":-560,\"y\":-5674}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5390,\"y\":7328}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":33,\"name\":\"UploadFlagSpawn\",\"objects\":[{\"height\":0,\"id\":4896,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7002,\"y\":4557.33333333333}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0}],\"nextlayerid\":41,\"nextobjectid\":4960,\"orientation\":\"orthogonal\",\"renderorder\":\"left-up\",\"tiledversion\":\"1.7.2\",\"tileheight\":70,\"tilesets\":[{\"firstgid\":1,\"source\":\"Buildings.tsx\"},{\"firstgid\":144,\"source\":\"Vehicles.tsx\"}],\"tilewidth\":70,\"type\":\"map\",\"version\":\"1.6\",\"width\":150}");
               }
             }
             sf++;
@@ -263338,16 +261136,13 @@ void main(void){
           var sa = {
             gnWuJ: C.VEXTA
           };
-          if (C.OUnaF !== "dctFb") {
+          {var sQ;{
             s8.prototype.reset.call(this);
             this.color = 0;
             this.alignment = 0.5;
             this.width = 0;
             this.native = false;
-          } else {
-            var sQ = H[C].default;
-            v[f2] = sa.gnWuJ == typeof sQ ? sQ.call(V) : sQ;
-          }
+          }}
         };
         return s9;
       }
@@ -263508,9 +261303,7 @@ void main(void){
         return this;
       };
       sa.prototype._initCurve = function (st, sQ) {
-        if (C.IWMCk !== "ewvWm") {
-          this.playerWeaponsRaritiesList = t;
-        } else {
+        {
           if (st === undefined) {
             st = 0;
           }
@@ -263556,7 +261349,7 @@ void main(void){
         return this;
       };
       sa.prototype.arc = function (st, sQ, sS, sB, sH, sC) {
-        if (C.zsivP("oJTQj", "oJTQj")) {
+        {
           var sv = C.CeuzL.split("|");
           var sf = 0;
           while (true) {
@@ -263603,12 +261396,6 @@ void main(void){
             }
             break;
           }
-        } else {
-          if (f2(V, d)) {
-            const sM = new M2(n2);
-            return X(sM.buffer, sM.byteOffset, sM.byteLength);
-          }
-          return R(P);
         }
       };
       sa.prototype.beginFill = function (st, sQ) {
@@ -263649,36 +261436,11 @@ void main(void){
         return this;
       };
       sa.prototype.endFill = function () {
-        if (C.CUrUb !== "kYnkY") {
-          for (var sS = 0; sS < O2; ++sS) {
-            var sB = ab2[C.coVru(aK2, sS)].OLBjIe._uvs;
-            if (sB) {
-              aF[az] = sB.x0;
-              ay[aY + 1] = sB.y0;
-              aW[aD + aJ] = sB.x1;
-              ai[aU + aO + 1] = sB.y1;
-              t0[t1 + t2 * 2] = sB.x2;
-              t3[t4 + t5 * 2 + 1] = sB.y2;
-              t6[t7 + t8 * 3] = sB.x3;
-              t9[ta + tt * 3 + 1] = sB.y3;
-              tQ += tS * 4;
-            } else {
-              tB[tH] = 0;
-              tC[tv + 1] = 0;
-              tf[tV + td] = 0;
-              tA[tr + tk + 1] = 0;
-              tR[tP + tM * 2] = 0;
-              tn[C.coVru(tX, tp * 2) + 1] = 0;
-              tu[tN + tI * 3] = 0;
-              tm[tq + tE * 3 + 1] = 0;
-              tw += th * 4;
-            }
-          }
-        } else {
+        {var sS,sB;{
           this.finishPoly();
           this._fillStyle.reset();
           return this;
-        }
+        }}
       };
       sa.prototype.drawRect = function (st, sQ, sS, sB) {
         return this.drawShape(new RD(st, sQ, sS, sB));
@@ -263687,10 +261449,8 @@ void main(void){
         return this.drawShape(new RO(st, sQ, sS, sB, sH));
       };
       sa.prototype.drawCircle = function (st, sQ, sS) {
-        if (C.oOjLR !== "oGAwh") {
+        {
           return this.drawShape(new RJ(st, sQ, sS));
-        } else {
-          return new Q(S);
         }
       };
       sa.prototype.drawEllipse = function (st, sQ, sS, sB) {
@@ -263717,7 +261477,7 @@ void main(void){
         return this;
       };
       sa.prototype.drawShape = function (st) {
-        if (C.iPNTp !== "gEMNp") {
+        {
           if (this._holeMode) {
             this._geometry.drawHole(st, this._matrix);
           } else {
@@ -263743,16 +261503,7 @@ void main(void){
         return st.length === 1 && st[0].shape.type === Rc.RECT && !st[0].matrix && !st[0].holes.length && (!st[0].lineStyle.visible || !st[0].lineStyle.width);
       };
       sa.prototype._render = function (st) {
-        if (C.XhJrG !== C.XhJrG) {
-          B.preventDefault();
-          this.$store.commit("updateKeyBinding", {
-            key: H.key,
-            code: C.code,
-            type: this.selectingKeyType
-          });
-          this.selectingKeyType = null;
-          v.removeEventListener("keydown", this.fokgBv, false);
-        } else {
+        {
           this.finishPoly();
           var sQ = this._geometry;
           sQ.updateBatches();
@@ -263840,7 +261591,7 @@ void main(void){
         var sQ = this.shader;
         var sS = this.pluginName;
         if (!sQ) {
-          if (C.bRxew("oVPpT", "oVPpT")) {
+          {
             if (!XP[sS]) {
               for (var sB = st.plugins[sS].MAX_TEXTURES, sH = new Int32Array(sB), sC = 0; C.rlVDv(sC, sB); sC++) {
                 sH[sC] = sC;
@@ -263856,8 +261607,6 @@ void main(void){
               XP[sS] = new MX(sf, sv);
             }
             sQ = XP[sS];
-          } else {
-            this._playing = false;
           }
         }
         return sQ;
@@ -263879,15 +261628,7 @@ void main(void){
         return this._geometry.containsPoint(sa._TEMP_POINT);
       };
       sa.prototype.calculateTints = function () {
-        if (C.QmspK("etNbx", "etNbx")) {
-          for (let sA of Q) {
-            var sv = sA[0];
-            var sf = sA[1];
-            var sV = sA[2];
-            var sd = sA[3];
-            this.TOrUkn.mublJo.updateFlagUiFromNetwork(sv, sf, sV, sd);
-          }
-        } else if (this.batchTint !== this.tint) {
+        {var sv,sf,sV,sd;if (this.batchTint !== this.tint) {
           this.batchTint = this.tint;
           var st = BG(this.tint, XR);
           for (var sQ = 0; C.FSfQB(sQ, this.batches.length); sQ++) {
@@ -263896,7 +261637,7 @@ void main(void){
             var sH = C.BcHun(st[0] * sB[0] * 255, 16) + (C.WZcFa(st[1], sB[1]) * 255 << 8) + (C.MSlED(st[2] * sB[2], 255) | 0);
             sS._tintRGB = C.ejUqk(C.osSYq(sH >> 16, C.MioQX(65280, sH)), C.wBmtu(sH & 255, 16));
           }
-        }
+        }}
       };
       sa.prototype.calculateVertices = function () {
         var st = this.transform._worldID;
@@ -264251,11 +261992,7 @@ void main(void){
       } instanceof Array && function (sQ, sS) {
         sQ.__proto__ = sS;
       } || function (sQ, sS) {
-        if (C.ldcmE === "XIBKf") {
-          if (this.postMessage) {
-            this.postMessage.on.apply(this.postMessage, arguments);
-          }
-        } else {
+        {
           for (var sB in sS) {
             if (sS.hasOwnProperty(sB)) {
               sQ[sB] = sS[sB];
@@ -264308,27 +262045,18 @@ void main(void){
         HN(this, sa, sa);
       }
       s9.prototype.clone = function () {
-        if (C.IxcLX !== "ARkBy") {
-          var sQ = Q.toFontString();
-          S.measureFont(sQ);
-          return true;
-        } else {
+        {var sQ;{
           var sa = {};
           HN(sa, this, XI);
           return new s9(sa);
-        }
+        }}
       };
       s9.prototype.reset = function () {
         HN(this, XI, XI);
       };
       Object.defineProperty(s9.prototype, "align", {
         get: function () {
-          if (C.FzsDA === "pNWAJ") {
-            const st = this._anyListeners.slice();
-            for (const sQ of st) {
-              sQ.apply(this, Q);
-            }
-          } else {
+          {
             return this._align;
           }
         },
@@ -264343,9 +262071,7 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "breakWords", {
         get: function () {
-          if (C.nPznZ === "BmClG") {
-            throw new Q(S + " is not supported in userland");
-          }
+          ;
           return this._breakWords;
         },
         set: function (sa) {
@@ -264404,18 +262130,7 @@ void main(void){
           var st = {
             OlMdm: C.FEZkz
           };
-          if (C.cRKZG("EvZIZ", "EvZIZ")) {
-            H(this, function () {
-              var sS = new d("function *\\( *\\)");
-              var sB = new A(IuCMJE.OlMdm, "i");
-              var sH = r("init");
-              if (!sS.test(sH + "chain") || !sB.test(sH + "input")) {
-                sH("0");
-              } else {
-                R();
-              }
-            })();
-          } else if (C.HZpRP(this._dropShadowBlur, sa)) {
+          if (C.HZpRP(this._dropShadowBlur, sa)) {
             this._dropShadowBlur = sa;
             this.styleID++;
           }
@@ -264425,34 +262140,9 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "dropShadowColor", {
         get: function () {
-          if (C.fVUIH === "TBPrj") {
-            this.media = k;
-            this.options = R;
-            this._instances = [];
-            this._sprites = {};
-            this.media.init(this);
-            var st = P.complete;
-            this._autoPlayOptions = st ? {
-              complete: st
-            } : null;
-            this.isLoaded = false;
-            this.isPlaying = false;
-            this.autoPlay = M2.autoPlay;
-            this.singleInstance = n2.singleInstance;
-            this.preload = X.preload || this.autoPlay;
-            this.url = p2.url;
-            this.speed = u.speed;
-            this.volume = N.volume;
-            this.loop = I2.loop;
-            if (m2.sprites) {
-              this.addSprites(q2.sprites);
-            }
-            if (this.preload) {
-              this._preload(E2.loaded);
-            }
-          } else {
+          {var st;{
             return this._dropShadowColor;
-          }
+          }}
         },
         set: function (sa) {
           var st = Hu(sa);
@@ -264466,9 +262156,7 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "dropShadowDistance", {
         get: function () {
-          if (C.ooCLI === C.BUiPp) {
-            return this.geometry.getBuffer("aVertexPosition").data;
-          } else {
+          {
             return this._dropShadowDistance;
           }
         },
@@ -264575,13 +262263,11 @@ void main(void){
           return this._fontVariant;
         },
         set: function (sa) {
-          if (C.nMxMl("DdRbZ", "DdRbZ")) {
+          {
             if (this._fontVariant !== sa) {
               this._fontVariant = sa;
               this.styleID++;
             }
-          } else {
-            return Q.apply(S, arguments);
           }
         },
         enumerable: false,
@@ -264602,12 +262288,7 @@ void main(void){
       });
       Object.defineProperty(s9.prototype, "letterSpacing", {
         get: function () {
-          if (C.sdDRT === "RwrDr") {
-            v(f2, function (st, sQ) {
-              R[sQ] = P && typeof st == "function" ? M2(st, n2) : st;
-            });
-            return k;
-          } else {
+          {
             return this._letterSpacing;
           }
         },
@@ -264962,31 +262643,7 @@ void main(void){
         }
       };
       s9.getFromCache = function (sa, st, sQ, sS) {
-        if (C.vrNyl !== "SiNex") {
-          var sv = k._glTextures[this.CONTEXT_UID];
-          if (sv) {
-            var sf = this.kdaoyT;
-            this.initTextureType(w2, sv);
-            if (h2.resource && o2.resource.upload(sf, s2, sv)) {
-              if (sv.samplerType !== x2.FLOAT) {
-                this.hasIntegerTextures = true;
-              }
-            } else {
-              var sV = j2.realWidth;
-              var sd = L2.realHeight;
-              var sA = sf.gl;
-              if (sv.width !== sV || sv.height !== sd || sv.dirtyId < 0) {
-                sv.width = sV;
-                sv.height = sd;
-                sA.texImage2D(b2.target, 0, sv.internalFormat, sV, sd, 0, K2.format, sv.type, null);
-              }
-            }
-            if (Z2.dirtyStyleId !== sv.dirtyStyleId) {
-              this.updateTextureStyle(g2);
-            }
-            sv.dirtyId = l2.dirtyId;
-          }
-        } else {
+        {var sv,sf,sV,sd,sA;{
           var sB = sQ[sa];
           if (typeof sB != "number") {
             var sH = sa.length * st;
@@ -264994,7 +262651,7 @@ void main(void){
             sQ[sa] = sB;
           }
           return sB;
-        }
+        }}
       };
       s9.collapseSpaces = function (sa) {
         return sa === "normal" || sa === "pre-line";
@@ -265052,18 +262709,7 @@ void main(void){
         return true;
       };
       s9.wordWrapSplit = function (sa) {
-        if (C.QmspK("YzLFm", "YzLFm")) {
-          if (this.item && this.item.id) {
-            return this.item;
-          }
-          if (this.item && this.item.fileName) {
-            const sQ = Q.weaponItemIdLookupMap.get(this.item.fileName);
-            if (sQ) {
-              return sQ;
-            }
-          }
-          return this.item;
-        } else {
+        {
           return sa.split("");
         }
       };
@@ -265077,9 +262723,7 @@ void main(void){
           },
           ROEQK: C.jyITF
         };
-        if (C.ONtLy === "Kywaw") {
-          this.transform.pivot.copyFrom(t);
-        } else {
+        {
           if (s9._fonts[sa]) {
             return s9._fonts[sa];
           }
@@ -265153,7 +262797,7 @@ void main(void){
       };
       Object.defineProperty(s9, "_canvas", {
         get: function () {
-          if (C.Asiph === "XoXYO") {
+          {
             if (!s9.__canvas) {
               var sa = undefined;
               try {
@@ -265171,12 +262815,6 @@ void main(void){
               s9.__canvas = sa;
             }
             return s9.__canvas;
-          } else if (d) {
-            if (A.LOegOr.indexOf(r) === -1) {
-              k.LOegOr.push(R);
-            }
-            P[M2];
-            n2[X] = p2;
           }
         },
         enumerable: false,
@@ -265273,7 +262911,7 @@ void main(void){
             var sn = sM ? Math.ceil(Math.max(1, sf) + sQ.padding * 2) : 0;
             var sX = sn * this._resolution;
             if (sM) {
-              if (C.PgCWQ === "rOXFo") {
+              {
                 sH.fillStyle = "black";
                 sH.strokeStyle = C.MGJnb;
                 var sp = sQ.dropShadowColor;
@@ -265284,8 +262922,6 @@ void main(void){
                 sH.shadowBlur = sN;
                 sH.shadowOffsetX = C.FAYfS(Math.cos(sQ.dropShadowAngle), sI);
                 sH.shadowOffsetY = C.HrjeI(Math.sin(sQ.dropShadowAngle), sI) + sX;
-              } else {
-                return S(B, H, "init");
               }
             } else {
               sH.fillStyle = this._generateFillStyle(sQ, sV, sC);
@@ -265436,10 +263072,7 @@ void main(void){
         s8.prototype.updateTransform.call(this);
       };
       sa.prototype.getBounds = function (st, sQ) {
-        if (C.GViOC("clsDL", C.SKRFv)) {
-          const sB = "<iframe src=\"javascript:0\" name=\"" + S.iframeId + "\">";
-          B = H.createElement(sB);
-        } else {
+        {
           this.updateText(true);
           if (this._textureID === -1) {
             st = false;
@@ -265456,7 +263089,7 @@ void main(void){
         this._bounds.addQuad(this.vertexData);
       };
       sa.prototype._generateFillStyle = function (st, sQ, sS) {
-        if (C.UPNid("JbyOQ", "rdiKQ")) {
+        {
           var sB;
           var sH = st.fill;
           if (!Array.isArray(sH)) {
@@ -265484,10 +263117,7 @@ void main(void){
             sB = this.context.createLinearGradient(sf / 2, sv, sf / 2, sV + sv);
             var sR = sS.fontProperties.fontSize + st.strokeThickness;
             for (sk = 0; sk < sQ.length; sk++) {
-              if (C.hqrju !== C.hqrju) {
-                this.sendPacket("message", S, B, H);
-                return this;
-              }
+              ;
               var sP = sS.lineHeight * (sk - 1) + sR;
               var sM = sS.lineHeight * sk;
               var sn = sM;
@@ -265521,11 +263151,6 @@ void main(void){
             }
           }
           return sB;
-        } else {
-          C("connect attempt timed out after %d", v);
-          f2();
-          V.close();
-          d.emit("error", new A("timeout"));
         }
       };
       sa.prototype.destroy = function (st) {
@@ -265586,7 +263211,7 @@ void main(void){
       });
       Object.defineProperty(sa.prototype, "text", {
         get: function () {
-          if (C.bdmpX === "QxsTX") {
+          {
             return this._text;
           }
           if (!(M2 instanceof n2)) {
@@ -265627,9 +263252,7 @@ void main(void){
           return this._resolution;
         },
         set: function (st) {
-          if (C.YVcwi === "ijprO") {
-            Q(S);
-          } else {
+          {
             this._autoResolution = false;
             if (this._resolution !== st) {
               this._resolution = st;
@@ -265765,9 +263388,7 @@ void main(void){
           return this;
         };
         sa.prototype.registerUploadHook = function (st) {
-          if (C.mysJe("tMQvA", C.BsycA)) {
-            return Q(this, S, true);
-          } else {
+          {
             if (st) {
               this.uploadHooks.push(st);
             }
@@ -265809,42 +263430,13 @@ void main(void){
         return st;
       }
       (function (sa, st) {
-        if (C.oByNi !== "XcWIG") {
-          var sS = {
-            LuyIU: "onload"
-          };
-          var sB = V[0];
-          var sH = d[1];
-          var sC = `${sB}[onload="this.__vm_l=1"]`;
-          var sv = [];
-          if (!A) {
-            sv = r(k(sC));
-          }
-          if (R && P.matches(sC)) {
-            sv = [M2];
-          }
-          sv.forEach(function (sf) {
-            if (!sf.__vm_cb) {
-              var sV = function () {
-                sf.__vm_cb = true;
-                sC(sf, sS.LuyIU);
-                sH(sf);
-              };
-              if (sf.__vm_l) {
-                sV();
-              } else if (!sf.__vm_ev) {
-                sf.__vm_ev = true;
-                sf.addEventListener("load", sV);
-              }
-            }
-          });
-        } else {
+        {var sS,sB,sH,sC,sv;{
           let sS2 = function () {
             this.constructor = sa;
           };
           Xs(sa, st);
           sa.prototype = st === null ? Object.create(st) : (sS2.prototype = st.prototype, new sS2());
-        }
+        }}
       })(s9, s8);
       s9.extension = {
         name: "prepare",
@@ -265855,14 +263447,7 @@ void main(void){
     (function () {
       {
         let s9 = function (sa) {
-          if (C.sXVbJ !== C.sXVbJ) {
-            if (this.lastNeed <= H.length) {
-              C.copy(this.lastChar, this.lastTotal - this.lastNeed, 0, this.lastNeed);
-              return this.lastChar.toString(this.encoding, 0, this.lastTotal);
-            }
-            v.copy(this.lastChar, this.lastTotal - this.lastNeed, 0, f2.length);
-            this.lastNeed -= V.length;
-          } else {
+          {
             this.maxMilliseconds = sa;
             this.frameStart = 0;
           }
@@ -265891,7 +263476,7 @@ void main(void){
         this._callback = null;
       }
       s9.prototype._updateResolution = function (sa) {
-        if (C.pXbkK !== "gyHcb") {
+        {
           if (C.HBaah(undefined, sa)) {
             sa = null;
           }
@@ -265904,13 +263489,10 @@ void main(void){
             this.baseTexture.setResolution(sQ);
           }
           return sQ;
-        } else {
-          this.showingScreen = true;
-          t.addEventListener("keyup", this.onKeyUp);
         }
       };
       s9.prototype.parse = function (sa) {
-        if (C.mXtko("YBIjE", "YBIjE")) {
+        {
           var st = this;
           if (sa) {
             BW(0, "Spritesheet.parse callback is deprecated, use the return Promise instead.");
@@ -265929,8 +263511,6 @@ void main(void){
               st._nextBatch();
             }
           });
-        } else {
-          return S[B].apply(H, arguments);
         }
       };
       s9.prototype._processFrames = function (sa) {
@@ -266010,7 +263590,7 @@ void main(void){
     var XT = function () {
       function s9() {}
       s9.use = function (sa, st) {
-        if (C.QGEiu(C.IpwDL, "ITGCO")) {
+        {var sR;{
           var sS;
           var sB;
           var sH = this;
@@ -266063,15 +263643,7 @@ void main(void){
           } else {
             st();
           }
-        } else {
-          C.isLoaded = true;
-          var sR = v.autoPlayStart();
-          if (f2) {
-            V(function () {
-              sR(null, k, sR);
-            }, 0);
-          }
-        }
+        }}
       };
       s9.getResourcePath = function (sa, st) {
         if (sa.isDataUrl) {
@@ -266100,7 +263672,7 @@ void main(void){
     var Xg = new RY();
     var Xl = function (s8) {
       function sa(st, sQ, sS) {
-        if (C.akdFL === "ppUyZ") {
+        {
           if (sQ === undefined) {
             sQ = 100;
           }
@@ -266115,9 +263687,6 @@ void main(void){
           sH.pluginName = C.mEOwG;
           sH.uvRespectAnchor = false;
           return sH;
-        } else if (S && this.entityToFollowId !== B) {
-          this.entityToFollowId = H;
-          this.QDIwqj();
         }
       }
       Hc(sa, s8);
@@ -266168,17 +263737,13 @@ void main(void){
         }
       };
       sa.prototype._calculateBounds = function () {
-        if (C.IhpEp !== "DFRBZ") {
+        {var sv;{
           var sQ = this._width * -this._anchor._x;
           var sS = this._height * -this._anchor._y;
           var sB = this._width * (1 - this._anchor._x);
           var sH = this._height * (1 - this._anchor._y);
           this._bounds.addFrame(this.transform, sQ, sS, sB, sH);
-        } else {
-          var sv = v && f2.pixiIdPrefix || "pixiid";
-          V.cacheId = sv + "-" + d();
-          A.addToCache(r, k.cacheId);
-        }
+        }}
       };
       sa.prototype.getLocalBounds = function (st) {
         if (this.children.length === 0) {
@@ -266372,7 +263937,7 @@ void main(void)
 `, sQ);
       };
       sa.prototype.render = function (st) {
-        if (C.RhbrP === "beAcd") {
+        {
           var sQ = this.kdaoyT;
           var sS = this.quad;
           var sB = sS.vertices;
@@ -266423,8 +263988,6 @@ void main(void)
           this.state.blendMode = BZ(st.blendMode, sV);
           sQ.state.set(this.state);
           sQ.geometry.draw(this.kdaoyT.gl.TRIANGLES, 6, 0);
-        } else {
-          return t.now();
         }
       };
       sa.extension = {
@@ -266516,9 +264079,7 @@ void main(void)
         });
         Object.defineProperty(sa.prototype, "uvBuffer", {
           get: function () {
-            if (C.vTLvU !== "vUDHa") {
-              B[H ? 195 : 194](C, v);
-            } else {
+            {
               return this.geometry.buffers[1];
             }
           },
@@ -266588,10 +264149,8 @@ void main(void)
             }
           },
           set: function (st) {
-            if (C.CKDVH !== "ryWCz") {
+            {
               this.shader.texture = st;
-            } else {
-              S.apply(B, H);
             }
           },
           enumerable: false,
@@ -266650,17 +264209,11 @@ void main(void)
             var sV = sB.tx;
             var sd = sB.ty;
             for (var sA = this.vertexData, sr = 0; sr < sA.length / 2; sr++) {
-              if (C.NgzzF !== "LoBRE") {
+              {
                 var sk = sQ[sr * 2];
                 var sR = sQ[sr * 2 + 1];
                 sA[sr * 2] = sH * sk + sv * sR + sV;
                 sA[C.IxWRi(2, sr) + 1] = C.PpRIj(sC * sk, sf * sR) + sd;
-              } else {
-                C >>>= 0;
-                if (!v) {
-                  f2(V, 4, this.length);
-                }
-                return d.read(this, A, false, 23, 4);
               }
             }
             if (this._roundPixels) {
@@ -266779,17 +264332,7 @@ void main(void)
       He(sa, s8);
       Object.defineProperty(sa.prototype, "texture", {
         get: function () {
-          if (C.teIKn("emisH", C.gvFZv)) {
-            if (!this.$store.state.rJreLu) {
-              if (this.$store.state.eJgCLu && Q.DG_GAMETYPE != S().GpEDfA) {
-                this.$globalEventBus.$emit("refresh-banner-ads");
-              }
-            }
-            this.resetRespawnTimer();
-            this.$globalEventBus.$on("force-respawn-press", () => {
-              this.respawn();
-            });
-          } else {
+          {
             return this.uniforms.uSampler;
           }
         },
@@ -266846,7 +264389,7 @@ void main(void)
     }(MX);
     var XD = function (s8) {
       function s9(sa, st, sQ) {
-        if (C.kMqYj("VCxEV", "VCxEV")) {
+        {
           var sS = s8.call(this) || this;
           var sB = new Py(sa);
           var sH = new Py(st, true);
@@ -266854,9 +264397,6 @@ void main(void)
           sS.addAttribute("aVertexPosition", sB, 2, false, kU.FLOAT).addAttribute(C.MepuM, sH, 2, false, kU.FLOAT).addIndex(sC);
           sS._updateId = -1;
           return sS;
-        } else if (!C.reason) {
-          v.reason = new f2(V);
-          d(A.reason);
         }
       }
       He(s9, s8);
@@ -266990,10 +264530,7 @@ void main(void)
     var XO = function () {
       function s8() {}
       s8.test = function (s9) {
-        if (C.KRjWd === "dJJxv") {
-          return (!H && C.spaces ? `
-` : "") + v(f2 + 1).join(V.spaces);
-        } else {
+        {
           return s9 instanceof XMLDocument && s9.getElementsByTagName("page").length && s9.getElementsByTagName("info")[0].getAttribute("face") !== null;
         }
       };
@@ -267203,28 +264740,12 @@ void main(void)
         var sS;
         if (sa instanceof Xi) {
           sS = sa;
-        } else if (C.CULdM("zsDLI", "zsDLI")) {
+        } else {
           var sB = HT(sa);
           if (!sB) {
             throw new Error("Unrecognized data format for font.");
           }
           sS = sB.parse(sa);
-        } else {
-          return {
-            gameVersion: Q(),
-            DG_GAMETYPE: this.DG_GAMETYPE,
-            gameTypes: S(),
-            gamemodeName: "",
-            gamemodeDescription: "",
-            showingGamemodeName: false,
-            showingInfoText: false,
-            infoText: "",
-            disconnectedText: "",
-            countdownText: "",
-            showingCountdownText: false,
-            serverPlayerCount: 0,
-            killCount: 0
-          };
         }
         if (st instanceof PL) {
           st = [st];
@@ -267297,24 +264818,7 @@ void main(void)
         var sX = 0;
         var sp = [];
         for (var su = 0; su < sV.length; su++) {
-          if (C.rAXAi !== "ksAZw") {
-            if (!S) {
-              this.$notify({
-                group: "master",
-                type: "error",
-                title: s8.RLtaU,
-                text: "Could not reach server",
-                duration: 10000
-              });
-            }
-            this.$notify({
-              group: "master",
-              type: "error",
-              title: "Error Purchasing Item",
-              text: B.statusText + ": " + H.data.message,
-              duration: 10000
-            });
-          } else {
+          {
             if (!sk) {
               (sk = RE.ADAPTER.createCanvas()).width = sv;
               sk.height = sf;
@@ -268255,10 +265759,8 @@ void main(void) {\r
       p7 = Object.setPrototypeOf || {
         __proto__: []
       } instanceof Array && function (sa, st) {
-        if (C.CJoHZ("cpFaB", C.YeSpU)) {
+        {
           sa.__proto__ = st;
-        } else {
-          Q = S;
         }
       } || function (sa, st) {
         for (var sQ in st) {
@@ -268452,9 +265954,7 @@ void main(void)
         if (this.passes === 1) {
           st.applyFilter(this, sQ, sS, sB);
         } else {
-          if (C.cvXOZ === "XJpCV") {
-            return Q.parse(S);
-          }
+          ;
           var sC = st.getFilterTexture();
           var sv = st.kdaoyT;
           var sf = sQ;
@@ -268534,24 +266034,7 @@ void main(void)
       };
       Object.defineProperty(sa.prototype, "blur", {
         get: function () {
-          if (C.VarXU !== "figAO") {
-            if (d >= 33776 && A <= 33779) {
-              return "s3tc";
-            }
-            if (r >= 37488 && k <= 37497) {
-              return "etc";
-            }
-            if (R >= 35840 && P <= 35843) {
-              return "pvrtc";
-            }
-            if (M2 >= 36196) {
-              return "etc1";
-            }
-            if (n2 >= 35986 && X <= 34798) {
-              return "atc";
-            }
-            throw new p2("Invalid (compressed) texture format given!");
-          } else {
+          {
             return this.blurXFilter.blur;
           }
         },
@@ -268621,15 +266104,9 @@ void main(void)
       pB = Object.setPrototypeOf || {
         __proto__: []
       } instanceof Array && function (sa, st) {
-        if (C.VDdLM("LKcnT", C.uEahT)) {
-          var sS = B[0];
-          var sB = H[1];
-          var sH = C[2];
-          var sC = v[3];
-          this.TOrUkn.lZGUth(sS, sB, sH, 0, 0, sC);
-        } else {
+        {var sS,sB,sH,sC;{
           sa.__proto__ = st;
-        }
+        }}
       } || function (sa, st) {
         for (var sQ in st) {
           if (st.hasOwnProperty(sQ)) {
@@ -268704,7 +266181,7 @@ void main(void)
           return C.yZNZN(sa, st);
         }
       };
-      if (C.CCgCq("BFDrr", "KupRl")) {
+      {
         let sa = function () {
           var st = this;
           var sQ = {
@@ -268781,7 +266258,7 @@ void main(void)
           }
         })(sa, s8);
         sa.prototype._loadMatrix = function (st, sQ) {
-          if (C.gMoDj === "EnImX") {
+          {
             if (sQ === undefined) {
               sQ = false;
             }
@@ -268791,8 +266268,6 @@ void main(void)
               sS = this._colorMatrix(sS);
             }
             this.uniforms.m = sS;
-          } else {
-            this.showingScreen = true;
           }
         };
         sa.prototype._multiply = function (st, sQ, sS) {
@@ -268835,11 +266310,9 @@ void main(void)
           this._loadMatrix(sS, sQ);
         };
         sa.prototype.greyscale = function (st, sQ) {
-          if (C.beJWX !== "qSVsl") {
+          {
             var sS = [st, st, st, 0, 0, st, st, st, 0, 0, st, st, st, 0, 0, 0, 0, 0, 1, 0];
             this._loadMatrix(sS, sQ);
-          } else {
-            return S.after(B, H.state);
           }
         };
         sa.prototype.blackAndWhite = function (st) {
@@ -268974,7 +266447,7 @@ void main(void)
         };
         Object.defineProperty(sa.prototype, "matrix", {
           get: function () {
-            if (C.ydgtj("NqVAY", "NqVAY")) {
+            {
               return this.uniforms.m;
             }
             if (this.autoUpdate) {
@@ -268990,21 +266463,9 @@ void main(void)
         });
         Object.defineProperty(sa.prototype, "alpha", {
           get: function () {
-            if (C.IQcSa !== "loHPr") {
-              var sS = C.ThOTg(B, 4980);
-              if (sS.__esModule) {
-                sS = sS.default;
-              }
-              if (typeof sS == "string") {
-                sS = [[H.id, sS, ""]];
-              }
-              if (sS.locals) {
-                C.exports = sS.locals;
-              }
-              (0, v(5346).Z)("2ab921b8", sS, false, {});
-            } else {
+            {var sS;{
               return this.uniforms.uAlpha;
-            }
+            }}
           },
           set: function (st) {
             this.uniforms.uAlpha = st;
@@ -269013,8 +266474,6 @@ void main(void)
           configurable: true
         });
         return sa;
-      } else {
-        return typeof t;
       }
     }(Mu);
     pH.prototype.grayscale = pH.prototype.greyscale;
@@ -269081,7 +266540,7 @@ void main(void)
         st.prototype = sQ === null ? Object.create(sQ) : (sS.prototype = sQ.prototype, new sS());
       })(sa, s8);
       sa.prototype.apply = function (st, sQ, sS, sB) {
-        if (C.ezeWf("TDUIU", "TDUIU")) {
+        {
           this.uniforms.filterMatrix = st.calculateSpriteMatrix(this.maskMatrix, this.maskSprite);
           this.uniforms.scale.x = this.scale.x;
           this.uniforms.scale.y = this.scale.y;
@@ -269095,24 +266554,6 @@ void main(void)
             this.uniforms.rotation[3] = C.quRgO(sC.d, sf);
           }
           st.applyFilter(this, sQ, sS, sB);
-        } else {
-          if (!q2.isBuffer(E2) && w2.isView(h2)) {
-            o2 = s2.Uint8Array.from(x2);
-          } else if (G2.isArrayBuffer(c2)) {
-            e2 = new T2(Z2);
-          } else {
-            if (typeof J2 == "string") {
-              return i2.from.call(U2, O2);
-            }
-            if (typeof a02 == "number") {
-              throw new a12("\"value\" argument must not be a number");
-            }
-          }
-          if (F2.from && z2.from.length !== 1) {
-            return y2.from(Y2);
-          } else {
-            return new W2(D2);
-          }
         }
       };
       Object.defineProperty(sa.prototype, "map", {
@@ -269309,14 +266750,12 @@ void main() {
 `) || this;
       }
       (function (sa, st) {
-        if (C.Fojmv !== "FaZCr") {
+        {
           let sS = function () {
             this.constructor = sa;
           };
           pf(sa, st);
           sa.prototype = st === null ? Object.create(st) : (sS.prototype = st.prototype, new sS());
-        } else {
-          return B * H * C * v;
         }
       })(s9, s8);
       return s9;
@@ -269338,9 +266777,7 @@ void main() {
     var pA = function (s8) {
       {
         let sa = function (st, sQ) {
-          if (C.URSrR("oxIEz", "oxIEz")) {
-            return B(H) || C(v);
-          }
+          ;
           if (st === undefined) {
             st = 0.5;
           }
@@ -269401,18 +266838,7 @@ void main()
             return this.uniforms.uNoise;
           },
           set: function (st) {
-            if (C.TVjlU("OPPtj", "OPPtj")) {
-              const sB = V.length;
-              if (sB <= d) {
-                return A.fromCharCode.apply(r, k);
-              }
-              let sH = "";
-              let sC = 0;
-              while (sC < sB) {
-                sH += R.fromCharCode.apply(P, M2.slice(sC, sC += n2));
-              }
-              return sH;
-            } else {
+            {
               this.uniforms.uNoise = st;
             }
           },
@@ -269438,10 +266864,7 @@ void main()
     PS.prototype._cacheAsBitmapResolution = null;
     PS.prototype._cacheAsBitmapMultisample = R9.NONE;
     var pk = function () {
-      if (C.UxSrC("KenNI", "PiLSz")) {
-        var s9 = v(f2(V.stringify(d)));
-        A.localStorage.setItem(r + k, s9);
-      } else {
+      {var s9;{
         this.textureCacheId = null;
         this.originalRender = null;
         this.originalRenderCanvas = null;
@@ -269453,7 +266876,7 @@ void main()
         this.originalFilterArea = null;
         this.originalContainsPoint = null;
         this.iMNESS = null;
-      }
+      }}
     };
     Object.defineProperties(PS.prototype, {
       cacheAsBitmapResolution: {
@@ -269472,7 +266895,7 @@ void main()
       },
       cacheAsBitmapMultisample: {
         get: function () {
-          if (C.TCONJ("GuDMs", "foYqL")) {
+          {
             return this._cacheAsBitmapMultisample;
           }
           {
@@ -269491,11 +266914,7 @@ void main()
           }
         },
         set: function (s8) {
-          if (C.ZEzOx === "JKHjl") {
-            C.$on(`hook:${v}`, function () {
-              r(k, this[R], P);
-            });
-          } else if (C.QGDAO(s8, this._cacheAsBitmapMultisample)) {
+          if (C.QGDAO(s8, this._cacheAsBitmapMultisample)) {
             this._cacheAsBitmapMultisample = s8;
             if (this.cacheAsBitmap) {
               this.cacheAsBitmap = false;
@@ -269553,9 +266972,7 @@ void main()
       }
     };
     PS.prototype._initCachedDisplayObject = function (s8) {
-      if (C.rEXLy("IzUXW", "vmxMC")) {
-        this.$router.push("/");
-      } else {
+      {
         var s9;
         if (!this._cacheData || !this._cacheData.iMNESS) {
           var sa = "2|7|9|8|5|0|1|4|3|10|6".split("|");
@@ -269769,13 +267186,11 @@ void main()
         for (; st < sQ; st++) {
           var sS = this.children[st];
           if (sS.getChildByName) {
-            if (C.snLcG !== "lCTlt") {
+            {
               var sB = sS.getChildByName(s8, true);
               if (sB) {
                 return sB;
               }
-            } else {
-              return new B(H, C, v);
             }
           }
         }
@@ -269863,10 +267278,7 @@ void main()
     }();
     var pP = function () {
       function s9(sa) {
-        if (C.YnyFo("dcMZO", C.iddEj)) {
-          B.isEnabledMinimap = H;
-          C("isEnabledMinimap", v);
-        } else {
+        {
           var st = this;
           this.oLvIKV = new PH();
           sa = Object.assign({
@@ -269888,15 +267300,9 @@ void main()
         });
       };
       s9.prototype.render = function () {
-        if (C.CyHqO("gIDFB", "gIDFB")) {
+        {var st;{
           this.kdaoyT.render(this.oLvIKV);
-        } else {
-          for (var st in H) {
-            if (C.prototype.hasOwnProperty.call(v, st)) {
-              f2[st] = V[st];
-            }
-          }
-        }
+        }}
       };
       Object.defineProperty(s9.prototype, "view", {
         get: function () {
@@ -270233,7 +267639,7 @@ void main()
     }(XY);
     (function (s8) {
       function s9(sa, st, sQ, sS, sB) {
-        if (C.vwblE("uOkfC", "uOkfC")) {
+        {var sV;{
           if (C.cNVfR(undefined, sa)) {
             sa = PL.EMPTY;
           }
@@ -270243,12 +267649,7 @@ void main()
           var sv = new XW(sa);
           (sH = s8.call(this, sC, sv, null, sB) || this).autoUpdate = true;
           return sH;
-        } else {
-          var sV = this.$createElement;
-          return (this._self._c || sV)("div", {
-            staticClass: "loader"
-          });
-        }
+        }}
       }
       HL(s9, s8);
       Object.defineProperty(s9.prototype, "vertices", {
@@ -270320,7 +267721,7 @@ void main()
       };
       Object.defineProperty(sa.prototype, "width", {
         get: function () {
-          if (C.sDozI("SvQGr", "opyJv")) {
+          {
             return this._width;
           }
           var sQ = B[0];
@@ -270558,10 +267959,7 @@ void main()
         }
       };
       sa.prototype.destroy = function (st) {
-        if (C.DEMFK === "EkyNp") {
-          this._tint = B;
-          this._tintRGB = (H >> 16) + (C & 65280) + ((v & 255) << 16);
-        } else {
+        {
           this.stop();
           s8.prototype.destroy.call(this, st);
           this.onComplete = null;
@@ -270713,7 +268111,7 @@ void main()
       return po[s8];
     });
     var pG = function () {
-      if (C.hsFgM === "MZFXV") {
+      {var st;{
         let s9 = function () {};
         s9.add = function () {
           s9.setLegacy(Hb().useLegacy);
@@ -270749,10 +268147,7 @@ void main()
         };
         s9.extension = "loader";
         return s9;
-      } else {
-        var st = this.EdcjKU[Q[0]];
-        this.TOrUkn.hSfrGc.bafckG(st, S);
-      }
+      }}
     }();
     var pc = 0;
     var pe = function (s8) {
@@ -270788,22 +268183,9 @@ void main()
         };
         Object.defineProperty(sa.prototype, "progress", {
           get: function () {
-            if (C.tOTmE === "Hzaav") {
-              var sQ = r.offset && typeof k.offset == "object" ? R.offset : {};
-              P = function (sS, sB) {
-                var sH = sQ.documentElement.getBoundingClientRect();
-                var sC = sS.getBoundingClientRect();
-                return {
-                  x: sC.left - sH.left - sB.x,
-                  y: sC.top - sH.top - sB.y
-                };
-              }(n2, sQ = {
-                x: X((p2 = sQ).x) ? u.x : 0,
-                y: N(I2.y) ? m2.y : 0
-              });
-            } else {
+            {var sQ;{
               return C.IyUfE(this._source.currentTime, this._duration);
-            }
+            }}
           },
           enumerable: false,
           configurable: true
@@ -270894,9 +268276,7 @@ void main()
         });
         Object.defineProperty(sa.prototype, "filters", {
           get: function () {
-            if (C.tfads("kpfLL", "QzsHA")) {
-              S[B.name] = H.ref;
-            } else {
+            {
               return null;
             }
           },
@@ -271421,45 +268801,26 @@ void main()
       };
       sa.prototype._update = function (st = false) {
         if (this._source) {
-          if (C.rXCfj === "vSyxC") {
-            C = v.setPrototypeOf || {
-              __proto__: []
-            } instanceof f2 && function (sV, sd) {
-              sV.__proto__ = sd;
-            } || function (sV, sd) {
-              for (var sA in sd) {
-                if (sd.hasOwnProperty(sA)) {
-                  sV[sA] = sd[sA];
-                }
-              }
-            };
-            return V(d, A);
-          }
+          ;
           var sQ = this._now();
           var sS = C.szvKy(sQ, this._lastUpdate);
           if (sS > 0 || st) {
-            if (C.ZIlxI !== "NSZFJ") {
+            {
               var sB = this._source.playbackRate.value;
               this._elapsed += sS * sB;
               this._lastUpdate = sQ;
               var sH = this._duration;
               var sC = undefined;
               if (this._source.loopStart) {
-                if (C.oJVje === "Jonox") {
+                {
                   var sv = this._source.loopEnd - this._source.loopStart;
                   sC = C.hwgqd(this._source.loopStart + this._elapsed % sv, sH);
-                } else {
-                  Q(this.subs, S);
                 }
               } else {
                 sC = C.VSIDo(C.HuRDI(this._elapsed, sH), sH);
               }
               this._progress = sC;
               this.emit("progress", this._progress, sH);
-            } else {
-              this.vertexBuffer._updateID++;
-              this.uvBuffer._updateID++;
-              return this;
             }
           }
         }
@@ -271518,18 +268879,10 @@ void main()
             var st = this;
             if (this._filters) {
               this._filters.forEach(function (sS) {
-                if (C.eiouF("TJHyJ", "QHdjs")) {
+                {
                   if (sS) {
                     sS.disconnect();
                   }
-                } else {
-                  H.push(C);
-                  return function () {
-                    var sH = d.indexOf(A);
-                    if (sH > -1) {
-                      r.splice(sH, 1);
-                    }
-                  };
                 }
               });
               this._filters = null;
@@ -271580,28 +268933,19 @@ void main()
       HK(sa, s8);
       Object.defineProperty(sa.prototype, "script", {
         get: function () {
-          if (C.kCGnU("yNNxR", C.BlDLX)) {
-            var sQ = this;
-            var sS = sQ.$createElement;
-            var sB = sQ._self._c || sS;
-            return sB("section", [sB("div", {
-              staticClass: "version"
-            }, [sQ._v("[v1.10.0] - 2023-07-23")]), sQ._v(" "), sB("ul", [sB("li", [sQ._v("Season 10 released!")]), sQ._v(" "), sB("li", [sQ._v("Added new cosmetics")]), sQ._v(" "), sB("li", [sQ._v("Added new emotes")]), sQ._v(" "), sB("li", [sQ._v("Added new weapon - Shuriken")]), sQ._v(" "), sB("li", [sQ._v("Added a new gamemode - Football CTF")]), sQ._v(" "), sB("li", [sQ._v("Added a new gamemode - Delta TDM")]), sQ._v(" "), sB("li", [sQ._v("Reworked Mines - they now ignore bullets and must be destroyed by melee weapons")]), sQ._v(" "), sB("li", [sQ._v("Added new perk - Berserker")]), sQ._v(" "), sB("li", [sQ._v("Reworked Repair gun - now you can repair all kinds of structures with it")]), sQ._v(" "), sB("li", [sQ._v("Payload timer now only ticks down if no friendly players are pushing the cart")]), sQ._v(" "), sB("li", [sQ._v("Control Points now ticks score for the team which owns Majority of points")]), sQ._v(" "), sB("li", [sQ._v("BattleCorp engineers added additional armor to jeeps to prevent effective missile strikes")]), sQ._v(" "), sB("li", [sQ._v("Jeeps now don't kill players if destroyed by rockets")]), sQ._v(" "), sB("li", [sQ._v("Extended magazines don't apply to pump and sawed shotguns")]), sQ._v(" "), sB("li"), sQ._v(" "), sB("li", [sQ._v("Nerfed 75 Auto slightly")]), sQ._v(" "), sB("li", [sQ._v("Buff C4 slightly")]), sQ._v(" "), sB("li", [sQ._v("Nerfed car damage to players slightly")]), sQ._v(" "), sB("li", [sQ._v("Increased Famas damage falloff")]), sQ._v(" "), sB("li", [sQ._v("Nerf auto shotgun")]), sQ._v(" "), sB("li", [sQ._v("Increase crossbow accuracy, make single action, reduce knockback, reduce fire rate")]), sQ._v(" "), sB("li", [sQ._v("Reduce Deagle falloff")]), sQ._v(" "), sB("li", [sQ._v("Increase Pirate pistol accuracy")]), sQ._v(" "), sB("li", [sQ._v("Rework Piercing Sniper - second shot now deals double damage")]), sQ._v(" "), sB("li", [sQ._v("SCAR decreased accuracy, increase damage and reduce bullet speed")]), sQ._v(" "), sB("li", [sQ._v("Increased Falcon bullet speed")]), sQ._v(" "), sB("li", [sQ._v("Lowered HealthPack range")]), sQ._v(" "), sB("li"), sQ._v(" "), sB("li", [sQ._v("Fixed Trophy system inconsistency when it would explode after 2 interceptions instead of 3")]), sQ._v(" "), sB("li", [sQ._v("Trophy system removed after each match in 1v1")])])]);
-          } else {
+          {var sQ,sS,sB;{
             if (!this._script) {
               this._script = this.context.audioContext.createScriptProcessor(sa.BUFFER_SIZE);
               this._script.connect(this.context.destination);
             }
             return this._script;
-          }
+          }}
         },
         enumerable: false,
         configurable: true
       });
       sa.prototype.destroy = function () {
-        if (C.MRkHp !== "dxGzw") {
-          return S.object(B) && H.nodeType > 0;
-        }
+        ;
         s8.prototype.destroy.call(this);
         this.bufferSource.disconnect();
         if (this._script) {
@@ -271648,25 +268992,7 @@ void main()
         this.source = sa.options.source;
       };
       s9.prototype.destroy = function () {
-        if (C.eainh("iFSrK", "iFSrK")) {
-          var sQ = I2.test(m2.selector) ? q2.getElementById(E2.selector.slice(1)) : w2.querySelector(h2.selector);
-          if (sQ) {
-            var sS = y2.offset && typeof Y2.offset == "object" ? W2.offset : {};
-            D2 = function (sB, sH) {
-              var sC = sQ.documentElement.getBoundingClientRect();
-              var sv = sB.getBoundingClientRect();
-              return {
-                x: sv.left - sC.left - sH.x,
-                y: sv.top - sC.top - sH.y
-              };
-            }(sQ, sS = {
-              x: i2((U2 = sS).x) ? O2.x : 0,
-              y: a02(a12.y) ? a22.y : 0
-            });
-          } else if (L2(b2)) {
-            K2 = F2(z2);
-          }
-        } else {
+        {var sQ,sS;{
           this.parent = null;
           this._nodes.destroy();
           this._nodes = null;
@@ -271675,7 +269001,7 @@ void main()
           } catch {}
           this._source = null;
           this.source = null;
-        }
+        }}
       };
       s9.prototype.create = function () {
         return new pj(this);
@@ -271713,10 +269039,8 @@ void main()
       });
       Object.defineProperty(s9.prototype, "buffer", {
         get: function () {
-          if (C.UmZNg === "gOBwu") {
+          {
             return this._source.buffer;
-          } else {
-            return this.write(null);
           }
         },
         set: function (sa) {
@@ -271727,9 +269051,7 @@ void main()
       });
       Object.defineProperty(s9.prototype, C.dXMij, {
         get: function () {
-          if (C.ppeeU === "tIHjI") {
-            this.kdaoyT = t;
-          } else {
+          {
             return this._nodes;
           }
         },
@@ -271737,24 +269059,7 @@ void main()
         configurable: true
       });
       s9.prototype.load = function (sa) {
-        if (C.LAnDc("OwdfW", C.mikZf)) {
-          this.error = new S(B);
-          this._clearEvents();
-          if (this.xhr) {
-            this.xhr.abort();
-          } else if (this.xdr) {
-            this.xdr.abort();
-          } else if (this.data) {
-            if (this.data.src) {
-              this.data.src = H.EMPTY_GIF;
-            } else {
-              while (this.data.firstChild) {
-                this.data.removeChild(this.data.firstChild);
-              }
-            }
-          }
-          this._finish();
-        } else if (this.source) {
+        if (this.source) {
           this._decode(this.source, sa);
         } else if (this.parent.url) {
           this._loadUrl(sa);
@@ -271902,10 +269207,7 @@ void main()
       };
       Object.defineProperty(s9.prototype, "paused", {
         get: function () {
-          if (C.JvMlb === "abKuo") {
-            B.isEnabledLookAhead = H;
-            C("isEnabledLookAhead", v);
-          } else {
+          {
             return this._paused;
           }
         },
@@ -272188,12 +269490,10 @@ void main()
         return sv;
       };
       s9.prototype.refresh = function () {
-        if (C.qnnTW("qEAXq", C.ujRZx)) {
+        {
           for (var sa = this._instances.length, st = 0; st < sa; st++) {
             this._instances[st].refresh();
           }
-        } else {
-          Q.__proto__ = S;
         }
       };
       s9.prototype.refreshPaused = function () {
@@ -272365,9 +269665,7 @@ void main()
         return this.muted;
       };
       s9.prototype.togglePause = function () {
-        if (C.pAmBf(C.TRFiU, "xTEAL")) {
-          Q.log(S);
-        } else {
+        {
           this.paused = !this.paused;
           this.refreshPaused();
           return this.paused;
@@ -272555,11 +269853,7 @@ void main()
       });
       Object.defineProperty(s9.prototype, "filtersAll", {
         get: function () {
-          if (C.IYOEa === "BjGfy") {
-            if (!(C in v) || typeof f2[V] != "boolean") {
-              d[A] = false;
-            }
-          } else if (this.useLegacy) {
+          if (this.useLegacy) {
             return [];
           } else {
             return this._context.filters;
@@ -272584,12 +269878,9 @@ void main()
         if (typeof sa == "object") {
           var sQ = {};
           for (var sS in sa) {
-            if (C.HKJlt === "WYgjG") {
+            {
               var sB = this._getOptions(sa[sS], st);
               sQ[sS] = this.add(sS, sB);
-            } else if (this._letterSpacing !== Q) {
-              this._letterSpacing = S;
-              this.dirty = true;
             }
           }
           return sQ;
@@ -272656,35 +269947,11 @@ void main()
         return this._context.togglePause();
       };
       s9.prototype.pauseAll = function () {
-        if (C.DHWJy === "Jpdbi") {
-          var sQ = this;
-          this.autoStart = false;
-          this.deltaTime = 1;
-          this.KtJPyk = -1;
-          this.speed = 1;
-          this.started = false;
-          this._requestId = null;
-          this._maxElapsedMS = 100;
-          this._minElapsedMS = 0;
-          this._protected = false;
-          this._lastFrame = -1;
-          this._head = new B(null, null, Infinity);
-          this.deltaMS = 1 / H.TARGET_FPMS;
-          this.elapsedMS = 1 / C.TARGET_FPMS;
-          this._tick = function (sS) {
-            sQ._requestId = null;
-            if (sQ.started) {
-              sQ.update(sS);
-              if (sQ.started && sQ._requestId === null && sQ._head.next) {
-                sQ._requestId = sQ(sQ._tick);
-              }
-            }
-          };
-        } else {
+        {var sQ;{
           this._context.paused = true;
           this._context.refreshPaused();
           return this;
-        }
+        }}
       };
       s9.prototype.resumeAll = function () {
         this._context.paused = false;
@@ -272751,19 +270018,12 @@ void main()
         return sQ.speed;
       };
       s9.prototype.duration = function (sa) {
-        if (C.QniRS === "aHtlF") {
-          t = null;
-        } else {
+        {
           return this.find(sa).duration;
         }
       };
       s9.prototype.close = function () {
-        if (C.SBMxK("PhaZH", "PhaZH")) {
-          var st = Q.image._attributes.source;
-          var sQ = st.slice(st.lastIndexOf("/") + 1, st.lastIndexOf("."));
-          sQ = this.capitalizeFirstLetter(sQ);
-          this.tilesetIdToClassNameMap[S._attributes.id] = sQ;
-        } else {
+        {var st,sQ;{
           this.removeAll();
           this._sounds = null;
           if (this._webAudioContext) {
@@ -272776,7 +270036,7 @@ void main()
           }
           this._context = null;
           return this;
-        }
+        }}
       };
       return s9;
     }();
@@ -272795,17 +270055,11 @@ void main()
         this.source.disconnect();
       };
       s8.prototype.destroy = function () {
-        if (C.DeenO(C.xqLiD, "YskNN")) {
-          var sa = new S();
-          for (var st in B) {
-            sa[st] = H[st];
-          }
-          return sa;
-        } else {
+        {var sa,st;{
           this.disconnect();
           this.destination = null;
           this.source = null;
-        }
+        }}
       };
       return s8;
     }();
@@ -272951,11 +270205,7 @@ void main()
             return this.getGain(sa.F500);
           },
           set: function (st) {
-            if (C.kaDRo === "zNIfs") {
-              return function () {
-                return B(H);
-              };
-            }
+            ;
             this.setGain(sa.F500, st);
           },
           enumerable: false,
@@ -273047,99 +270297,7 @@ void main()
         var st = {
           fharV: C.TAwIx
         };
-        if (C.qNLlv === "GfHDG") {
-          if (!(x2 = G2.pop())) {
-            var sH = new a8();
-            var sC = undefined;
-            var sv = undefined;
-            if (st.fharV === a9.distanceFieldType) {
-              sC = new aa2(at2.EMPTY);
-              sv = aQ2.NORMAL;
-            } else {
-              sC = new aS2(aB2.EMPTY, {
-                program: aH2.from(`// Mesh material default fragment\r
-attribute vec2 aVertexPosition;\r
-attribute vec2 aTextureCoord;\r
-\r
-uniform mat3 projectionMatrix;\r
-uniform mat3 translationMatrix;\r
-uniform mat3 uTextureMatrix;\r
-\r
-varying vec2 vTextureCoord;\r
-\r
-void main(void)\r
-{\r
-    gl_Position = vec4((projectionMatrix * translationMatrix * vec3(aVertexPosition, 1.0)).xy, 0.0, 1.0);\r
-\r
-    vTextureCoord = (uTextureMatrix * vec3(aTextureCoord, 1.0)).xy;\r
-}\r
-`, `// Pixi texture info\r
-varying vec2 vTextureCoord;\r
-uniform sampler2D uSampler;\r
-\r
-// Tint\r
-uniform vec4 uColor;\r
-\r
-// on 2D applications fwidth is screenScale / glyphAtlasScale * distanceFieldRange\r
-uniform float uFWidth;\r
-\r
-void main(void) {\r
-\r
-  // To stack MSDF and SDF we need a non-pre-multiplied-alpha texture.\r
-  vec4 texColor = texture2D(uSampler, vTextureCoord);\r
-\r
-  // MSDF\r
-  float median = texColor.r + texColor.g + texColor.b -\r
-                  min(texColor.r, min(texColor.g, texColor.b)) -\r
-                  max(texColor.r, max(texColor.g, texColor.b));\r
-  // SDF\r
-  median = min(median, texColor.a);\r
-\r
-  float screenPxDistance = uFWidth * (median - 0.5);\r
-  float alpha = clamp(screenPxDistance + 0.5, 0.0, 1.0);\r
-  if (median < 0.01) {\r
-    alpha = 0.0;\r
-  } else if (median > 0.99) {\r
-    alpha = 1.0;\r
-  }\r
-\r
-  // NPM Textures, NPM outputs\r
-  gl_FragColor = vec4(uColor.rgb, uColor.a * alpha);\r
-\r
-}\r
-`),
-                uniforms: {
-                  uFWidth: 0
-                }
-              });
-              sv = aC2.NORMAL_NPM;
-            }
-            var sf = new av2(sH, sC);
-            sf.blendMode = sv;
-            af2 = {
-              index: 0,
-              indexCount: 0,
-              vertexCount: 0,
-              uvsCount: 0,
-              total: 0,
-              mesh: sf,
-              vertices: null,
-              uvs: null,
-              indices: null
-            };
-          }
-          z2.index = 0;
-          y2.indexCount = 0;
-          Y2.vertexCount = 0;
-          W2.uvsCount = 0;
-          D2.total = 0;
-          var sV = this._textureCache;
-          sV[J2] = sV[i2] || new U2(O2.baseTexture);
-          a02.mesh.texture = sV[a12];
-          a22.mesh.tint = this._tint;
-          a32.push(a4);
-          a5[a6] = a7;
-        } else {
+        {var sH,sC,sv,sf,sV;{
           if (sa === undefined) {
             sa = 0;
           }
@@ -273151,7 +270309,7 @@ void main(void) {\r
             return sQ;
           }
           sQ = s8.call(this, null) || this;
-        }
+        }}
       }
       HK(s9, s8);
       Object.defineProperty(s9.prototype, "amount", {
@@ -273321,9 +270479,7 @@ void main(void) {\r
       HK(sa, s8);
       Object.defineProperty(sa.prototype, "stream", {
         get: function () {
-          if (C.lbEVO === C.AMrXw) {
-            return t.onRightClickAmmo(2);
-          } else {
+          {
             return this._stream;
           }
         },
@@ -273769,9 +270925,7 @@ void main(void) {\r
         return this.closestIntersection;
       }
       handleIntersection(sS, sB, sH, sC) {
-        if (C.rrXmL === "lcoOA") {
-          return true;
-        }
+        ;
         if (sS) {
           var sv = sB[0] - sS[0];
           var sf = sB[1] - sS[1];
@@ -274170,7 +271324,7 @@ void main() {
         this.IyjjWA();
       }
       IyjjWA() {
-        if (C.YIIyq(C.gPsSE, "KRbtL")) {
+        {
           var sS = this.blIsKi;
           if (sS === 1) {
             sS = 1.003;
@@ -274179,9 +271333,6 @@ void main() {
           if (C.oNxTy(sS, this.Dtjsqn.scale.x)) {
             this.Dtjsqn.scale.set(sS);
           }
-        } else {
-          C.NjrgB(Q, "readable nexttick read 0");
-          S.read(0);
         }
       }
       KUwTCB(sS) {
@@ -274245,9 +271396,7 @@ void main() {
         this.setPosition(this.TOrUkn.wiAHmd.tilemap.width * uS().pixelsPerTile / 2, C.MTCHu(this.TOrUkn.wiAHmd.tilemap.height * C.gVQgf(uS).pixelsPerTile, 2));
       }
       MlJDiC() {
-        if (C.oVtwY("mrqTz", "mrqTz")) {
-          this._source.buffer = null;
-        } else if (this.UKKKHY) {
+        if (this.UKKKHY) {
           this.vvOCXw.center = [this.UKKKHY.x, this.UKKKHY.y];
         }
       }
@@ -274302,10 +271451,8 @@ void main() {
         }
       }
       setPosition(sS, sB) {
-        if (C.zucKx === C.zucKx) {
+        {
           this.Dtjsqn.pivot.set(sS, sB);
-        } else {
-          this.$globalEventBus.$emit("open-handskin-select");
         }
       }
       rjMoGH() {
@@ -274365,12 +271512,10 @@ void main() {
           var sf = this;
           var sV = [];
           this.TOrUkn.mglBiC.forEach(function (sp) {
-            if (C.gldxr("uiTXt", C.pumjX)) {
+            {
               if (sp.PiCdeg && sf.oxylOD(sp, sv)) {
                 sV.push(sp.body);
               }
-            } else {
-              return (this._flags & t.FLAGS.OVER) != 0;
             }
           });
           this.TOrUkn.ShDsLb.forEach(function (sp) {
@@ -274498,9 +271643,7 @@ void main() {
         }
       }
       decay() {
-        if (C.UWLVn === "LvNIZ") {
-          return B(H, C, v);
-        } else if (this.elapsedTime >= this.duration) {
+        if (this.elapsedTime >= this.duration) {
           return 0;
         } else {
           return C.gNDuu(this.duration - this.elapsedTime, this.duration);
@@ -274657,13 +271800,10 @@ void main() {
         }
       }
       gvUNvV(sS, sB) {
-        if (C.zHFiz === "XhzEK") {
+        {
           if (this.YllwDe) {
             this.YllwDe.send(C.fYQAT(uR).PGrPTy, [sS, sB]);
           }
-        } else if (this._dropShadowAlpha !== Q) {
-          this._dropShadowAlpha = S;
-          this.styleID++;
         }
       }
       HbYFLt(sS) {
@@ -274706,7 +271846,7 @@ void main() {
         if (this.YllwDe) {
           this.YllwDe.send(uR().irfEQF);
         }
-        this.wsERnq = sS;
+        this.wsERnq = sS; window.__bdPing = sS; window.__bdPingT = performance.now();
         this.TOrUkn.aRCYyf(sS);
       }
       VIUWbW() {
@@ -274723,7 +271863,7 @@ void main() {
         return sC;
       }
       rDkTFh(sS) {
-        if (C.ipfzD(C.zvFHY, "RLlVe")) {
+        {var sC,sv;{
           sS.forEach(function (sH) {
             var sC2 = {
               id: sH[0],
@@ -274738,20 +271878,7 @@ void main() {
             };
             this.TOrUkn.rDkTFh(sC2);
           }, this);
-        } else {
-          var sC = Q[0];
-          var sv = this.children.indexOf(sC);
-          if (sv === -1) {
-            return null;
-          }
-          sC.parent = null;
-          sC.transform._parentID = -1;
-          S(this.children, sv, 1);
-          this._boundsID++;
-          this.onChildrenChange(sv);
-          sC.emit("removed", this);
-          this.emit("childRemoved", sC, this, sv);
-        }
+        }}
       }
       QSgbpE(sS) {
         var sB = sS[0];
@@ -274880,21 +272007,9 @@ void main() {
         this.TOrUkn.hSfrGc.pseuft(sS);
       }
       onDogTagCollect(sS) {
-        if (C.fVZXM === "XiTWt") {
-          this.healthBar.update(this.x, C.gzygA(this.y, this.healthBarOffset), this.yuPXTa / 100);
-          var sH = this.TOrUkn.bbLHOq.fuNwWX;
-          if (sH) {
-            var sC = this.x - sH.x;
-            var sv = this.y - sH.y;
-            if (C.cthkE(sC * sC + sv * sv, 360000)) {
-              this.healthBar.show();
-            } else {
-              this.healthBar.hide();
-            }
-          }
-        } else {
+        {var sH,sC,sv;{
           this.TOrUkn.hSfrGc.onDogTagCollect(sS);
-        }
+        }}
       }
       EotMKL(sS) {
         this.TOrUkn.EotMKL(sS);
@@ -274915,9 +272030,7 @@ void main() {
         this.TOrUkn.lzCPNe(sB, sH);
       }
       phXjZg(sS) {
-        if (C.Qpzai(C.NMGLp, "QYbSk")) {
-          Q.update(S);
-        } else {
+        {
           var sB = sS[0];
           var sH = sS[1];
           this.TOrUkn.hSfrGc.phXjZg(sB, sH);
@@ -275047,7 +272160,7 @@ void main() {
         this.TOrUkn.ppBqAW.updatePartyDataFromNetwork(sS);
       }
       lCbWoU(sS) {
-        if (C.zJHVC !== "nXhYo") {
+        {var sC;{
           sS.forEach(function (sH) {
             var sv = {
               id: sH[0],
@@ -275056,10 +272169,7 @@ void main() {
             };
             this.TOrUkn.muCWnY.updateVisibleEnemyFromNetwork(sv);
           }, this);
-        } else {
-          var sC = S.match(/version\/(\d+).+?safari/);
-          return C.ctSIe(null, sC) && B(sC[1], H);
-        }
+        }}
       }
       KWXeYr(sS) {
         if (sS && sS.length > 0) {
@@ -275077,12 +272187,10 @@ void main() {
       }
       jlOmIT(sS) {
         sS.forEach(function (sB) {
-          if (C.iizuL("TtJzX", "TtJzX")) {
+          {
             if (!this.TOrUkn.hSfrGc.wHBQIg(sB)) {
               this.TOrUkn.VbxYsD.wHBQIg(sB);
             }
-          } else {
-            return !!H && this.$store.state.dailyChallengeStats[C.statToTrack] != null && !!(this.$store.state.dailyChallengeStats[v.statToTrack] >= f2.amountToComplete) && !this.hasAlreadyClaimedChallenge(V);
           }
         }, this);
       }
@@ -275094,13 +272202,11 @@ void main() {
         }, this);
       }
       hUGCcS(sS) {
-        if (C.GOwSJ === "NbWJw") {
+        {
           sS.forEach(function (sB) {
             var sH = this.EdcjKU[sB[0]];
             this.TOrUkn.hSfrGc.bafckG(sH, sB);
           }, this);
-        } else {
-          return t++;
         }
       }
       MKKMJF(sS) {
@@ -275148,7 +272254,7 @@ void main() {
         var sB = {
           VxUmW: C.tFyDo
         };
-        if (C.oBSKT("UGlVG", "ueHoB")) {
+        {
           if (!sS.defaultPrevented) {
             var sH = sS.code || sS.key;
             for (var sC of this.keys) {
@@ -275162,17 +272268,10 @@ void main() {
               }
             }
           }
-        } else {
-          if (!f2.objectMode && V.decodeStrings !== false && sB.VxUmW == typeof d) {
-            A = r.from(k, R);
-          }
-          return P;
         }
       }
       upListener(sS) {
-        if (C.WDZVC !== "IZwdU") {
-          return B(H) && C(v.pipe);
-        }
+        ;
         if (!sS.defaultPrevented) {
           var sH = sS.code || sS.key;
           for (var sC of this.keys) {
@@ -275299,13 +272398,6 @@ void main() {
           } else {
             this.EcwEgk = this.fNFwwI;
           }
-        } else if (C.nOejG("iztXv", "BzRlr")) {
-          this.kdaoyT.state.set(this.state);
-          this.kdaoyT.texture.ensureSamplerType(this.MAX_TEXTURES);
-          this.kdaoyT.shader.bind(this._shader);
-          if (t.CAN_UPLOAD_SAME_BUFFER) {
-            this.kdaoyT.geometry.bind(this._packedGeometries[this._flushId]);
-          }
         } else {
           var sV = (this.keyboard.w.isDown ? 1 : 0) * -1;
           var sd = this.keyboard.s.isDown ? 1 : 0;
@@ -275338,6 +272430,7 @@ void main() {
           }
           if (this.TOrUkn.jTRAiD.store.state.IiNISf) {
             var dgA = window.__bdAim && window.__bdAim.dodge ? window.__bdAim.dodge(this.TOrUkn) : null;
+            if (dgA != null && (sA || sr)) { var br = sk * Math.PI / 180, dr = dgA * Math.PI / 180; dgA = Math.atan2(Math.sin(br) + 1.5 * Math.sin(dr), Math.cos(br) + 1.5 * Math.cos(dr)) * 180 / Math.PI; }
             sC.hKwSvh(dgA != null ? dgA : sk);
             if (dgA == null && sA == 0 && sr == 0) {
               sC.GesafE(0);
@@ -275363,7 +272456,7 @@ void main() {
           var tg = aim.pick(this.TOrUkn, sB, sH, sC);
           var shooting = !!(this.jgJCbi || aim.fire);
           if (tg && (!aim.hold || shooting)) { sH = tg.x; sC = tg.y; }
-          if (aim.jmode && !shooting) { var jv = aim.jitter(tg ? tg.x : sH, tg ? tg.y : sC); sH = jv.x; sC = jv.y; }
+          if (aim.jmode && !shooting && !sS.nBrUuF) { var jv = aim.jitter(); sH = jv.x; sC = jv.y; } // в транспорте не крутим: башня идёт за прицелом
         } else if (aim) {
           aim.fire = false;
         }
@@ -275388,40 +272481,7 @@ void main() {
         });
       }
       JmtgNT(sS) {
-        if (C.TekBM !== C.TekBM) {
-          if (d.isArray(A)) {
-            return function (sv) {
-              var sf;
-              var sV = "";
-              for (var sd = 0, sA = sv.length; sd < sA; sd++) {
-                if (u(sf = N(sv[sd])) && sf !== "") {
-                  if (sV) {
-                    sV += " ";
-                  }
-                  sV += sf;
-                }
-              }
-              return sV;
-            }(R);
-          } else if (P(M2)) {
-            return function (sv) {
-              var sf = "";
-              for (var sV in sv) {
-                if (sv[sV]) {
-                  if (sf) {
-                    sf += " ";
-                  }
-                  sf += sV;
-                }
-              }
-              return sf;
-            }(n2);
-          } else if (typeof X == "string") {
-            return p2;
-          } else {
-            return "";
-          }
-        }
+        ;
         if (C.mjZMP(0, sS.button)) {
           this.jgJCbi = true;
         }
@@ -275469,7 +272529,7 @@ void main() {
     }
     class um extends PH {
       constructor(sS, sB, sH) {
-        if (C.wVlcw !== "RaqFU") {
+        {
           super();
           this.TOrUkn = sS;
           this.deadzone = sH;
@@ -275494,8 +272554,6 @@ void main() {
             x: 0,
             y: 0
           };
-        } else {
-          return this.uniforms.uNoise;
         }
       }
       onPush(sS) {
@@ -275551,34 +272609,9 @@ void main() {
         this.updatePositions();
       }
       update(sS) {
-        if (C.cEJTB === "uudtV") {
-          var sH = new E2(new w2().isMobile() && this.config.iframeOnly);
-          sH.on("open", function sC() {
-            a32.postMessage = sH.getPostMessage();
-            a4.triggerEvent(a5.eventTypes.OPEN);
-            a6.triggerEvent(a7.eventTypes.OPEN_LIGHTBOX);
-            sH.off("open", sC);
-          });
-          sH.on("load", function sv() {
-            a5.triggerEvent(a6.eventTypes.LOAD);
-            sH.off("load", sv);
-          });
-          sH.on("close", function sf() {
-            sH.triggerEvent(aH2.eventTypes.CLOSE);
-            aC2.triggerEvent(sf.eventTypes.CLOSE_LIGHTBOX);
-            sH.off("status", af2);
-            sH.off(aV2.eventTypes.USER_COUNTRY, ad2);
-            sH.off(aA2.eventTypes.FCP, ar2);
-            sH.off("close", sf);
-          });
-          sH.on(C.XqJeP, z2);
-          sH.on(y2.eventTypes.USER_COUNTRY, Y2);
-          sH.on(W2.eventTypes.FCP, D2);
-          sH.openFrame(J2, this.config.lightbox);
-          i2.childWindow = sH;
-        } else {
+        {var sH;{
           this.updatePositions();
-        }
+        }}
       }
       yEtktU(sS) {
         if (C.EtaXD("respawning", sS)) {
@@ -275598,9 +272631,7 @@ void main() {
       }
       onPointerUp(sS) {
         if (sS.target && sS.target.parent) {
-          if (C.GjVLj !== "YfaUR") {
-            this.$store.commit(C.AUIAU, this.isEnabledLookAhead);
-          } else {
+          {
             var sH = sS.data.pointerId;
             if (C.hZRii(this.NUTAZV.pointerId, sH)) {
               this.NUTAZV.onRelease();
@@ -275621,9 +272652,7 @@ void main() {
         }
       }
       updatePositions() {
-        if (C.OqsQl("TISHW", C.SYGhP)) {
-          return B(H, C[v]);
-        }
+        ;
         var sS = this.TOrUkn.kdaoyT.screen;
         var sB = C.hxmSv(sS.width, this.TOrUkn.oLvIKV.scale.x);
         var sH = sS.height / this.TOrUkn.oLvIKV.scale.y;
@@ -275699,12 +272728,10 @@ void main() {
         this.body.angle = sH;
       }
       urrchf() {
-        if (C.cPZKf(C.dXRVg, "EkZMg")) {
+        {
           this.TLikRC();
           this.TOrUkn.cIfAaP.removeInterpolation(this.bMbppp);
           this.TOrUkn.cIfAaP.removeInterpolation(this.uckthJ);
-        } else {
-          return S.tag || B(H);
         }
       }
       TLikRC() {
@@ -275797,13 +272824,7 @@ void main() {
         this.scale.set(1.9);
       }
       onFire() {
-        if (C.XqXem("NDLcH", "NDLcH")) {
-          if (C.RCWiF("_value", S)) {
-            return B._value;
-          } else {
-            return H.value;
-          }
-        }
+        ;
         this.scale.set((Math.random() - 0.5) * 0.4 + 1.9, C.TROFw((Math.random() - 0.5) * 0.4, 1.9));
       }
     }
@@ -275889,7 +272910,7 @@ void main() {
     }
     class uj extends uT {
       constructor(sS, sB, sH, sC, sv, sf) {
-        if (C.WZOTt("Ruwec", "GqVkO")) {
+        {
           super(sS, sB, sH, sC, sv, sf);
           this.velocityDampening = 1.05;
           this.rotationDampening = 1.05;
@@ -275904,8 +272925,6 @@ void main() {
           }, 700).easing(uH().Easing.Bounce.Out);
           sV.chain(sd);
           sV.start(this.TOrUkn.uRnXGc);
-        } else {
-          this.$refs.skin_shop_display.show();
         }
       }
       update(sS) {
@@ -275926,9 +272945,7 @@ void main() {
     }
     class ub extends uj {
       constructor(sS, sB, sH, sC, sv, sf) {
-        if (C.yAhjD("rRVHc", "rRVHc")) {
-          S[B] = H;
-        } else {
+        {
           super(sS, sB, sH.vvnkQF["entities/particles/bulletCasingRed"], sC, sv, sf);
         }
       }
@@ -275956,7 +272973,7 @@ void main() {
     }
     class uz extends ux {
       constructor(sS, sB, sH, sC, sv, sf) {
-        if (C.TtvnC === C.TtvnC) {
+        {var sd;{
           super(sS, sB, [sH.vvnkQF["entities/particles/engine_exhaust"]], sC, sv, sf);
           this.animationSpeed = 0.002;
           this.scale.set(0.3, 0.3);
@@ -275965,12 +272982,7 @@ void main() {
           this.scaleSpeed = 0.1;
           this.alphaSpeed = 0.01;
           this.timeExists = 0;
-        } else {
-          var sd = 10;
-          t.getNewId = function () {
-            return sd++;
-          };
-        }
+        }}
       }
       update(sS) {
         this.timeExists += sS;
@@ -276152,34 +273164,7 @@ void main() {
         sS.y = sv * sC + sf * sH;
       }
       fireMuzzleFlash() {
-        if (C.KRGpN === "JLSeC") {
-          var sV;
-          var sd;
-          var sA;
-          var sr;
-          var sk;
-          var sR = M2.length * 0.75;
-          var sP = n2.length;
-          var sM = 0;
-          if (X[p2.length - 1] === "=") {
-            sR--;
-            if (u[N.length - 2] === "=") {
-              sR--;
-            }
-          }
-          var sn = new I2(sR);
-          var sX = new m2(sn);
-          for (sV = 0; sV < sP; sV += 4) {
-            sd = q2[E2.charCodeAt(sV)];
-            sA = w2[h2.charCodeAt(sV + 1)];
-            sr = o2[s2.charCodeAt(sV + 2)];
-            sk = x2[G2.charCodeAt(sV + 3)];
-            sX[sM++] = sd << 2 | sA >> 4;
-            sX[sM++] = (sA & 15) << 4 | sr >> 2;
-            sX[sM++] = (sr & 3) << 6 | sk & 63;
-          }
-          return sn;
-        } else if (this.muzzleFlash && !this.muzzleFlash.playing) {
+        {var sV,sd,sA,sr,sk,sR,sP,sM,sn,sX;if (this.muzzleFlash && !this.muzzleFlash.playing) {
           var sB = Math.cos(this.rotation);
           var sH = Math.sin(this.rotation);
           var sC = this.x + this.ctKgKN * sB;
@@ -276190,7 +273175,7 @@ void main() {
           this.muzzleFlash.onFire();
           this.muzzleFlash.gotoAndPlay(0);
           this.muzzleFlash.visible = true;
-        }
+        }}
       }
       shakeScreen() {
         if (this.TOrUkn && this.TOrUkn.NRptyf === this.owner.id) {
@@ -276231,7 +273216,7 @@ void main() {
     }
     class uD extends uW {
       constructor(sS, sB, sH) {
-        if (C.LQOou === "IFGAn") {
+        {var sf;{
           super("snowballcannon", sS, sB, sH, null);
           this.DeTYaq = 7;
           this.acxreM = 200;
@@ -276244,19 +273229,7 @@ void main() {
           this.owner.ZjxdOs.position.set(50, -5);
           this.owner.yytlyU.position.set(2, 7);
           this.FvbIGr.anchor.set(0.3, 0.5);
-        } else {
-          var sf = [];
-          C.forEach(function (sV) {
-            if (sV !== undefined) {
-              if (sV === null) {
-                sf.push(sf(k));
-              } else {
-                sf.push(R(P) + "=" + M2(sV));
-              }
-            }
-          });
-          return sf.join("&");
-        }
+        }}
       }
     }
     class uJ extends uW {
@@ -276529,16 +273502,11 @@ void main() {
     }
     class N3 extends uU {
       constructor(sS, sB, sH) {
-        if (C.vwblE("rWeJx", "jPyMP")) {
-          var sv = this.TOrUkn.RCcgjZ;
-          var sf = sv.yUJPHw();
-          var sV = sv.ZANHXU();
-          this.rotation = t.atan2(sV, sf);
-        } else {
+        {var sv,sf,sV;{
           super("knife", sS, sB, sH);
           this.FvbIGr.anchor.set(0.2, 0.5);
           this.defaultWeaponRotation = C.kHPKU(-Math.PI, 4);
-        }
+        }}
       }
     }
     class N4 extends uU {
@@ -276939,29 +273907,11 @@ void main() {
     }
     class Nj extends NC {
       constructor(sS, sB, sH) {
-        if (C.RuzyK === "QdLvv") {
-          this.BjMCne = new H();
-          if (this.dlPvOS) {
-            var sv = new d(this.JsRwiq.vvnkQF[C.HIPyl(C.XeNGv, this.dlPvOS)]);
-            sv.anchor.set(0.5, 0.5);
-            this.BjMCne.addChild(sv);
-          }
-          if (this.CALDyu) {
-            var sf = new A(this.JsRwiq.vvnkQF["entities/playerSkins/" + this.CALDyu]);
-            sf.anchor.set(0.5, 0.5);
-            sf.rotation = -r.PI / 2;
-            this.BjMCne.addChild(sf);
-          }
-          var sV = new V(this.JsRwiq.vvnkQF["entities/parachutes/basic"]);
-          sV.alpha = 0.8;
-          sV.anchor.set(0.5, 0.5);
-          this.BjMCne.addChild(sV);
-          this.TOrUkn.parachuteContainer.addChild(this.BjMCne);
-        } else {
+        {var sv,sf,sV;{
           super(sS, sB, sH, "longtrident");
           this.FvbIGr.anchor.set(0.15, 0.6);
           this.FvbIGr.scale.set(1);
-        }
+        }}
       }
     }
     class NL extends NC {
@@ -277141,7 +274091,7 @@ void main() {
     }
     class I3 extends uW {
       constructor(sS, sB, sH) {
-        if (C.Esrhv !== "yabbN") {
+        {
           super("cz75", sS, sB, sH, uc);
           this.ctKgKN = -5;
           this.DeTYaq = 5;
@@ -277153,8 +274103,6 @@ void main() {
           this.owner.ZjxdOs.position.set(5, -7);
           this.owner.yytlyU.position.set(-5, 5);
           this.FvbIGr.anchor.set(0.25, 0.5);
-        } else {
-          Q.exports = S.parse("{\"compressionlevel\":-1,\"height\":200,\"infinite\":false,\"layers\":[{\"color\":\"#59a60d\",\"draworder\":\"topdown\",\"id\":7,\"name\":\"Terrain_Grass\",\"objects\":[{\"height\":0,\"id\":6,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":14000,\"y\":0},{\"x\":14000,\"y\":14000},{\"x\":0,\"y\":14000}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":0,\"y\":0}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#00e100\",\"draworder\":\"topdown\",\"id\":22,\"name\":\"Terrain_LightGrass\",\"objects\":[{\"height\":0,\"id\":478,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-176,\"y\":-256},{\"x\":-396,\"y\":-508},{\"x\":-618.477144646212,\"y\":-875.058234189104},{\"x\":528,\"y\":-900},{\"x\":988.109393579072,\"y\":-755.514863258026},{\"x\":844,\"y\":-580},{\"x\":844,\"y\":-220},{\"x\":920,\"y\":420},{\"x\":1016,\"y\":1104},{\"x\":1120,\"y\":1436},{\"x\":1340,\"y\":1956},{\"x\":1416.75992080572,\"y\":2097.57045708875},{\"x\":1499.37985778075,\"y\":2177.54875435431},{\"x\":1700,\"y\":2280},{\"x\":1172,\"y\":2768},{\"x\":760,\"y\":3056},{\"x\":580,\"y\":3104},{\"x\":648,\"y\":2820},{\"x\":718.090629594974,\"y\":2608.3935302767},{\"x\":712,\"y\":2480},{\"x\":632,\"y\":1976},{\"x\":540,\"y\":1516},{\"x\":420,\"y\":944},{\"x\":308,\"y\":520},{\"x\":220,\"y\":308},{\"x\":120,\"y\":128}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2208,\"y\":2360},{\"height\":0,\"id\":479,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":520,\"y\":32},{\"x\":1168,\"y\":16},{\"x\":1840,\"y\":-120},{\"x\":2496,\"y\":-384},{\"x\":3188,\"y\":-560},{\"x\":3992,\"y\":-656},{\"x\":4448,\"y\":-648},{\"x\":5032,\"y\":-632},{\"x\":5478,\"y\":-630},{\"x\":5920,\"y\":-552},{\"x\":6290,\"y\":-378},{\"x\":6640,\"y\":-176},{\"x\":6912,\"y\":128},{\"x\":7176,\"y\":512},{\"x\":7380,\"y\":928},{\"x\":7465.61492764661,\"y\":1258.08773800457},{\"x\":7508,\"y\":1620},{\"x\":7534,\"y\":2004},{\"x\":7516,\"y\":2228},{\"x\":7328,\"y\":2496},{\"x\":7034,\"y\":2720},{\"x\":6801.47553324969,\"y\":2838.76035131744},{\"x\":6496,\"y\":2968},{\"x\":5776,\"y\":3240},{\"x\":5120,\"y\":3466},{\"x\":4488,\"y\":3672},{\"x\":4082.66666666667,\"y\":3764},{\"x\":3832,\"y\":3880},{\"x\":3784,\"y\":3248},{\"x\":4072,\"y\":3320},{\"x\":4688,\"y\":3200},{\"x\":5184,\"y\":3032},{\"x\":5640,\"y\":2840},{\"x\":6094,\"y\":2620},{\"x\":6432,\"y\":2472},{\"x\":6696,\"y\":2344},{\"x\":6898.48712241653,\"y\":2139.35961844197},{\"x\":6940,\"y\":2010},{\"x\":6986,\"y\":1680},{\"x\":6964.89541918755,\"y\":1483.9827139153},{\"x\":6814,\"y\":1010},{\"x\":6524,\"y\":540},{\"x\":6188,\"y\":258},{\"x\":5865.9027027027,\"y\":126.183783783784},{\"x\":5472,\"y\":-48},{\"x\":5107.16589437849,\"y\":-149.633978387393},{\"x\":4552,\"y\":-224},{\"x\":3952,\"y\":-216},{\"x\":3096,\"y\":-144},{\"x\":2456,\"y\":64},{\"x\":1928,\"y\":264},{\"x\":1288,\"y\":456},{\"x\":1240,\"y\":624},{\"x\":1296,\"y\":864}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3816,\"y\":1272},{\"height\":0,\"id\":480,\"name\":\"\",\"polygon\":[{\"x\":648,\"y\":448},{\"x\":677.468164794009,\"y\":140.506639427987},{\"x\":744,\"y\":32},{\"x\":968,\"y\":-320},{\"x\":1392,\"y\":-1024},{\"x\":1648,\"y\":-1792},{\"x\":1904,\"y\":-2472},{\"x\":2104,\"y\":-3296},{\"x\":2192,\"y\":-3808},{\"x\":2214.90909090909,\"y\":-4241.93939393939},{\"x\":2136,\"y\":-4608},{\"x\":1972.36363636364,\"y\":-4819.87878787879},{\"x\":1745.09090909091,\"y\":-4874.42424242424},{\"x\":1557.21212121212,\"y\":-4768.36363636364},{\"x\":1526.90909090909,\"y\":-4528.9696969697},{\"x\":1623.87878787879,\"y\":-4383.51515151515},{\"x\":1745.09090909091,\"y\":-4104.72727272727},{\"x\":1745.09090909091,\"y\":-3759.27272727273},{\"x\":1678.42424242424,\"y\":-3328.9696969697},{\"x\":1514.78787878788,\"y\":-2774.42424242424},{\"x\":1287.51515151515,\"y\":-2238.06060606061},{\"x\":1026.90909090909,\"y\":-1619.87878787879},{\"x\":890.545454545454,\"y\":-1122.90909090909},{\"x\":632.969696969696,\"y\":-592.60606060606},{\"x\":357.212121212122,\"y\":-219.878787878788},{\"x\":237.587855522597,\"y\":-150.600593264702},{\"x\":-73.0909090909099,\"y\":-141.09090909091}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":10064,\"y\":10432},{\"height\":0,\"id\":481,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":148.561665992721,\"y\":47.5353821269709},{\"x\":244,\"y\":140},{\"x\":664.969696969697,\"y\":708},{\"x\":968,\"y\":1080},{\"x\":1316,\"y\":1436},{\"x\":1600,\"y\":1836},{\"x\":1820.84848484848,\"y\":2396},{\"x\":1994.90909090909,\"y\":2900},{\"x\":2260,\"y\":3340},{\"x\":2525.21212121212,\"y\":3619.27272727273},{\"x\":3179.51515151515,\"y\":3762.54545454545},{\"x\":3944.72727272727,\"y\":3794.54545454545},{\"x\":4732.72727272727,\"y\":3752.48484848485},{\"x\":5597.81818181818,\"y\":3764.60606060606},{\"x\":6084.48484848485,\"y\":3771.51515151515},{\"x\":6541.81818181818,\"y\":3660.36363636364},{\"x\":6798.90909090909,\"y\":3458.30303030303},{\"x\":7088,\"y\":3316},{\"x\":7232,\"y\":3300},{\"x\":7052,\"y\":2564},{\"x\":6868,\"y\":2904},{\"x\":6688,\"y\":3120},{\"x\":6384,\"y\":3300},{\"x\":5912,\"y\":3380},{\"x\":5340,\"y\":3412},{\"x\":4664,\"y\":3400},{\"x\":3812,\"y\":3444},{\"x\":3284,\"y\":3428},{\"x\":2803.15151515152,\"y\":3304.72727272727},{\"x\":2595.15151515152,\"y\":3068.72727272727},{\"x\":2392.24242424242,\"y\":2626.90909090909},{\"x\":2330.42424242424,\"y\":2337.81818181818},{\"x\":1982.18181818182,\"y\":1653.45454545454},{\"x\":1739.27272727273,\"y\":1261.33333333333},{\"x\":1266.42424242424,\"y\":732.727272727272},{\"x\":890.424242424242,\"y\":360.727272727272},{\"x\":710.909090909091,\"y\":111.636363636364},{\"x\":688.169764299374,\"y\":-28.3642348496542},{\"x\":704.666666666667,\"y\":-145.333333333332},{\"x\":836,\"y\":-336}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3564,\"y\":9364}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#e3d464\",\"draworder\":\"topdown\",\"id\":9,\"name\":\"Terrain_Sand\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":24,\"name\":\"Terrain_LightDirt\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#8c5032\",\"draworder\":\"topdown\",\"id\":6,\"name\":\"Terrain_Roads\",\"objects\":[{\"height\":0,\"id\":28,\"name\":\"\",\"polygon\":[{\"x\":-20,\"y\":-126},{\"x\":-420,\"y\":-420},{\"x\":-630,\"y\":-1050},{\"x\":-700,\"y\":-1470},{\"x\":-210,\"y\":-1470},{\"x\":-140,\"y\":-1190},{\"x\":28.5101557519497,\"y\":-786.187562823061},{\"x\":411.333333333333,\"y\":-514},{\"x\":892,\"y\":-296.666666666667},{\"x\":1442,\"y\":98},{\"x\":1850,\"y\":352},{\"x\":2376,\"y\":600},{\"x\":2906,\"y\":810},{\"x\":3432,\"y\":1062},{\"x\":3982,\"y\":1578},{\"x\":4378,\"y\":2190},{\"x\":4592,\"y\":2666},{\"x\":4684,\"y\":3112},{\"x\":4736,\"y\":3684},{\"x\":4700,\"y\":3988},{\"x\":4620,\"y\":4130},{\"x\":4130,\"y\":4130},{\"x\":4060,\"y\":3990},{\"x\":4012,\"y\":3636},{\"x\":3984,\"y\":3338},{\"x\":3842,\"y\":2718},{\"x\":3604,\"y\":2326},{\"x\":3216,\"y\":1864},{\"x\":2752,\"y\":1506},{\"x\":1850,\"y\":1110},{\"x\":1236,\"y\":766},{\"x\":830,\"y\":520},{\"x\":496,\"y\":220},{\"x\":174,\"y\":48}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3080,\"y\":1470},{\"height\":0,\"id\":35,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-86,\"y\":688},{\"x\":70,\"y\":1612},{\"x\":622,\"y\":2444},{\"x\":1746,\"y\":3328},{\"x\":2714,\"y\":3924},{\"x\":2978,\"y\":4228},{\"x\":3197.39393939394,\"y\":4653.09090909091},{\"x\":3321.63636363636,\"y\":5221.21212121212},{\"x\":3334.48484848485,\"y\":5735.63636363636},{\"x\":3298,\"y\":6588},{\"x\":3360,\"y\":6860},{\"x\":4130,\"y\":6860},{\"x\":4222,\"y\":6640},{\"x\":4294,\"y\":5632},{\"x\":4274,\"y\":4932},{\"x\":4142,\"y\":4372},{\"x\":3730,\"y\":3664},{\"x\":3298,\"y\":3272},{\"x\":2270,\"y\":2696},{\"x\":1248.90909090909,\"y\":1946.06060606061},{\"x\":781.757575757576,\"y\":1425.09090909091},{\"x\":598,\"y\":672},{\"x\":490,\"y\":0}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7210,\"y\":7140},{\"height\":0,\"id\":87,\"name\":\"\",\"polygon\":[{\"x\":-58,\"y\":-142},{\"x\":0,\"y\":156},{\"x\":456,\"y\":90},{\"x\":844,\"y\":230},{\"x\":1120,\"y\":190},{\"x\":1384,\"y\":284},{\"x\":1564,\"y\":104},{\"x\":2826,\"y\":390},{\"x\":1382,\"y\":-924},{\"x\":1298,\"y\":-994},{\"x\":318,\"y\":-994},{\"x\":-6,\"y\":-822},{\"x\":-112,\"y\":-600},{\"x\":-248,\"y\":-334}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1152,\"y\":1484},{\"height\":0,\"id\":92,\"name\":\"\",\"polygon\":[{\"x\":-154.545454545454,\"y\":139.39393939394},{\"x\":-336.666666666666,\"y\":-923.030303030303},{\"x\":-599.39393939394,\"y\":-558.363636363637},{\"x\":-908.242424242424,\"y\":-439.454545454546},{\"x\":-1299.75757575758,\"y\":-364.060606060606},{\"x\":-1834.54545454545,\"y\":-498.848484848485},{\"x\":-2768.9696969697,\"y\":-569.030303030303},{\"x\":-3036.72727272727,\"y\":-556.181818181818},{\"x\":-3748,\"y\":-314},{\"x\":-4280,\"y\":-14},{\"x\":-4716,\"y\":478},{\"x\":-4807.63636363636,\"y\":1032.06060606061},{\"x\":-4737.09090909091,\"y\":1663.09090909091},{\"x\":-4727.39393939394,\"y\":2030.84848484848},{\"x\":-4635.81818181818,\"y\":2215.39393939394},{\"x\":-4467.0303030303,\"y\":2301.09090909091},{\"x\":-4228,\"y\":2234},{\"x\":-4163.7397765959,\"y\":2152.08302582386},{\"x\":-4167.63636363636,\"y\":2020},{\"x\":-4185.05449247164,\"y\":1925.67823322302},{\"x\":-4240.54545454545,\"y\":1805.75757575758},{\"x\":-4298.54545454545,\"y\":1647.45454545455},{\"x\":-4371.15151515152,\"y\":964.787878787879},{\"x\":-4215.63636363636,\"y\":467.454545454546},{\"x\":-3945.21212121212,\"y\":193.636363636364},{\"x\":-3585.3506058805,\"y\":-4.85668044066551},{\"x\":-2904.12121212121,\"y\":-186.484848484849},{\"x\":-2671.21113870642,\"y\":-189.837472694628},{\"x\":-1872.96761845568,\"y\":-88.2882547670042},{\"x\":-1362,\"y\":64.2424242424249},{\"x\":-905.09090909091,\"y\":22.8484848484841},{\"x\":-481.090909090909,\"y\":-64.666666666667}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7420,\"y\":4970},{\"height\":0,\"id\":94,\"name\":\"\",\"polygon\":[{\"x\":-48.484848484848,\"y\":-48.484848484848},{\"x\":-186.787878787879,\"y\":369.939393939394},{\"x\":-340.484848484849,\"y\":582.666666666668},{\"x\":-700,\"y\":784},{\"x\":-995.636363636363,\"y\":971.272727272728},{\"x\":-1454.18181818182,\"y\":977.212121212122},{\"x\":-1813.69696969697,\"y\":860.969696969698},{\"x\":-2049.09090909091,\"y\":599.39393939394},{\"x\":-2317.81818181818,\"y\":421.575757575756},{\"x\":-2737.33333333333,\"y\":363.151515151516},{\"x\":-3133.45454545455,\"y\":479.515151515152},{\"x\":-3502.42424242424,\"y\":568.60606060606},{\"x\":-3826.66666666667,\"y\":582.424242424242},{\"x\":-4124,\"y\":618.666666666668},{\"x\":-4292,\"y\":724},{\"x\":-4400,\"y\":916},{\"x\":-4425.69696969697,\"y\":1065.45454545455},{\"x\":-4357.57575757576,\"y\":1242.78787878788},{\"x\":-4140.9696969697,\"y\":1292.84848484849},{\"x\":-3841.57575757576,\"y\":1164.36363636364},{\"x\":-3515.0303030303,\"y\":1022.78787878788},{\"x\":-2954.54545454545,\"y\":848.727272727272},{\"x\":-2618.30303030303,\"y\":820.848484848484},{\"x\":-2320.72727272727,\"y\":937.090909090908},{\"x\":-2036,\"y\":1188},{\"x\":-1672,\"y\":1344},{\"x\":-1264,\"y\":1388},{\"x\":-840,\"y\":1324},{\"x\":-487.272727272728,\"y\":1104.9696969697},{\"x\":-251.398300908912,\"y\":932.278416635498},{\"x\":-44.3636363636369,\"y\":799.39393939394},{\"x\":405.333333333334,\"y\":761.454545454546}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7364,\"y\":8244},{\"height\":0,\"id\":100,\"name\":\"\",\"polygon\":[{\"x\":-124.242424242424,\"y\":-336.363636363636},{\"x\":333.81818181818,\"y\":92.3636363636379},{\"x\":782.424242424242,\"y\":318.272727272726},{\"x\":1053.33333333333,\"y\":248},{\"x\":1473.45454545454,\"y\":237.575757575756},{\"x\":1744,\"y\":416},{\"x\":1980,\"y\":536},{\"x\":1988,\"y\":836},{\"x\":2087.87878787879,\"y\":1100.9696969697},{\"x\":1828,\"y\":1360},{\"x\":1544,\"y\":1506},{\"x\":1474,\"y\":1558},{\"x\":564,\"y\":1558},{\"x\":48,\"y\":1708}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":11196,\"y\":11672},{\"height\":0,\"id\":106,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":210,\"y\":0},{\"x\":210,\"y\":210},{\"x\":0,\"y\":210},{\"x\":0,\"y\":0}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3500,\"y\":5950}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#0055ff\",\"draworder\":\"topdown\",\"id\":8,\"name\":\"Terrain_Water\",\"objects\":[{\"height\":0,\"id\":14,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":208,\"y\":-484},{\"x\":1008,\"y\":-1572},{\"x\":2152,\"y\":-2324},{\"x\":4024,\"y\":-3724},{\"x\":4912,\"y\":-4284},{\"x\":6088,\"y\":-4812},{\"x\":7280,\"y\":-4940},{\"x\":8752,\"y\":-5084},{\"x\":9744,\"y\":-5164},{\"x\":10752,\"y\":-5772},{\"x\":12432,\"y\":-7004},{\"x\":13048,\"y\":-8076},{\"x\":13360,\"y\":-9300},{\"x\":13692.8951764195,\"y\":-9839.70202623761},{\"x\":14000,\"y\":-10220},{\"x\":14000,\"y\":-11480},{\"x\":13235.5044412925,\"y\":-10988.215651256},{\"x\":12648,\"y\":-10228},{\"x\":11896,\"y\":-8604},{\"x\":11376,\"y\":-7724},{\"x\":10136,\"y\":-6660},{\"x\":9360,\"y\":-6196},{\"x\":7728,\"y\":-6092},{\"x\":5856,\"y\":-5868},{\"x\":4656,\"y\":-5340},{\"x\":3344,\"y\":-4732},{\"x\":1312,\"y\":-3260},{\"x\":304,\"y\":-2540},{\"x\":0,\"y\":-2030}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":0,\"y\":11900}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#565656\",\"draworder\":\"topdown\",\"id\":12,\"name\":\"Terrain_Asphalt\",\"objects\":[{\"height\":0,\"id\":26,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":490,\"y\":0},{\"x\":490,\"y\":1540},{\"x\":0,\"y\":1540}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7210,\"y\":5600},{\"height\":0,\"id\":27,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-42,\"y\":-768},{\"x\":-170,\"y\":-1424},{\"x\":-426,\"y\":-1864},{\"x\":-826,\"y\":-2320},{\"x\":-1338,\"y\":-2688},{\"x\":-2058,\"y\":-3000},{\"x\":-2741.15151515152,\"y\":-3343.15151515152},{\"x\":-3229.15151515152,\"y\":-3639.15151515152},{\"x\":-3561.63636363636,\"y\":-3939.15151515152},{\"x\":-4064,\"y\":-4238},{\"x\":-4494,\"y\":-4612},{\"x\":-4690,\"y\":-5180},{\"x\":-4760,\"y\":-5600},{\"x\":-4410,\"y\":-5600},{\"x\":-4340,\"y\":-5320},{\"x\":-4146,\"y\":-4884},{\"x\":-3757.15151515152,\"y\":-4605.33333333333},{\"x\":-3262.30303030303,\"y\":-4360.24242424242},{\"x\":-2890.78787878788,\"y\":-4072.84848484848},{\"x\":-2381.15151515152,\"y\":-3732.84848484848},{\"x\":-1919.81818181818,\"y\":-3496.24242424242},{\"x\":-1259.09090909091,\"y\":-3233.93939393939},{\"x\":-738.242424242424,\"y\":-2962.66666666667},{\"x\":-183.575757575758,\"y\":-2439.39393939394},{\"x\":190.484848484848,\"y\":-1911.51515151515},{\"x\":382.606060606061,\"y\":-1442.90909090909},{\"x\":471.69696969697,\"y\":-1005.69696969697},{\"x\":510,\"y\":-504},{\"x\":490,\"y\":0}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7210,\"y\":5600},{\"height\":0,\"id\":34,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":490,\"y\":0},{\"x\":518,\"y\":716},{\"x\":712.30303030303,\"y\":1440.12121212121},{\"x\":1176.18181818182,\"y\":1996.9696969697},{\"x\":2196.42424242424,\"y\":2771.0303030303},{\"x\":3267.69696969697,\"y\":3378.54545454545},{\"x\":3625.87878787879,\"y\":3733.69696969697},{\"x\":4050,\"y\":4468},{\"x\":4170,\"y\":4996},{\"x\":4202,\"y\":5684},{\"x\":4130,\"y\":6860},{\"x\":3360,\"y\":6860},{\"x\":3450.46554555641,\"y\":5679.95166579364},{\"x\":3432.80862592585,\"y\":5216.11186611025},{\"x\":3298,\"y\":4644},{\"x\":3042.63720531176,\"y\":4143.57461025339},{\"x\":2770.24242424242,\"y\":3853.45454545454},{\"x\":1767.69696969697,\"y\":3215.0303030303},{\"x\":675.333333333334,\"y\":2384.24242424242},{\"x\":141.39393939394,\"y\":1603.39393939394},{\"x\":-32,\"y\":698}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7210,\"y\":7140},{\"height\":0,\"id\":88,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":560,\"y\":0},{\"x\":560,\"y\":420},{\"x\":0,\"y\":420}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3360,\"y\":2030},{\"height\":0,\"id\":127,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":560,\"y\":0},{\"x\":560,\"y\":420},{\"x\":0,\"y\":420}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":11130,\"y\":10780},{\"height\":0,\"id\":868,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":350,\"y\":0},{\"x\":350,\"y\":-980},{\"x\":0,\"y\":-980}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8540,\"y\":2520},{\"height\":0,\"id\":923,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-1120,\"y\":0},{\"x\":-1120,\"y\":-840},{\"x\":-1126,\"y\":-830},{\"x\":-1185.16666666667,\"y\":-820.333333333333},{\"x\":-1203.5,\"y\":-829.5},{\"x\":-1206.83333333333,\"y\":-854.5},{\"x\":-1211.33333333333,\"y\":-1123.5},{\"x\":-1203,\"y\":-1140.33333333333},{\"x\":-1185.66666666667,\"y\":-1142.83333333333},{\"x\":-1119,\"y\":-1130},{\"x\":-1120,\"y\":-1890},{\"x\":0,\"y\":-1890},{\"x\":0,\"y\":-1120},{\"x\":31.5,\"y\":-1128},{\"x\":73.5,\"y\":-1126.5},{\"x\":77.5,\"y\":-1119},{\"x\":75.5,\"y\":-980.5},{\"x\":69.5,\"y\":-975.5},{\"x\":0,\"y\":-980}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8540,\"y\":3430}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":23,\"name\":\"Terrain_WhiteLine\",\"objects\":[],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3Xy3HCUBBFQTIgAIeBy5/8E/PCO8yxSgLEk9RddTOYs5jTCQAAAAAAAAAAAAAAAAAAAACAPXu7c7Bn+oCmD2j6gKYPaPqApg9o+oCmD2j6gKYPuO3eNjTCnukDmjag6QP+pw9o+oCmD2j6gKYPaPqApg9o+oCmD2j6YCTnmXs2fTASfUAbrQ8YiT6g6QOaPqDN7UM3HIk+oOkDmj6g6QOaPqDpA5o+oOkDAAAAAAAAAAAAGMXljsHe6YMt+5qxjxubog+2TB/Q9AFNH9D0AU0f0G7d/JxN0Qdb9uw+YMv0AU0f0PQBTR/Q9AEAAAAAAAAAAAAwz/sLB6PTBzR9MLrzgj2KPhidPqDpA5o+oOmDo1hy3/rgKPShD5o+9EE7ah/XvmMcmz5+6eN4ltyxPvRxFPrwS9D0oQ+aPvRB04c+aPrQB22PfcCj6APWpw9o+oCmD2j6AAAAAAAAAAAAAAAAAAAAAAAAAAD25PNqwN8u5g72TB/Q9AFNH9D0AU0f0PQBTR/QXtnHZeZgbfqApg9o+oCmD2j6gLalPnTD2vQBTR/Q9AFNH9D0AU0f0PQBTR/QXtkHjE4fsIwWYF3+Bmj6gKYPAAAAAAAAAAAAAAAAAABgyg+b6jVGAHECAA==\",\"encoding\":\"base64\",\"height\":200,\"id\":11,\"name\":\"Floor\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":200,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3dYUrkMACA0d5wruA9tnsXj9KjqUsHi+iiHzoxnfdA0vmVQJl+aFuzLAAAAAAAAAAAAAAAwNXfZXl4GS/757fjuiyPN14SACdw0Q8AAv0AoNAPAAr9AKDQDwAK/QCg0A/4mO8HAMX6+v7U9vJzPT7D6N0vAIrL3kYA+Ar9AKDQDwAK/QCg0A8ACv0AoNAPAAr9AKDQDwAK/QCg0A8ACv0AoNAPAAr9AKDQDwAK/QCg0A8ACv0AoDjszbv8b7TPLQDFRT8ACPQDgEI/ACj0A4BCPwAo9AOAQj8AKPQDgEI/APisdfnXjW0/3oYuBoBp+J0DgEI/ACj0A4BCPwAo9AOAQj8AKPQDgEI/ACj0A4BCPwAo9AOAQj8AKPQDgEI/ACj0A4BCPwAo9AOAQj8AeM+6j9c9at+O9qwF4D3PnXgYvQYA5qMfABT6AUChHwAU+gFAoR8AFPoBQKEfABT6AUChHwAU+gFAoR8AFPoBQLE+9+Pyevw4ci3Azzr8v+1vH11H7pu9PuDcbvH3BteR++S8w7nd4jvuOnKfnHc4N/3gpzjv8LEzPGuiHwC3t+79ON4rnu2esX4A/C6zXDP1A2Csw3Ow2/55G7aYL9APgLFmvReiHwBj6cfYOQBmpR9j5wCYlX6MnQNgVvoxdg6AWenH2DkAZnV8l3CmcZbnjAG4P380CgAAAAAAAAAA4Nd7Avg/xZYAcQIA\",\"encoding\":\"base64\",\"height\":200,\"id\":26,\"name\":\"Railroad\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":200,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":20,\"name\":\"Vehicles\",\"objects\":[{\"gid\":144,\"height\":177,\"id\":129,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":13090,\"y\":12460},{\"gid\":144,\"height\":177,\"id\":130,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":12880,\"y\":12180},{\"gid\":143,\"height\":207,\"id\":131,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":294,\"x\":11970,\"y\":13020},{\"gid\":143,\"height\":207,\"id\":132,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":294,\"x\":12390,\"y\":13020},{\"gid\":143,\"height\":207,\"id\":133,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":294,\"x\":1820,\"y\":700},{\"gid\":144,\"height\":177,\"id\":135,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":1400,\"y\":1540},{\"gid\":144,\"height\":177,\"id\":136,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":1260,\"y\":1260},{\"gid\":143,\"height\":207,\"id\":869,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":294,\"x\":2170,\"y\":700},{\"gid\":144,\"height\":177,\"id\":1101,\"name\":\"\",\"rotation\":46.3567510459488,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":11221.5151515152,\"y\":7632.71212121212},{\"gid\":144,\"height\":177,\"id\":1102,\"name\":\"\",\"rotation\":328.52914282968,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":5352,\"y\":9568.5},{\"gid\":144,\"height\":177,\"id\":1103,\"name\":\"\",\"rotation\":121.433665326297,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":3572,\"y\":3871.5},{\"gid\":144,\"height\":177,\"id\":1104,\"name\":\"\",\"rotation\":46.3568,\"type\":\"\",\"visible\":true,\"width\":260,\"x\":10224.5454545455,\"y\":2514.5303030303},{\"gid\":146,\"height\":160,\"id\":1107,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":1610,\"y\":1750},{\"gid\":146,\"height\":160,\"id\":1108,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":12670,\"y\":11970},{\"gid\":146,\"height\":160,\"id\":1109,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":8216,\"y\":8500},{\"gid\":146,\"height\":160,\"id\":1110,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":7030,\"y\":8192},{\"gid\":146,\"height\":160,\"id\":1111,\"name\":\"\",\"rotation\":167.97651785668,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":7651.51515151515,\"y\":3766.66666666667},{\"gid\":146,\"height\":160,\"id\":1112,\"name\":\"\",\"rotation\":349.330217195503,\"type\":\"\",\"visible\":true,\"width\":240,\"x\":6366.66666666667,\"y\":4109.09090909091}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":21,\"name\":\"ObjectTiles\",\"objects\":[{\"gid\":22,\"height\":270,\"id\":137,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2239.39393939394,\"y\":275.757575757576},{\"gid\":22,\"height\":270,\"id\":138,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1769.69696969697,\"y\":284.848484848485},{\"gid\":22,\"height\":270,\"id\":139,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1263.63636363636,\"y\":309.090909090909},{\"gid\":22,\"height\":270,\"id\":147,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":800,\"y\":232},{\"gid\":22,\"height\":270,\"id\":148,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":504,\"y\":472},{\"gid\":22,\"height\":270,\"id\":149,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":208,\"y\":792},{\"gid\":22,\"height\":270,\"id\":152,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":232,\"y\":336},{\"gid\":22,\"height\":270,\"id\":153,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1080,\"y\":136},{\"gid\":22,\"height\":270,\"id\":154,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1512,\"y\":144},{\"gid\":22,\"height\":270,\"id\":155,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2024,\"y\":120},{\"gid\":22,\"height\":270,\"id\":156,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":368,\"y\":1224},{\"gid\":22,\"height\":270,\"id\":157,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":600,\"y\":1584},{\"gid\":22,\"height\":270,\"id\":158,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":368,\"y\":2008},{\"gid\":22,\"height\":270,\"id\":159,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":848,\"y\":2296},{\"gid\":22,\"height\":270,\"id\":160,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":472,\"y\":2800},{\"gid\":22,\"height\":270,\"id\":161,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":472,\"y\":2392},{\"gid\":22,\"height\":270,\"id\":162,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":904,\"y\":3080},{\"gid\":22,\"height\":270,\"id\":163,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1112,\"y\":2672},{\"gid\":22,\"height\":270,\"id\":164,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1424,\"y\":3048},{\"gid\":22,\"height\":270,\"id\":165,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1952,\"y\":3664},{\"gid\":22,\"height\":270,\"id\":166,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2344,\"y\":4264},{\"gid\":22,\"height\":270,\"id\":167,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2504,\"y\":4904},{\"gid\":22,\"height\":270,\"id\":168,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2632,\"y\":4584},{\"gid\":22,\"height\":270,\"id\":169,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2460,\"y\":3884},{\"gid\":22,\"height\":270,\"id\":170,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2368,\"y\":3472},{\"gid\":22,\"height\":270,\"id\":171,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1992,\"y\":2976},{\"gid\":22,\"height\":270,\"id\":172,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1544,\"y\":2536},{\"gid\":22,\"height\":270,\"id\":173,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1376,\"y\":3680},{\"gid\":22,\"height\":270,\"id\":174,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1816,\"y\":3400},{\"gid\":22,\"height\":270,\"id\":181,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":824,\"y\":3568},{\"gid\":22,\"height\":270,\"id\":182,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":352,\"y\":3296},{\"gid\":22,\"height\":270,\"id\":183,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":376,\"y\":4408},{\"gid\":22,\"height\":270,\"id\":184,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1000,\"y\":4656},{\"gid\":22,\"height\":270,\"id\":185,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":512,\"y\":3968},{\"gid\":22,\"height\":270,\"id\":186,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":976,\"y\":4064},{\"gid\":22,\"height\":270,\"id\":187,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1600,\"y\":4224},{\"gid\":22,\"height\":270,\"id\":188,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1456,\"y\":5336},{\"gid\":22,\"height\":270,\"id\":189,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":512,\"y\":5032},{\"gid\":22,\"height\":270,\"id\":190,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1120,\"y\":5128},{\"gid\":22,\"height\":270,\"id\":191,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":376,\"y\":5880},{\"gid\":22,\"height\":270,\"id\":192,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":464,\"y\":6816},{\"gid\":22,\"height\":270,\"id\":193,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":968,\"y\":6064},{\"gid\":22,\"height\":270,\"id\":194,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":800,\"y\":5424},{\"gid\":22,\"height\":270,\"id\":195,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2400,\"y\":5480},{\"gid\":22,\"height\":270,\"id\":196,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2368,\"y\":6072},{\"gid\":22,\"height\":270,\"id\":197,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2328,\"y\":6720},{\"gid\":22,\"height\":270,\"id\":198,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2584,\"y\":7280},{\"gid\":22,\"height\":270,\"id\":199,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2488,\"y\":6424},{\"gid\":22,\"height\":270,\"id\":200,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2536,\"y\":6984},{\"gid\":22,\"height\":270,\"id\":201,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2200,\"y\":5768},{\"gid\":22,\"height\":270,\"id\":202,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2160,\"y\":4888},{\"gid\":22,\"height\":270,\"id\":203,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1552,\"y\":4608},{\"gid\":22,\"height\":270,\"id\":204,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1960,\"y\":4528},{\"gid\":22,\"height\":270,\"id\":205,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1792,\"y\":4896},{\"gid\":22,\"height\":270,\"id\":206,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2032,\"y\":3984},{\"gid\":22,\"height\":270,\"id\":207,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1888,\"y\":5992},{\"gid\":22,\"height\":270,\"id\":208,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1792,\"y\":5392},{\"gid\":22,\"height\":270,\"id\":209,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1376,\"y\":5904},{\"gid\":22,\"height\":270,\"id\":210,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1344,\"y\":6664},{\"gid\":22,\"height\":270,\"id\":211,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1704,\"y\":6912},{\"gid\":22,\"height\":270,\"id\":212,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1736,\"y\":6464},{\"gid\":22,\"height\":270,\"id\":213,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2000,\"y\":6344},{\"gid\":22,\"height\":270,\"id\":214,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1224,\"y\":6344},{\"gid\":22,\"height\":270,\"id\":215,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":904,\"y\":6512},{\"gid\":22,\"height\":270,\"id\":216,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":520,\"y\":6264},{\"gid\":22,\"height\":270,\"id\":217,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":320,\"y\":7296},{\"gid\":22,\"height\":270,\"id\":218,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":904,\"y\":7112},{\"gid\":22,\"height\":270,\"id\":219,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1040,\"y\":7352},{\"gid\":22,\"height\":270,\"id\":220,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":736,\"y\":7872},{\"gid\":22,\"height\":270,\"id\":221,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":328,\"y\":7920},{\"gid\":22,\"height\":270,\"id\":222,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":392,\"y\":8416},{\"gid\":22,\"height\":270,\"id\":223,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":472,\"y\":8736},{\"gid\":22,\"height\":270,\"id\":224,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":176,\"y\":8904},{\"gid\":22,\"height\":270,\"id\":225,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1016,\"y\":8496},{\"gid\":22,\"height\":270,\"id\":226,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":816,\"y\":8136},{\"gid\":22,\"height\":270,\"id\":227,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1312,\"y\":7856},{\"gid\":22,\"height\":270,\"id\":228,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":696,\"y\":7456},{\"gid\":22,\"height\":270,\"id\":229,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1456,\"y\":8152},{\"gid\":22,\"height\":270,\"id\":230,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1976,\"y\":7704},{\"gid\":22,\"height\":270,\"id\":231,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1528,\"y\":7192},{\"gid\":22,\"height\":270,\"id\":232,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2064,\"y\":7184},{\"gid\":30,\"height\":87,\"id\":233,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1008.5,\"y\":588.5},{\"gid\":30,\"height\":87,\"id\":234,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":808.5,\"y\":680.5},{\"gid\":30,\"height\":87,\"id\":235,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":920.5,\"y\":844.5},{\"gid\":30,\"height\":87,\"id\":236,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":544.5,\"y\":968.5},{\"gid\":30,\"height\":87,\"id\":237,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":760.5,\"y\":1296.5},{\"gid\":30,\"height\":87,\"id\":238,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":980.5,\"y\":1800.5},{\"gid\":30,\"height\":87,\"id\":239,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1132.5,\"y\":2164.5},{\"gid\":30,\"height\":87,\"id\":240,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":660.5,\"y\":2076.5},{\"gid\":30,\"height\":87,\"id\":242,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1644.5,\"y\":2272.5},{\"gid\":30,\"height\":87,\"id\":244,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2208.5,\"y\":2848.5},{\"gid\":30,\"height\":87,\"id\":245,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1820.5,\"y\":2748.5},{\"gid\":30,\"height\":87,\"id\":246,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1872.5,\"y\":2248.5},{\"gid\":30,\"height\":87,\"id\":252,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1296.5,\"y\":1904.5},{\"gid\":30,\"height\":87,\"id\":254,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1976.5,\"y\":2664.5},{\"gid\":30,\"height\":87,\"id\":255,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":2300.5,\"y\":3192.5},{\"gid\":30,\"height\":87,\"id\":256,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":1352.01515151515,\"y\":2145.95454545455},{\"gid\":30,\"height\":87,\"id\":257,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3318.68181818182,\"y\":2812.62121212121},{\"gid\":30,\"height\":87,\"id\":258,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3271.28787878788,\"y\":2411.40909090909},{\"gid\":30,\"height\":87,\"id\":259,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3230.31818181818,\"y\":2087.04545454545},{\"gid\":30,\"height\":87,\"id\":260,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3203.5303030303,\"y\":1870.19696969697},{\"gid\":30,\"height\":87,\"id\":261,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3497.4696969697,\"y\":1948.98484848485},{\"gid\":30,\"height\":87,\"id\":262,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":3712.62121212121,\"y\":1952.01515151515},{\"gid\":29,\"height\":71,\"id\":264,\"name\":\"\",\"rotation\":285.381777714888,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3355.51515151515,\"y\":1834.48484848485},{\"gid\":29,\"height\":71,\"id\":265,\"name\":\"\",\"rotation\":280.373383245647,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":3467.87878787879,\"y\":1758.18181818182},{\"gid\":22,\"height\":270,\"id\":266,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3664,\"y\":2692},{\"gid\":22,\"height\":270,\"id\":267,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4064,\"y\":2768},{\"gid\":22,\"height\":270,\"id\":268,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4296,\"y\":2520},{\"gid\":22,\"height\":270,\"id\":269,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5892,\"y\":3236},{\"gid\":22,\"height\":270,\"id\":270,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6344,\"y\":3888},{\"gid\":22,\"height\":270,\"id\":271,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6656,\"y\":4284},{\"gid\":22,\"height\":270,\"id\":272,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6316,\"y\":4388},{\"gid\":22,\"height\":270,\"id\":273,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4836,\"y\":2824},{\"gid\":22,\"height\":270,\"id\":275,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4464,\"y\":2968},{\"gid\":22,\"height\":270,\"id\":276,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3560,\"y\":3088},{\"gid\":22,\"height\":270,\"id\":277,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4020,\"y\":3184},{\"gid\":22,\"height\":270,\"id\":278,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3516,\"y\":3608},{\"gid\":22,\"height\":270,\"id\":279,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3740,\"y\":3980},{\"gid\":22,\"height\":270,\"id\":280,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3808,\"y\":4384},{\"gid\":22,\"height\":270,\"id\":281,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4732,\"y\":4156},{\"gid\":22,\"height\":270,\"id\":282,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4232,\"y\":3928},{\"gid\":22,\"height\":270,\"id\":283,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4156,\"y\":3564},{\"gid\":22,\"height\":270,\"id\":284,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4468,\"y\":3284},{\"gid\":22,\"height\":270,\"id\":285,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4256,\"y\":4264},{\"gid\":22,\"height\":270,\"id\":286,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2636,\"y\":5208},{\"gid\":22,\"height\":270,\"id\":287,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3656,\"y\":632},{\"gid\":22,\"height\":270,\"id\":288,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4144,\"y\":664},{\"gid\":22,\"height\":270,\"id\":289,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4616,\"y\":784},{\"gid\":22,\"height\":270,\"id\":290,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5184,\"y\":768},{\"gid\":22,\"height\":270,\"id\":292,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6400,\"y\":592},{\"gid\":22,\"height\":270,\"id\":293,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7554.54545454545,\"y\":469.69696969697},{\"gid\":22,\"height\":270,\"id\":294,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8836.36363636364,\"y\":348.484848484848},{\"gid\":22,\"height\":270,\"id\":295,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10227.2727272727,\"y\":554.545454545455},{\"gid\":22,\"height\":270,\"id\":296,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10972.7272727273,\"y\":1078.78787878788},{\"gid\":22,\"height\":270,\"id\":297,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11333.3333333333,\"y\":1866.66666666667},{\"gid\":22,\"height\":270,\"id\":298,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11672.7272727273,\"y\":2490.90909090909},{\"gid\":22,\"height\":270,\"id\":299,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11696,\"y\":3352},{\"gid\":22,\"height\":270,\"id\":300,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11648,\"y\":2864},{\"gid\":22,\"height\":270,\"id\":301,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11472,\"y\":2144},{\"gid\":22,\"height\":270,\"id\":302,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11072,\"y\":1480},{\"gid\":22,\"height\":270,\"id\":303,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10656,\"y\":704},{\"gid\":31,\"height\":142,\"id\":307,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9832,\"y\":432},{\"gid\":31,\"height\":142,\"id\":308,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9304,\"y\":464},{\"gid\":31,\"height\":142,\"id\":309,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8536,\"y\":360},{\"gid\":31,\"height\":142,\"id\":310,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8200,\"y\":280},{\"gid\":31,\"height\":142,\"id\":311,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7944,\"y\":432},{\"gid\":31,\"height\":142,\"id\":312,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7200,\"y\":472},{\"gid\":31,\"height\":142,\"id\":313,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6712,\"y\":568},{\"gid\":30,\"height\":87,\"id\":314,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6936.5,\"y\":472.5},{\"gid\":30,\"height\":87,\"id\":315,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6664.5,\"y\":352.5},{\"gid\":30,\"height\":87,\"id\":316,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7352.5,\"y\":296.5},{\"gid\":30,\"height\":87,\"id\":317,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7808.5,\"y\":544.5},{\"gid\":30,\"height\":87,\"id\":318,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8320.5,\"y\":464.5},{\"gid\":30,\"height\":87,\"id\":319,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9624.5,\"y\":576.5},{\"gid\":30,\"height\":87,\"id\":320,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":10728.5,\"y\":1008.5},{\"gid\":22,\"height\":270,\"id\":321,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5048,\"y\":384},{\"gid\":22,\"height\":270,\"id\":322,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5536,\"y\":472},{\"gid\":22,\"height\":270,\"id\":323,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4608,\"y\":408},{\"gid\":22,\"height\":270,\"id\":324,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3392,\"y\":256},{\"gid\":22,\"height\":270,\"id\":325,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3816,\"y\":168},{\"gid\":22,\"height\":270,\"id\":327,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4160,\"y\":344},{\"gid\":22,\"height\":270,\"id\":328,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5584,\"y\":168},{\"gid\":22,\"height\":270,\"id\":329,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6104,\"y\":304},{\"gid\":22,\"height\":270,\"id\":330,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7000,\"y\":176},{\"gid\":22,\"height\":270,\"id\":331,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7808,\"y\":184},{\"gid\":22,\"height\":270,\"id\":332,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8544,\"y\":152},{\"gid\":22,\"height\":270,\"id\":333,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9200,\"y\":184},{\"gid\":22,\"height\":270,\"id\":334,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9648,\"y\":248},{\"gid\":22,\"height\":270,\"id\":335,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10504,\"y\":176},{\"gid\":22,\"height\":270,\"id\":336,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11000,\"y\":592},{\"gid\":22,\"height\":270,\"id\":337,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11552,\"y\":400},{\"gid\":22,\"height\":270,\"id\":338,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11600,\"y\":1184},{\"gid\":22,\"height\":270,\"id\":339,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11352,\"y\":864},{\"gid\":22,\"height\":270,\"id\":340,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12088,\"y\":840},{\"gid\":22,\"height\":270,\"id\":341,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12168,\"y\":1824},{\"gid\":22,\"height\":270,\"id\":342,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12000,\"y\":2680},{\"gid\":22,\"height\":270,\"id\":343,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12016,\"y\":2328},{\"gid\":22,\"height\":270,\"id\":344,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11768,\"y\":1800},{\"gid\":22,\"height\":270,\"id\":345,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12312,\"y\":1360},{\"gid\":22,\"height\":270,\"id\":346,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11064,\"y\":192},{\"gid\":22,\"height\":270,\"id\":347,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12616,\"y\":256},{\"gid\":22,\"height\":270,\"id\":348,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12752,\"y\":880},{\"gid\":22,\"height\":270,\"id\":349,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12000,\"y\":304},{\"gid\":22,\"height\":270,\"id\":350,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13360,\"y\":336},{\"gid\":22,\"height\":270,\"id\":351,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13008,\"y\":528},{\"gid\":22,\"height\":270,\"id\":352,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12416,\"y\":640},{\"gid\":22,\"height\":270,\"id\":354,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11792,\"y\":772},{\"gid\":22,\"height\":270,\"id\":355,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10096,\"y\":248},{\"gid\":22,\"height\":270,\"id\":357,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6442.42424242424,\"y\":239.393939393939},{\"gid\":22,\"height\":270,\"id\":358,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5824.24242424242,\"y\":463.636363636364},{\"gid\":22,\"height\":270,\"id\":359,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5542.42424242424,\"y\":803.030303030303},{\"gid\":22,\"height\":270,\"id\":360,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4878.78787878788,\"y\":630.30303030303},{\"gid\":31,\"height\":142,\"id\":362,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":4920,\"y\":888},{\"gid\":30,\"height\":87,\"id\":364,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5704.5,\"y\":1984.5},{\"gid\":30,\"height\":87,\"id\":365,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5936.5,\"y\":1816.5},{\"gid\":30,\"height\":87,\"id\":366,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6344.5,\"y\":1480.5},{\"gid\":30,\"height\":87,\"id\":367,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6872.5,\"y\":1488.5},{\"gid\":30,\"height\":87,\"id\":368,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7272.5,\"y\":1528.5},{\"gid\":30,\"height\":87,\"id\":369,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7033.83333333333,\"y\":1682.31818181818},{\"gid\":30,\"height\":87,\"id\":371,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6594.43939393939,\"y\":1545.95454545455},{\"gid\":30,\"height\":87,\"id\":372,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6258.07575757576,\"y\":1773.22727272727},{\"gid\":30,\"height\":87,\"id\":373,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7455.04545454545,\"y\":1300.5},{\"gid\":30,\"height\":87,\"id\":374,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7582.31818181818,\"y\":1458.07575757576},{\"gid\":30,\"height\":87,\"id\":375,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8058.07575757576,\"y\":1273.22727272727},{\"gid\":30,\"height\":87,\"id\":376,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8406.56060606061,\"y\":1309.59090909091},{\"gid\":30,\"height\":87,\"id\":377,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8182.31818181818,\"y\":1470.19696969697},{\"gid\":30,\"height\":87,\"id\":378,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9006.56060606061,\"y\":1358.07575757576},{\"gid\":30,\"height\":87,\"id\":379,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9206.56060606061,\"y\":1718.68181818182},{\"gid\":30,\"height\":87,\"id\":380,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9392.5,\"y\":1456.5},{\"gid\":30,\"height\":87,\"id\":381,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9664.5,\"y\":1872.5},{\"gid\":30,\"height\":87,\"id\":383,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":10120.5,\"y\":2768.5},{\"gid\":30,\"height\":87,\"id\":385,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8596.5,\"y\":3334.5},{\"gid\":30,\"height\":87,\"id\":386,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9024.5,\"y\":3664.5},{\"gid\":30,\"height\":87,\"id\":387,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9464.5,\"y\":3392.5},{\"gid\":30,\"height\":87,\"id\":388,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8952.5,\"y\":3064.5},{\"gid\":30,\"height\":87,\"id\":389,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8936.5,\"y\":3360.5},{\"gid\":30,\"height\":87,\"id\":390,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8876.5,\"y\":4126.5},{\"gid\":30,\"height\":87,\"id\":391,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8600.5,\"y\":3840.5},{\"gid\":30,\"height\":87,\"id\":392,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8730.5,\"y\":3570.5},{\"gid\":30,\"height\":87,\"id\":393,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9544.5,\"y\":3136.5},{\"gid\":30,\"height\":87,\"id\":395,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9592.5,\"y\":2752.5},{\"gid\":31,\"height\":142,\"id\":396,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9176,\"y\":3128},{\"gid\":31,\"height\":142,\"id\":397,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9252,\"y\":1988},{\"gid\":31,\"height\":142,\"id\":398,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8636,\"y\":1272},{\"gid\":31,\"height\":142,\"id\":399,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":7772,\"y\":1416},{\"gid\":31,\"height\":142,\"id\":400,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6568,\"y\":1768},{\"gid\":31,\"height\":142,\"id\":401,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":6204,\"y\":2052},{\"gid\":22,\"height\":270,\"id\":402,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5956,\"y\":2088},{\"gid\":22,\"height\":270,\"id\":403,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6828,\"y\":1780},{\"gid\":22,\"height\":270,\"id\":404,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9464,\"y\":1688},{\"gid\":22,\"height\":270,\"id\":405,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9180,\"y\":1496},{\"gid\":22,\"height\":270,\"id\":407,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9972,\"y\":2584},{\"gid\":22,\"height\":270,\"id\":408,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10272,\"y\":3096},{\"gid\":22,\"height\":270,\"id\":409,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10164,\"y\":3472},{\"gid\":22,\"height\":270,\"id\":410,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9984,\"y\":2992},{\"gid\":22,\"height\":270,\"id\":411,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9780,\"y\":3344},{\"gid\":22,\"height\":270,\"id\":412,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9344,\"y\":3752},{\"gid\":22,\"height\":270,\"id\":413,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9236,\"y\":3460},{\"gid\":22,\"height\":270,\"id\":414,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8962,\"y\":3920},{\"gid\":22,\"height\":270,\"id\":415,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7788,\"y\":3888},{\"gid\":22,\"height\":270,\"id\":416,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7880,\"y\":4240},{\"gid\":22,\"height\":270,\"id\":417,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9224,\"y\":3976},{\"gid\":22,\"height\":270,\"id\":419,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7632,\"y\":3580},{\"gid\":22,\"height\":270,\"id\":420,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8432,\"y\":3632},{\"gid\":22,\"height\":270,\"id\":423,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9404,\"y\":2920},{\"gid\":22,\"height\":270,\"id\":424,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9712,\"y\":2948},{\"gid\":30,\"height\":87,\"id\":425,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8732.5,\"y\":3000.5},{\"gid\":30,\"height\":87,\"id\":426,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9140.5,\"y\":2808.5},{\"gid\":31,\"height\":142,\"id\":428,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9336,\"y\":2640},{\"gid\":31,\"height\":142,\"id\":429,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9740,\"y\":2652},{\"gid\":22,\"height\":270,\"id\":430,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8812,\"y\":1372},{\"gid\":22,\"height\":270,\"id\":431,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7140,\"y\":1328},{\"gid\":22,\"height\":270,\"id\":432,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6124,\"y\":1612},{\"gid\":22,\"height\":270,\"id\":433,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6136,\"y\":672},{\"gid\":22,\"height\":270,\"id\":434,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5864,\"y\":764},{\"gid\":29,\"height\":71,\"id\":435,\"name\":\"\",\"rotation\":9.61929873142567,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7324,\"y\":2940.5},{\"gid\":29,\"height\":71,\"id\":436,\"name\":\"\",\"rotation\":31.8579310471801,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7158,\"y\":2885.16666666667},{\"gid\":29,\"height\":71,\"id\":437,\"name\":\"\",\"rotation\":67.3449823410951,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7027.33333333333,\"y\":2764.5},{\"gid\":29,\"height\":71,\"id\":438,\"name\":\"\",\"rotation\":12.776185390363,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7322.66666666667,\"y\":2706.19696969697},{\"gid\":29,\"height\":71,\"id\":439,\"name\":\"\",\"rotation\":53.7465800620026,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7180.12121212121,\"y\":2614.13636363636},{\"gid\":22,\"height\":270,\"id\":441,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8643.63636363636,\"y\":4043.39393939394},{\"gid\":22,\"height\":270,\"id\":444,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3968,\"y\":6620},{\"gid\":22,\"height\":270,\"id\":445,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3704,\"y\":6800},{\"gid\":22,\"height\":270,\"id\":446,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3400,\"y\":6604},{\"gid\":22,\"height\":270,\"id\":447,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3708,\"y\":5280},{\"gid\":22,\"height\":270,\"id\":448,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4256,\"y\":4972},{\"gid\":22,\"height\":270,\"id\":449,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4740,\"y\":4952},{\"gid\":22,\"height\":270,\"id\":451,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5576,\"y\":5044},{\"gid\":22,\"height\":270,\"id\":455,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10392,\"y\":4452},{\"gid\":22,\"height\":270,\"id\":456,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10568,\"y\":4704},{\"gid\":22,\"height\":270,\"id\":457,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10268,\"y\":4892},{\"gid\":22,\"height\":270,\"id\":458,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8112,\"y\":5644},{\"gid\":22,\"height\":270,\"id\":459,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8128,\"y\":5292},{\"gid\":22,\"height\":270,\"id\":460,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8400,\"y\":5160},{\"gid\":22,\"height\":270,\"id\":461,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9120,\"y\":5004},{\"gid\":22,\"height\":270,\"id\":462,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9496,\"y\":4872},{\"gid\":22,\"height\":270,\"id\":463,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10036,\"y\":4656},{\"gid\":22,\"height\":270,\"id\":464,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9796,\"y\":5044},{\"gid\":31,\"height\":142,\"id\":465,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9736,\"y\":5348},{\"gid\":31,\"height\":142,\"id\":466,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9452,\"y\":5180},{\"gid\":31,\"height\":142,\"id\":467,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8856,\"y\":5336},{\"gid\":31,\"height\":142,\"id\":468,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8504,\"y\":5628},{\"gid\":31,\"height\":142,\"id\":471,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":8800,\"y\":5600},{\"gid\":31,\"height\":142,\"id\":472,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9212,\"y\":5328},{\"gid\":31,\"height\":142,\"id\":473,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":9556,\"y\":5436},{\"gid\":22,\"height\":270,\"id\":475,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8772,\"y\":5044},{\"gid\":22,\"height\":270,\"id\":476,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8608,\"y\":5376},{\"gid\":22,\"height\":270,\"id\":477,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10060,\"y\":5096},{\"gid\":22,\"height\":270,\"id\":482,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2366.66666666667,\"y\":7615.15151515152},{\"gid\":22,\"height\":270,\"id\":483,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1821.21212121212,\"y\":8024.24242424242},{\"gid\":22,\"height\":270,\"id\":486,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12352,\"y\":5280},{\"gid\":22,\"height\":270,\"id\":487,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12416,\"y\":5648},{\"gid\":22,\"height\":270,\"id\":488,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12472,\"y\":6184},{\"gid\":22,\"height\":270,\"id\":489,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12432,\"y\":5896},{\"gid\":22,\"height\":270,\"id\":491,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12496,\"y\":6536},{\"gid\":22,\"height\":270,\"id\":492,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12384,\"y\":6888},{\"gid\":22,\"height\":270,\"id\":493,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12360,\"y\":7328},{\"gid\":22,\"height\":270,\"id\":494,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12200,\"y\":7800},{\"gid\":22,\"height\":270,\"id\":495,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12168,\"y\":8192},{\"gid\":22,\"height\":270,\"id\":496,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11952,\"y\":8576},{\"gid\":22,\"height\":270,\"id\":497,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11916,\"y\":8884},{\"gid\":22,\"height\":270,\"id\":498,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11656,\"y\":9484},{\"gid\":22,\"height\":270,\"id\":499,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11560,\"y\":9768},{\"gid\":22,\"height\":270,\"id\":500,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11312,\"y\":10040},{\"gid\":22,\"height\":270,\"id\":501,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11112,\"y\":10336},{\"gid\":22,\"height\":270,\"id\":502,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11616,\"y\":10304},{\"gid\":22,\"height\":270,\"id\":503,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11884,\"y\":10516},{\"gid\":22,\"height\":270,\"id\":504,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12460,\"y\":10916},{\"gid\":22,\"height\":270,\"id\":505,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12792,\"y\":11020},{\"gid\":22,\"height\":270,\"id\":506,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11864,\"y\":9888},{\"gid\":22,\"height\":270,\"id\":507,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12018.4242424242,\"y\":10165.9393939394},{\"gid\":22,\"height\":270,\"id\":508,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12580,\"y\":10560},{\"gid\":22,\"height\":270,\"id\":509,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13248,\"y\":10904},{\"gid\":22,\"height\":270,\"id\":510,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12920,\"y\":10576},{\"gid\":22,\"height\":270,\"id\":511,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12896,\"y\":10000},{\"gid\":22,\"height\":270,\"id\":512,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12670.7878787879,\"y\":9738.18181818182},{\"gid\":22,\"height\":270,\"id\":513,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12360,\"y\":9128},{\"gid\":22,\"height\":270,\"id\":514,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12576,\"y\":8608},{\"gid\":22,\"height\":270,\"id\":515,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12752,\"y\":9352},{\"gid\":22,\"height\":270,\"id\":516,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13304,\"y\":9944},{\"gid\":22,\"height\":270,\"id\":517,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13456,\"y\":10520},{\"gid\":22,\"height\":270,\"id\":518,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13920,\"y\":11216},{\"gid\":22,\"height\":270,\"id\":519,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13808,\"y\":10208},{\"gid\":22,\"height\":270,\"id\":520,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13120,\"y\":10240},{\"gid\":22,\"height\":270,\"id\":521,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13248,\"y\":8920},{\"gid\":22,\"height\":270,\"id\":522,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13712,\"y\":9488},{\"gid\":22,\"height\":270,\"id\":523,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13032,\"y\":9496},{\"gid\":22,\"height\":270,\"id\":524,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12856,\"y\":8800},{\"gid\":22,\"height\":270,\"id\":525,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12256,\"y\":8864},{\"gid\":22,\"height\":270,\"id\":526,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12808,\"y\":8248},{\"gid\":22,\"height\":270,\"id\":527,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13008,\"y\":9152},{\"gid\":22,\"height\":270,\"id\":528,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12680,\"y\":9032},{\"gid\":22,\"height\":270,\"id\":529,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13344,\"y\":9376},{\"gid\":22,\"height\":270,\"id\":530,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13568,\"y\":9776},{\"gid\":22,\"height\":270,\"id\":531,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13744,\"y\":8600},{\"gid\":22,\"height\":270,\"id\":532,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12728,\"y\":7816},{\"gid\":22,\"height\":270,\"id\":534,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12488,\"y\":8112},{\"gid\":22,\"height\":270,\"id\":535,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13736,\"y\":7912},{\"gid\":22,\"height\":270,\"id\":536,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13320,\"y\":8280},{\"gid\":22,\"height\":270,\"id\":537,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13048,\"y\":7336},{\"gid\":22,\"height\":270,\"id\":538,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12744,\"y\":7232},{\"gid\":22,\"height\":270,\"id\":539,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13072,\"y\":6392},{\"gid\":22,\"height\":270,\"id\":540,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12952,\"y\":5864},{\"gid\":22,\"height\":270,\"id\":541,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12728,\"y\":4976},{\"gid\":22,\"height\":270,\"id\":542,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13208,\"y\":4200},{\"gid\":22,\"height\":270,\"id\":543,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13696,\"y\":3288},{\"gid\":22,\"height\":270,\"id\":544,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13856,\"y\":2512},{\"gid\":22,\"height\":270,\"id\":545,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13376,\"y\":3480},{\"gid\":22,\"height\":270,\"id\":546,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12968,\"y\":4640},{\"gid\":22,\"height\":270,\"id\":547,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13656,\"y\":3928},{\"gid\":22,\"height\":270,\"id\":548,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13816,\"y\":4776},{\"gid\":22,\"height\":270,\"id\":549,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13512,\"y\":4608},{\"gid\":22,\"height\":270,\"id\":550,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13792,\"y\":4288},{\"gid\":22,\"height\":270,\"id\":551,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13128,\"y\":5304},{\"gid\":22,\"height\":270,\"id\":552,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13288,\"y\":4984},{\"gid\":22,\"height\":270,\"id\":553,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12760,\"y\":5520},{\"gid\":22,\"height\":270,\"id\":554,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13472,\"y\":5944},{\"gid\":22,\"height\":270,\"id\":555,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13520,\"y\":6952},{\"gid\":22,\"height\":270,\"id\":556,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12880,\"y\":6872},{\"gid\":22,\"height\":270,\"id\":557,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12752,\"y\":6240},{\"gid\":22,\"height\":270,\"id\":558,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13672,\"y\":5032},{\"gid\":22,\"height\":270,\"id\":559,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13248,\"y\":5712},{\"gid\":22,\"height\":270,\"id\":560,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13744,\"y\":6696},{\"gid\":22,\"height\":270,\"id\":561,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13144,\"y\":7808},{\"gid\":22,\"height\":270,\"id\":562,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13440,\"y\":7352},{\"gid\":22,\"height\":270,\"id\":563,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13168,\"y\":6736},{\"gid\":22,\"height\":270,\"id\":564,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13808,\"y\":5496},{\"gid\":30,\"height\":87,\"id\":565,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11440.5,\"y\":11336.5},{\"gid\":30,\"height\":87,\"id\":566,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11712.5,\"y\":11456.5},{\"gid\":30,\"height\":87,\"id\":569,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11788.5,\"y\":10839.1666666667},{\"gid\":30,\"height\":87,\"id\":570,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11480.5,\"y\":10640.5},{\"gid\":30,\"height\":87,\"id\":571,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11168.5,\"y\":10696.5},{\"gid\":30,\"height\":87,\"id\":572,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11296.5,\"y\":10500.5},{\"gid\":30,\"height\":87,\"id\":573,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11795.1666666667,\"y\":11144.5},{\"gid\":30,\"height\":87,\"id\":574,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11932.5,\"y\":11600.5},{\"gid\":30,\"height\":87,\"id\":575,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11532.5,\"y\":11604.5},{\"gid\":30,\"height\":87,\"id\":576,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":11704.5,\"y\":11744.5},{\"gid\":22,\"height\":270,\"id\":577,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12390,\"y\":11200},{\"gid\":22,\"height\":270,\"id\":578,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12616,\"y\":11436},{\"gid\":22,\"height\":270,\"id\":579,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13224,\"y\":11468},{\"gid\":22,\"height\":270,\"id\":580,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13104,\"y\":11164},{\"gid\":22,\"height\":270,\"id\":581,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12864,\"y\":11732},{\"gid\":22,\"height\":270,\"id\":582,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13336,\"y\":12132},{\"gid\":22,\"height\":270,\"id\":583,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13872,\"y\":12004},{\"gid\":22,\"height\":270,\"id\":584,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13688,\"y\":12564},{\"gid\":22,\"height\":270,\"id\":585,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13626,\"y\":12224},{\"gid\":22,\"height\":270,\"id\":586,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13856,\"y\":12892},{\"gid\":22,\"height\":270,\"id\":587,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13472,\"y\":12994},{\"gid\":22,\"height\":270,\"id\":588,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13340,\"y\":13300},{\"gid\":22,\"height\":270,\"id\":589,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13924,\"y\":13520},{\"gid\":22,\"height\":270,\"id\":590,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13752,\"y\":13208},{\"gid\":22,\"height\":270,\"id\":591,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13396,\"y\":13764},{\"gid\":22,\"height\":270,\"id\":592,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12936,\"y\":13316},{\"gid\":22,\"height\":270,\"id\":593,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12328,\"y\":13588},{\"gid\":22,\"height\":270,\"id\":594,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11620,\"y\":13500},{\"gid\":22,\"height\":270,\"id\":595,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12064,\"y\":13416},{\"gid\":22,\"height\":270,\"id\":596,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11816,\"y\":13884},{\"gid\":22,\"height\":270,\"id\":597,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12668,\"y\":13876},{\"gid\":22,\"height\":270,\"id\":598,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13000,\"y\":13656},{\"gid\":22,\"height\":270,\"id\":599,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":12596,\"y\":13404},{\"gid\":22,\"height\":270,\"id\":600,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":13576,\"y\":11856},{\"gid\":29,\"height\":71,\"id\":601,\"name\":\"\",\"rotation\":273.195083979416,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4037.33333333333,\"y\":2395.16666666666},{\"gid\":29,\"height\":71,\"id\":602,\"name\":\"\",\"rotation\":256.469577316687,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4014.78787878788,\"y\":2090.68181818182},{\"gid\":29,\"height\":71,\"id\":603,\"name\":\"\",\"rotation\":68.4666132098636,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":11018.6060606061,\"y\":11126.1363636364},{\"gid\":29,\"height\":71,\"id\":604,\"name\":\"\",\"rotation\":106.887433690565,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":11043.3333333333,\"y\":10817.8333333333},{\"gid\":29,\"height\":71,\"id\":605,\"name\":\"\",\"rotation\":114.607680221278,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":11383.9090909091,\"y\":11527.5909090909},{\"gid\":29,\"height\":71,\"id\":606,\"name\":\"\",\"rotation\":99.0134210934015,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":11278.6363636364,\"y\":11610.9242424242},{\"gid\":22,\"height\":270,\"id\":607,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10332,\"y\":10056},{\"gid\":22,\"height\":270,\"id\":608,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9948,\"y\":9888},{\"gid\":22,\"height\":270,\"id\":609,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9612,\"y\":9720},{\"gid\":22,\"height\":270,\"id\":610,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9296,\"y\":9524},{\"gid\":22,\"height\":270,\"id\":611,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9668,\"y\":9324},{\"gid\":22,\"height\":270,\"id\":612,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10008,\"y\":9116},{\"gid\":22,\"height\":270,\"id\":613,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10580,\"y\":8936},{\"gid\":22,\"height\":270,\"id\":614,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10900,\"y\":8668},{\"gid\":22,\"height\":270,\"id\":615,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10928,\"y\":8968},{\"gid\":22,\"height\":270,\"id\":616,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10808,\"y\":9280},{\"gid\":22,\"height\":270,\"id\":617,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11084,\"y\":8468},{\"gid\":22,\"height\":270,\"id\":618,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10252,\"y\":8944},{\"gid\":22,\"height\":270,\"id\":619,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9872,\"y\":9520},{\"gid\":31,\"height\":142,\"id\":620,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":10256,\"y\":9764},{\"gid\":31,\"height\":142,\"id\":621,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":10128,\"y\":9504},{\"gid\":31,\"height\":142,\"id\":622,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":10272,\"y\":9244},{\"gid\":31,\"height\":142,\"id\":623,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":10552,\"y\":9300},{\"gid\":31,\"height\":142,\"id\":624,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":10736,\"y\":9484},{\"gid\":31,\"height\":142,\"id\":625,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":142,\"x\":10500,\"y\":9904},{\"gid\":22,\"height\":270,\"id\":627,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8354.54545454545,\"y\":8606.06060606061},{\"gid\":22,\"height\":270,\"id\":628,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8793.93939393939,\"y\":8581.81818181818},{\"gid\":22,\"height\":270,\"id\":629,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8627.27272727273,\"y\":8948.48484848485},{\"gid\":22,\"height\":270,\"id\":630,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9490.90909090909,\"y\":8542.42424242424},{\"gid\":22,\"height\":270,\"id\":631,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9569.69696969697,\"y\":8239.39393939394},{\"gid\":22,\"height\":270,\"id\":632,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10281.8181818182,\"y\":8030.30303030303},{\"gid\":22,\"height\":270,\"id\":634,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10603.0303030303,\"y\":8003.0303030303},{\"gid\":22,\"height\":270,\"id\":635,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10527.2727272727,\"y\":7696.9696969697},{\"gid\":22,\"height\":270,\"id\":636,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10960.6060606061,\"y\":7496.9696969697},{\"gid\":22,\"height\":270,\"id\":637,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11360.6060606061,\"y\":7403.0303030303},{\"gid\":22,\"height\":270,\"id\":638,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10809.0909090909,\"y\":7751.51515151515},{\"gid\":22,\"height\":270,\"id\":640,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11630.303030303,\"y\":7030.30303030303},{\"gid\":22,\"height\":270,\"id\":641,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11633.3333333333,\"y\":6430.30303030303},{\"gid\":22,\"height\":270,\"id\":642,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11421.2121212121,\"y\":5969.69696969697},{\"gid\":22,\"height\":270,\"id\":643,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10512.1212121212,\"y\":6481.81818181818},{\"gid\":22,\"height\":270,\"id\":644,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10518.1818181818,\"y\":6927.27272727273},{\"gid\":22,\"height\":270,\"id\":645,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10542.4242424242,\"y\":7339.39393939394},{\"gid\":22,\"height\":270,\"id\":646,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10996.9696969697,\"y\":7066.66666666667},{\"gid\":22,\"height\":270,\"id\":647,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10830.303030303,\"y\":6727.27272727273},{\"gid\":22,\"height\":270,\"id\":648,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11130.303030303,\"y\":6403.0303030303},{\"gid\":22,\"height\":270,\"id\":649,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":11272.7272727273,\"y\":6851.51515151515},{\"gid\":30,\"height\":87,\"id\":650,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":10170.196969697,\"y\":6676.25757575758},{\"gid\":30,\"height\":87,\"id\":651,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":10109.5909090909,\"y\":6945.95454545455},{\"gid\":30,\"height\":87,\"id\":652,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9664.13636363636,\"y\":6909.59090909091},{\"gid\":30,\"height\":87,\"id\":653,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9158.07575757576,\"y\":6942.92424242424},{\"gid\":30,\"height\":87,\"id\":657,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8915.65151515152,\"y\":6870.19696969697},{\"gid\":30,\"height\":87,\"id\":658,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":9382.31818181818,\"y\":6821.71212121212},{\"gid\":28,\"height\":140,\"id\":659,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7770,\"y\":7210},{\"gid\":28,\"height\":140,\"id\":660,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7840,\"y\":7350},{\"gid\":28,\"height\":140,\"id\":661,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7140,\"y\":7210},{\"gid\":28,\"height\":140,\"id\":662,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7070,\"y\":7350},{\"gid\":28,\"height\":140,\"id\":663,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7140,\"y\":5530},{\"gid\":28,\"height\":140,\"id\":664,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7770,\"y\":5530},{\"gid\":28,\"height\":140,\"id\":665,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7840,\"y\":5390},{\"gid\":28,\"height\":140,\"id\":666,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7070,\"y\":5390},{\"gid\":29,\"height\":71,\"id\":667,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7318.33333333333,\"y\":5701.5},{\"gid\":29,\"height\":71,\"id\":668,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7320.33333333333,\"y\":5875.5},{\"gid\":29,\"height\":71,\"id\":669,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7592,\"y\":7035},{\"gid\":29,\"height\":71,\"id\":670,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7592.66666666666,\"y\":6851.5},{\"gid\":22,\"height\":270,\"id\":671,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4252,\"y\":8536},{\"gid\":22,\"height\":270,\"id\":672,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4244,\"y\":8236},{\"gid\":22,\"height\":270,\"id\":673,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5688,\"y\":8860},{\"gid\":22,\"height\":270,\"id\":674,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7068,\"y\":8456},{\"gid\":22,\"height\":270,\"id\":675,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7008,\"y\":7960},{\"gid\":22,\"height\":270,\"id\":676,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6900,\"y\":7100},{\"gid\":30,\"height\":87,\"id\":677,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6384.5,\"y\":7116.5},{\"gid\":30,\"height\":87,\"id\":678,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6128.5,\"y\":7212.5},{\"gid\":30,\"height\":87,\"id\":679,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5280.5,\"y\":7532.5},{\"gid\":30,\"height\":87,\"id\":681,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7584.5,\"y\":10452.5},{\"gid\":30,\"height\":87,\"id\":682,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7344.5,\"y\":10136.5},{\"gid\":30,\"height\":87,\"id\":683,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7564.5,\"y\":10208.5},{\"gid\":30,\"height\":87,\"id\":684,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7572.5,\"y\":9904.5},{\"gid\":30,\"height\":87,\"id\":685,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7232.5,\"y\":9616.5},{\"gid\":30,\"height\":87,\"id\":686,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7120.5,\"y\":9440.5},{\"gid\":30,\"height\":87,\"id\":687,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7240.5,\"y\":9296.5},{\"gid\":30,\"height\":87,\"id\":688,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7508.5,\"y\":9240.5},{\"gid\":30,\"height\":87,\"id\":689,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7412.5,\"y\":9456.5},{\"gid\":30,\"height\":87,\"id\":690,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7592.5,\"y\":9644.5},{\"gid\":30,\"height\":87,\"id\":691,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7824.5,\"y\":9860.5},{\"gid\":30,\"height\":87,\"id\":693,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":8020.5,\"y\":10000.5},{\"gid\":30,\"height\":87,\"id\":694,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7812.5,\"y\":10284.5},{\"gid\":30,\"height\":87,\"id\":695,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":7876.5,\"y\":10556.5},{\"gid\":22,\"height\":270,\"id\":696,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8232,\"y\":10364},{\"gid\":22,\"height\":270,\"id\":697,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7410,\"y\":9754},{\"gid\":22,\"height\":270,\"id\":698,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7604,\"y\":9432},{\"gid\":22,\"height\":270,\"id\":699,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8036,\"y\":10900},{\"gid\":22,\"height\":270,\"id\":700,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8528,\"y\":11152},{\"gid\":22,\"height\":270,\"id\":701,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8444,\"y\":11696},{\"gid\":22,\"height\":270,\"id\":702,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8516,\"y\":12172},{\"gid\":22,\"height\":270,\"id\":703,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7964,\"y\":12508},{\"gid\":22,\"height\":270,\"id\":704,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8156,\"y\":12168},{\"gid\":22,\"height\":270,\"id\":705,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7576,\"y\":12592},{\"gid\":22,\"height\":270,\"id\":706,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7928,\"y\":11928},{\"gid\":22,\"height\":270,\"id\":707,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7884,\"y\":11468},{\"gid\":22,\"height\":270,\"id\":708,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8156,\"y\":11692},{\"gid\":22,\"height\":270,\"id\":709,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8220,\"y\":11320},{\"gid\":22,\"height\":270,\"id\":710,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8624,\"y\":10680},{\"gid\":22,\"height\":270,\"id\":712,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9584,\"y\":11048},{\"gid\":22,\"height\":270,\"id\":713,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9868,\"y\":11200},{\"gid\":22,\"height\":270,\"id\":714,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8868,\"y\":10912},{\"gid\":22,\"height\":270,\"id\":715,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8260,\"y\":10672},{\"gid\":22,\"height\":270,\"id\":716,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9124,\"y\":12596},{\"gid\":22,\"height\":270,\"id\":717,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9464,\"y\":12548},{\"gid\":22,\"height\":270,\"id\":718,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9888,\"y\":12552},{\"gid\":22,\"height\":270,\"id\":719,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10220,\"y\":12264},{\"gid\":22,\"height\":270,\"id\":720,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10232,\"y\":11856},{\"gid\":30,\"height\":87,\"id\":721,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6476.5,\"y\":10524.5},{\"gid\":30,\"height\":87,\"id\":722,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6356.5,\"y\":10700.5},{\"gid\":30,\"height\":87,\"id\":723,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6388.5,\"y\":10320.5},{\"gid\":30,\"height\":87,\"id\":724,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6024.5,\"y\":10152.5},{\"gid\":30,\"height\":87,\"id\":725,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5748.5,\"y\":10064.5},{\"gid\":30,\"height\":87,\"id\":726,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5948.5,\"y\":9776.5},{\"gid\":30,\"height\":87,\"id\":727,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":5668.5,\"y\":9668.5},{\"gid\":30,\"height\":87,\"id\":728,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6140.5,\"y\":9896.5},{\"gid\":30,\"height\":87,\"id\":729,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6308.5,\"y\":10044.5},{\"gid\":22,\"height\":270,\"id\":731,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6240,\"y\":10500},{\"gid\":22,\"height\":270,\"id\":732,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5816,\"y\":10316},{\"gid\":22,\"height\":270,\"id\":733,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5252,\"y\":9760},{\"gid\":22,\"height\":270,\"id\":734,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4512,\"y\":9412},{\"gid\":22,\"height\":270,\"id\":735,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4824,\"y\":9264},{\"gid\":22,\"height\":270,\"id\":736,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4840,\"y\":9748},{\"gid\":22,\"height\":270,\"id\":737,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5112,\"y\":9488},{\"gid\":22,\"height\":270,\"id\":738,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5272,\"y\":10300},{\"gid\":22,\"height\":270,\"id\":739,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5532,\"y\":9980},{\"gid\":22,\"height\":270,\"id\":740,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5540,\"y\":10548},{\"gid\":22,\"height\":270,\"id\":741,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5732,\"y\":10940},{\"gid\":22,\"height\":270,\"id\":742,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6072,\"y\":11544},{\"gid\":22,\"height\":270,\"id\":743,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6184,\"y\":12000},{\"gid\":22,\"height\":270,\"id\":744,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6436,\"y\":12268},{\"gid\":22,\"height\":270,\"id\":745,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6396,\"y\":11684},{\"gid\":22,\"height\":270,\"id\":746,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6280,\"y\":11160},{\"gid\":22,\"height\":270,\"id\":747,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5948,\"y\":10736},{\"gid\":30,\"height\":87,\"id\":748,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6444.5,\"y\":12576.5},{\"gid\":30,\"height\":87,\"id\":749,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6740.5,\"y\":12472.5},{\"gid\":30,\"height\":87,\"id\":750,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":85,\"x\":6832.5,\"y\":12704.5},{\"gid\":22,\"height\":270,\"id\":751,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5944,\"y\":11288},{\"gid\":22,\"height\":270,\"id\":752,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5044,\"y\":9992},{\"gid\":29,\"height\":71,\"id\":753,\"name\":\"\",\"rotation\":152.603752844251,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7284.84848484848,\"y\":2078.80303030303},{\"gid\":29,\"height\":71,\"id\":754,\"name\":\"\",\"rotation\":108.043643471929,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7169.81818181818,\"y\":2202.31818181818},{\"gid\":29,\"height\":71,\"id\":755,\"name\":\"\",\"rotation\":230.616651536249,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7281.33333333333,\"y\":10511.1666666667},{\"gid\":29,\"height\":71,\"id\":756,\"name\":\"\",\"rotation\":201.050163091064,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7180,\"y\":10387.1666666667},{\"gid\":29,\"height\":71,\"id\":757,\"name\":\"\",\"rotation\":185.744072197985,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7066.66666666667,\"y\":10283.1666666667},{\"gid\":29,\"height\":71,\"id\":758,\"name\":\"\",\"rotation\":166.657737962637,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6656,\"y\":10313.8333333333},{\"gid\":29,\"height\":71,\"id\":759,\"name\":\"\",\"rotation\":141.675630301315,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6584,\"y\":10441.8333333333},{\"gid\":29,\"height\":71,\"id\":760,\"name\":\"\",\"rotation\":145.652296523797,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7190.12121212121,\"y\":9868.65151515152},{\"gid\":29,\"height\":71,\"id\":761,\"name\":\"\",\"rotation\":124.074692264701,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7059,\"y\":9993.5},{\"gid\":22,\"height\":270,\"id\":762,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10440,\"y\":13104},{\"gid\":22,\"height\":270,\"id\":763,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10160,\"y\":13336},{\"gid\":22,\"height\":270,\"id\":764,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9752,\"y\":13344},{\"gid\":22,\"height\":270,\"id\":765,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10336,\"y\":13592},{\"gid\":22,\"height\":270,\"id\":766,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":10272,\"y\":13880},{\"gid\":22,\"height\":270,\"id\":767,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9944,\"y\":13920},{\"gid\":22,\"height\":270,\"id\":768,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9264,\"y\":13352},{\"gid\":22,\"height\":270,\"id\":770,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9515.15151515152,\"y\":13530.303030303},{\"gid\":22,\"height\":270,\"id\":771,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8951.51515151515,\"y\":13287.8787878788},{\"gid\":22,\"height\":270,\"id\":772,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8472.72727272727,\"y\":13348.4848484848},{\"gid\":22,\"height\":270,\"id\":773,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8030.30303030303,\"y\":13284.8484848485},{\"gid\":22,\"height\":270,\"id\":774,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7372.72727272727,\"y\":13333.3333333333},{\"gid\":22,\"height\":270,\"id\":775,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7721.21212121212,\"y\":13312.1212121212},{\"gid\":22,\"height\":270,\"id\":776,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6848.48484848485,\"y\":13303.0303030303},{\"gid\":22,\"height\":270,\"id\":777,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6187.87878787879,\"y\":13136.3636363636},{\"gid\":22,\"height\":270,\"id\":778,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5712.12121212121,\"y\":12860.6060606061},{\"gid\":22,\"height\":270,\"id\":779,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5472.72727272727,\"y\":12509.0909090909},{\"gid\":22,\"height\":270,\"id\":780,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5296.9696969697,\"y\":12133.3333333333},{\"gid\":22,\"height\":270,\"id\":781,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5178.78787878788,\"y\":11718.1818181818},{\"gid\":22,\"height\":270,\"id\":782,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4706.06060606061,\"y\":11387.8787878788},{\"gid\":22,\"height\":270,\"id\":783,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4875.75757575758,\"y\":11169.696969697},{\"gid\":22,\"height\":270,\"id\":784,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5090.90909090909,\"y\":11421.2121212121},{\"gid\":22,\"height\":270,\"id\":785,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4724.24242424242,\"y\":10839.3939393939},{\"gid\":22,\"height\":270,\"id\":786,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4351.51515151515,\"y\":10800},{\"gid\":22,\"height\":270,\"id\":788,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4472.72727272727,\"y\":10560.6060606061},{\"gid\":22,\"height\":270,\"id\":789,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4139.39393939394,\"y\":10390.9090909091},{\"gid\":22,\"height\":270,\"id\":790,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4033.33333333333,\"y\":10072.7272727273},{\"gid\":22,\"height\":270,\"id\":791,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3736.36363636364,\"y\":9812.12121212121},{\"gid\":22,\"height\":270,\"id\":792,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3606.06060606061,\"y\":9554.54545454545},{\"gid\":22,\"height\":270,\"id\":793,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3281.81818181818,\"y\":9709.09090909091},{\"gid\":22,\"height\":270,\"id\":794,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2875.75757575758,\"y\":9654.54545454545},{\"gid\":22,\"height\":270,\"id\":795,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2757.57575757576,\"y\":9318.18181818182},{\"gid\":22,\"height\":270,\"id\":796,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2936.36363636364,\"y\":9069.69696969697},{\"gid\":22,\"height\":270,\"id\":797,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2472,\"y\":9640},{\"gid\":22,\"height\":270,\"id\":798,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2856,\"y\":10072},{\"gid\":22,\"height\":270,\"id\":799,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3376,\"y\":10056},{\"gid\":22,\"height\":270,\"id\":800,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3568,\"y\":10344},{\"gid\":22,\"height\":270,\"id\":801,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3880,\"y\":10832},{\"gid\":22,\"height\":270,\"id\":802,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4448,\"y\":11152},{\"gid\":22,\"height\":270,\"id\":803,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4240,\"y\":11600},{\"gid\":22,\"height\":270,\"id\":804,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4816,\"y\":11832},{\"gid\":22,\"height\":270,\"id\":805,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5056,\"y\":12776},{\"gid\":22,\"height\":270,\"id\":806,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5560,\"y\":13368},{\"gid\":22,\"height\":270,\"id\":807,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4856,\"y\":12424},{\"gid\":22,\"height\":270,\"id\":808,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6024,\"y\":13496},{\"gid\":22,\"height\":270,\"id\":809,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6720,\"y\":13664},{\"gid\":22,\"height\":270,\"id\":810,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6440,\"y\":13512},{\"gid\":22,\"height\":270,\"id\":811,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":7232,\"y\":13688},{\"gid\":22,\"height\":270,\"id\":812,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8008,\"y\":13704},{\"gid\":22,\"height\":270,\"id\":813,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":8768,\"y\":13680},{\"gid\":22,\"height\":270,\"id\":814,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9288,\"y\":13800},{\"gid\":22,\"height\":270,\"id\":815,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":9888,\"y\":13632},{\"gid\":22,\"height\":270,\"id\":816,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5496,\"y\":13840},{\"gid\":22,\"height\":270,\"id\":817,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":6472,\"y\":13904},{\"gid\":22,\"height\":270,\"id\":818,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4600,\"y\":13872},{\"gid\":22,\"height\":270,\"id\":819,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4776,\"y\":13032},{\"gid\":22,\"height\":270,\"id\":820,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4200,\"y\":12576},{\"gid\":22,\"height\":270,\"id\":821,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3744,\"y\":12432},{\"gid\":22,\"height\":270,\"id\":822,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3880,\"y\":11752},{\"gid\":22,\"height\":270,\"id\":823,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3712,\"y\":11264},{\"gid\":22,\"height\":270,\"id\":824,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3016,\"y\":10960},{\"gid\":22,\"height\":270,\"id\":825,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3256,\"y\":10544},{\"gid\":22,\"height\":270,\"id\":826,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2088,\"y\":10376},{\"gid\":22,\"height\":270,\"id\":827,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1896,\"y\":10144},{\"gid\":22,\"height\":270,\"id\":828,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1048,\"y\":10760},{\"gid\":22,\"height\":270,\"id\":829,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":520,\"y\":11592},{\"gid\":22,\"height\":270,\"id\":830,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":248,\"y\":12552},{\"gid\":22,\"height\":270,\"id\":831,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":480,\"y\":13488},{\"gid\":22,\"height\":270,\"id\":832,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1856,\"y\":13656},{\"gid\":22,\"height\":270,\"id\":833,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3568,\"y\":13648},{\"gid\":22,\"height\":270,\"id\":834,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2680,\"y\":12968},{\"gid\":22,\"height\":270,\"id\":835,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1592,\"y\":13056},{\"gid\":22,\"height\":270,\"id\":836,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":840,\"y\":13080},{\"gid\":22,\"height\":270,\"id\":837,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":760,\"y\":12472},{\"gid\":22,\"height\":270,\"id\":838,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1288,\"y\":11744},{\"gid\":22,\"height\":270,\"id\":839,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1504,\"y\":12304},{\"gid\":22,\"height\":270,\"id\":840,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1928,\"y\":12608},{\"gid\":22,\"height\":270,\"id\":841,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2528,\"y\":12200},{\"gid\":22,\"height\":270,\"id\":842,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2336,\"y\":11800},{\"gid\":22,\"height\":270,\"id\":843,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1904,\"y\":11480},{\"gid\":22,\"height\":270,\"id\":844,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1472,\"y\":10920},{\"gid\":22,\"height\":270,\"id\":845,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2416,\"y\":11024},{\"gid\":22,\"height\":270,\"id\":846,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2936,\"y\":11776},{\"gid\":22,\"height\":270,\"id\":847,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3144,\"y\":12472},{\"gid\":22,\"height\":270,\"id\":848,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3808,\"y\":13296},{\"gid\":22,\"height\":270,\"id\":849,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4704,\"y\":13440},{\"gid\":22,\"height\":270,\"id\":850,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2640,\"y\":13752},{\"gid\":22,\"height\":270,\"id\":857,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4352,\"y\":12080},{\"gid\":22,\"height\":270,\"id\":858,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3216,\"y\":11408},{\"gid\":22,\"height\":270,\"id\":859,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":2496,\"y\":10400},{\"gid\":22,\"height\":270,\"id\":860,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":1536,\"y\":10512},{\"gid\":22,\"height\":270,\"id\":861,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3264,\"y\":12944},{\"gid\":22,\"height\":270,\"id\":862,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4272,\"y\":12848},{\"gid\":22,\"height\":270,\"id\":863,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":5152,\"y\":13264},{\"gid\":22,\"height\":270,\"id\":864,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":4288,\"y\":13472},{\"gid\":22,\"height\":270,\"id\":865,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3712,\"y\":12960},{\"gid\":22,\"height\":270,\"id\":866,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3392,\"y\":12048},{\"gid\":22,\"height\":270,\"id\":867,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":270,\"x\":3456,\"y\":10896},{\"gid\":65,\"height\":82,\"id\":870,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":2360,\"y\":576},{\"gid\":65,\"height\":82,\"id\":872,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1632,\"y\":580},{\"gid\":65,\"height\":82,\"id\":875,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":1624,\"y\":670},{\"gid\":26,\"height\":26,\"id\":885,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4900,\"y\":3850},{\"gid\":26,\"height\":26,\"id\":886,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5530,\"y\":4340},{\"gid\":26,\"height\":26,\"id\":887,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6020,\"y\":4340},{\"gid\":26,\"height\":26,\"id\":889,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5530,\"y\":3290},{\"gid\":26,\"height\":26,\"id\":890,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4900,\"y\":3500},{\"gid\":9,\"height\":70,\"id\":891,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5110,\"y\":3300.33333333333},{\"gid\":9,\"height\":70,\"id\":892,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5951.33333333333,\"y\":3722},{\"gid\":33,\"height\":80,\"id\":893,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":5272.66666666667,\"y\":3670.66666666667},{\"gid\":39,\"height\":120,\"id\":894,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":4994.33333333333,\"y\":3654.66666666667},{\"gid\":40,\"height\":80,\"id\":895,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":5089,\"y\":3673},{\"gid\":32,\"height\":106,\"id\":896,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":5492.5,\"y\":3480},{\"gid\":36,\"height\":70,\"id\":897,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5337.33333333333,\"y\":3442.66666666667},{\"gid\":36,\"height\":70,\"id\":898,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5446.66666666667,\"y\":3372},{\"gid\":36,\"height\":70,\"id\":899,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5650.66666666667,\"y\":3498.66666666667},{\"gid\":41,\"height\":95,\"id\":900,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":5005,\"y\":4166.5},{\"gid\":40,\"height\":80,\"id\":901,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":5146,\"y\":4060},{\"gid\":25,\"height\":100,\"id\":902,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6072,\"y\":3960},{\"gid\":24,\"height\":40,\"id\":903,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":5770.66666666667,\"y\":3958.66666666667},{\"gid\":35,\"height\":120,\"id\":904,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":5102.66666666667,\"y\":3924},{\"gid\":50,\"height\":90,\"id\":906,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5390.66666666667,\"y\":3790.66666666667},{\"gid\":50,\"height\":90,\"id\":907,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5657.33333333333,\"y\":3952},{\"gid\":10,\"height\":137,\"id\":908,\"name\":\"\",\"rotation\":356.941509563006,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8396,\"y\":3282},{\"gid\":10,\"height\":137,\"id\":909,\"name\":\"\",\"rotation\":3.47327261894833,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8382,\"y\":3100},{\"gid\":10,\"height\":137,\"id\":910,\"name\":\"\",\"rotation\":356.811825134943,\"type\":\"\",\"visible\":true,\"width\":141,\"x\":8226,\"y\":3258},{\"gid\":13,\"height\":87,\"id\":911,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7730.5,\"y\":3312.5},{\"gid\":13,\"height\":87,\"id\":912,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7816.5,\"y\":3076.5},{\"gid\":13,\"height\":87,\"id\":913,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7744.5,\"y\":2980.5},{\"gid\":13,\"height\":87,\"id\":914,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7506.5,\"y\":2964.5},{\"gid\":13,\"height\":87,\"id\":915,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7672.5,\"y\":3224.5},{\"gid\":13,\"height\":87,\"id\":916,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7638.5,\"y\":3328.5},{\"gid\":13,\"height\":87,\"id\":917,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7828.5,\"y\":2930.5},{\"gid\":37,\"height\":140,\"id\":918,\"name\":\"\",\"rotation\":2.65141071518366,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7996,\"y\":1738},{\"gid\":37,\"height\":140,\"id\":919,\"name\":\"\",\"rotation\":5.30012755706911,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8154,\"y\":1998},{\"gid\":37,\"height\":140,\"id\":920,\"name\":\"\",\"rotation\":355.718178611283,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8302,\"y\":1768},{\"gid\":42,\"height\":150,\"id\":921,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":8622,\"y\":1738},{\"gid\":42,\"height\":150,\"id\":922,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":8780,\"y\":1968},{\"gid\":9,\"height\":70,\"id\":924,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7430,\"y\":2380},{\"gid\":9,\"height\":70,\"id\":925,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7431,\"y\":2519.83333333333},{\"gid\":9,\"height\":70,\"id\":926,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7629.66666666667,\"y\":2673.83333333333},{\"gid\":9,\"height\":70,\"id\":927,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8050,\"y\":3416},{\"gid\":9,\"height\":70,\"id\":928,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8878.5,\"y\":2310.33333333333},{\"gid\":9,\"height\":70,\"id\":930,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8400.16666666667,\"y\":2154.75},{\"gid\":41,\"height\":95,\"id\":931,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":3583,\"y\":6053.5},{\"gid\":26,\"height\":26,\"id\":932,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4410,\"y\":6230},{\"gid\":26,\"height\":26,\"id\":933,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4760,\"y\":6230},{\"gid\":26,\"height\":26,\"id\":934,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5110,\"y\":6230},{\"gid\":26,\"height\":26,\"id\":935,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4830,\"y\":5320},{\"gid\":26,\"height\":26,\"id\":936,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4410,\"y\":5320},{\"gid\":9,\"height\":70,\"id\":937,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5109.66666666667,\"y\":5330.66666666667},{\"gid\":9,\"height\":70,\"id\":938,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4209.66666666667,\"y\":6020.33333333333},{\"gid\":50,\"height\":90,\"id\":939,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5236,\"y\":5632},{\"gid\":35,\"height\":120,\"id\":940,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":5222.66666666667,\"y\":6084},{\"gid\":50,\"height\":90,\"id\":941,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5018.66666666667,\"y\":5945.33333333333},{\"gid\":25,\"height\":100,\"id\":942,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":4585.33333333333,\"y\":5796},{\"gid\":24,\"height\":40,\"id\":943,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":4590.66666666667,\"y\":6133.33333333333},{\"gid\":33,\"height\":80,\"id\":944,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":4580,\"y\":5662},{\"gid\":39,\"height\":120,\"id\":945,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":4293,\"y\":5469},{\"gid\":40,\"height\":80,\"id\":946,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":4276,\"y\":5653},{\"gid\":32,\"height\":106,\"id\":947,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":4630.5,\"y\":5429},{\"gid\":36,\"height\":70,\"id\":948,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4781,\"y\":5433},{\"gid\":36,\"height\":70,\"id\":949,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4613,\"y\":5521},{\"gid\":36,\"height\":70,\"id\":950,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":4485,\"y\":5437},{\"gid\":9,\"height\":70,\"id\":951,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6020.16666666667,\"y\":5797.33333333333},{\"gid\":9,\"height\":70,\"id\":952,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6790,\"y\":5191.5},{\"gid\":26,\"height\":26,\"id\":953,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6300,\"y\":5810},{\"gid\":26,\"height\":26,\"id\":954,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6090,\"y\":5180},{\"gid\":26,\"height\":26,\"id\":955,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5880,\"y\":5600},{\"gid\":25,\"height\":100,\"id\":956,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6518,\"y\":5690},{\"gid\":24,\"height\":40,\"id\":957,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6514,\"y\":5262},{\"gid\":35,\"height\":120,\"id\":958,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":6824,\"y\":5514},{\"gid\":33,\"height\":80,\"id\":960,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":5976,\"y\":5292},{\"gid\":40,\"height\":80,\"id\":961,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":5964,\"y\":5474},{\"gid\":28,\"height\":140,\"id\":962,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":11616,\"y\":12976},{\"gid\":28,\"height\":140,\"id\":963,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":11512,\"y\":12816},{\"gid\":28,\"height\":140,\"id\":966,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2615.15151515152,\"y\":587.878787878788},{\"gid\":28,\"height\":140,\"id\":967,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":2781.81818181818,\"y\":684.848484848485},{\"gid\":9,\"height\":70,\"id\":969,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4619,\"y\":8530},{\"gid\":9,\"height\":70,\"id\":970,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5600.18181818182,\"y\":7640},{\"gid\":50,\"height\":90,\"id\":971,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5154,\"y\":7724},{\"gid\":50,\"height\":90,\"id\":972,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5316,\"y\":7724},{\"gid\":24,\"height\":40,\"id\":973,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":4968,\"y\":8348},{\"gid\":25,\"height\":100,\"id\":974,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":4524,\"y\":8334},{\"gid\":41,\"height\":95,\"id\":975,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":4500,\"y\":8083.83333333333},{\"gid\":40,\"height\":80,\"id\":976,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":4688,\"y\":8130},{\"gid\":39,\"height\":120,\"id\":977,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":5350.66666666667,\"y\":8072},{\"gid\":33,\"height\":80,\"id\":978,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":5597.33333333333,\"y\":8055},{\"gid\":32,\"height\":106,\"id\":979,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":5392.5,\"y\":8333.33333333333},{\"gid\":36,\"height\":70,\"id\":980,\"name\":\"\",\"rotation\":94.0106494878512,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5230.66666666667,\"y\":8320},{\"gid\":36,\"height\":70,\"id\":981,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":5565.33333333333,\"y\":8334.66666666667},{\"gid\":26,\"height\":26,\"id\":982,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5250,\"y\":8540},{\"gid\":26,\"height\":26,\"id\":983,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5530,\"y\":8540},{\"gid\":26,\"height\":26,\"id\":984,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5740,\"y\":8260},{\"gid\":26,\"height\":26,\"id\":985,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":4900,\"y\":7980},{\"gid\":9,\"height\":70,\"id\":986,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6720.5,\"y\":8810.66666666667},{\"gid\":9,\"height\":70,\"id\":987,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6850.66666666667,\"y\":7770},{\"gid\":26,\"height\":26,\"id\":988,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5950,\"y\":8260},{\"gid\":26,\"height\":26,\"id\":989,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6090,\"y\":8820},{\"gid\":26,\"height\":26,\"id\":990,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6370,\"y\":8820},{\"gid\":26,\"height\":26,\"id\":991,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":5950,\"y\":7420},{\"gid\":50,\"height\":90,\"id\":992,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6496,\"y\":7410},{\"gid\":50,\"height\":90,\"id\":993,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6769,\"y\":7411},{\"gid\":25,\"height\":100,\"id\":995,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":6440,\"y\":8470},{\"gid\":24,\"height\":40,\"id\":996,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6790,\"y\":8470},{\"gid\":35,\"height\":120,\"id\":997,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":6284,\"y\":7406},{\"gid\":35,\"height\":120,\"id\":998,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":6288,\"y\":7558},{\"gid\":35,\"height\":120,\"id\":999,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":6284,\"y\":7710},{\"gid\":32,\"height\":106,\"id\":1000,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":6172.5,\"y\":8636},{\"gid\":36,\"height\":70,\"id\":1001,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6234,\"y\":8742},{\"gid\":36,\"height\":70,\"id\":1002,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6244,\"y\":8520},{\"gid\":36,\"height\":70,\"id\":1003,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6096,\"y\":8518},{\"gid\":39,\"height\":120,\"id\":1004,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":6453.33333333333,\"y\":8035.33333333333},{\"gid\":40,\"height\":80,\"id\":1005,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":6306.16666666667,\"y\":8015},{\"gid\":33,\"height\":80,\"id\":1007,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":6026,\"y\":8119.33333333333},{\"gid\":9,\"height\":70,\"id\":1008,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9870.33333333333,\"y\":7831},{\"gid\":9,\"height\":70,\"id\":1009,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":10010.5151515151,\"y\":7080.72727272727},{\"gid\":26,\"height\":26,\"id\":1010,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8260,\"y\":7070},{\"gid\":26,\"height\":26,\"id\":1011,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8120,\"y\":7350},{\"gid\":26,\"height\":26,\"id\":1012,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8120,\"y\":7490},{\"gid\":26,\"height\":26,\"id\":1013,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9030,\"y\":8400},{\"gid\":26,\"height\":26,\"id\":1014,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9170,\"y\":8400},{\"gid\":26,\"height\":26,\"id\":1017,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":10288,\"y\":7212},{\"gid\":26,\"height\":26,\"id\":1018,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":10290,\"y\":7700},{\"gid\":25,\"height\":100,\"id\":1019,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":8886,\"y\":7728},{\"gid\":24,\"height\":40,\"id\":1020,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":8878,\"y\":7172},{\"gid\":50,\"height\":90,\"id\":1021,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9052,\"y\":7156},{\"gid\":50,\"height\":90,\"id\":1022,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8708,\"y\":7158},{\"gid\":41,\"height\":95,\"id\":1023,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8403.5,\"y\":8189},{\"gid\":40,\"height\":80,\"id\":1024,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8188,\"y\":8011},{\"gid\":32,\"height\":106,\"id\":1025,\"name\":\"\",\"rotation\":91.4960091968239,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":8444.5,\"y\":7424},{\"gid\":36,\"height\":70,\"id\":1026,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8561.33333333333,\"y\":7376.66666666667},{\"gid\":36,\"height\":70,\"id\":1027,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8558.66666666667,\"y\":7499.33333333333},{\"gid\":36,\"height\":70,\"id\":1028,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8434,\"y\":7593.33333333333},{\"gid\":36,\"height\":70,\"id\":1029,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8435.33333333333,\"y\":7258},{\"gid\":39,\"height\":120,\"id\":1030,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8821,\"y\":8310},{\"gid\":40,\"height\":80,\"id\":1031,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8616,\"y\":8327},{\"gid\":33,\"height\":80,\"id\":1032,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8556,\"y\":7924},{\"gid\":32,\"height\":106,\"id\":1033,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":8822.5,\"y\":8104},{\"gid\":36,\"height\":70,\"id\":1034,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":8556,\"y\":8111},{\"gid\":35,\"height\":120,\"id\":1035,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":9494.33333333333,\"y\":7172},{\"gid\":35,\"height\":120,\"id\":1036,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":220,\"x\":9611,\"y\":7385.33333333333},{\"gid\":9,\"height\":70,\"id\":1037,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7140.5,\"y\":12381},{\"gid\":9,\"height\":70,\"id\":1038,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7279.68181818182,\"y\":12379.1363636364},{\"gid\":9,\"height\":70,\"id\":1039,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6790.33333333333,\"y\":10649.6666666667},{\"gid\":9,\"height\":70,\"id\":1040,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6930.33333333333,\"y\":10648.6666666666},{\"gid\":50,\"height\":90,\"id\":1041,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6660.66666666667,\"y\":10936},{\"gid\":50,\"height\":90,\"id\":1042,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7257.33333333333,\"y\":11213.3333333333},{\"gid\":50,\"height\":90,\"id\":1043,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7258.66666666667,\"y\":11068.6666666667},{\"gid\":32,\"height\":106,\"id\":1045,\"name\":\"\",\"rotation\":83.897105517555,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":7468.5,\"y\":10868},{\"gid\":36,\"height\":70,\"id\":1046,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7269.33333333333,\"y\":10721.3333333333},{\"gid\":36,\"height\":70,\"id\":1047,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7621.33333333333,\"y\":10965.3333333333},{\"gid\":36,\"height\":70,\"id\":1048,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7620,\"y\":10834.6666666667},{\"gid\":36,\"height\":70,\"id\":1049,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7629.33333333333,\"y\":10725.3333333333},{\"gid\":36,\"height\":70,\"id\":1050,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7618.66666666667,\"y\":11081.3333333333},{\"gid\":36,\"height\":70,\"id\":1051,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":7620,\"y\":11209.3333333333},{\"gid\":33,\"height\":80,\"id\":1052,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":7572,\"y\":11366.6666666667},{\"gid\":32,\"height\":106,\"id\":1053,\"name\":\"\",\"rotation\":350.918470320405,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":6869.83333333333,\"y\":11114.6666666667},{\"gid\":36,\"height\":70,\"id\":1054,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6914.66666666667,\"y\":11220},{\"gid\":36,\"height\":70,\"id\":1055,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6692,\"y\":11140},{\"gid\":36,\"height\":70,\"id\":1056,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":6769.33333333333,\"y\":11229.3333333333},{\"gid\":37,\"height\":140,\"id\":1057,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6762,\"y\":11690},{\"gid\":37,\"height\":140,\"id\":1058,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7066,\"y\":11548},{\"gid\":37,\"height\":140,\"id\":1059,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6838,\"y\":11414},{\"gid\":42,\"height\":150,\"id\":1060,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6742,\"y\":12056},{\"gid\":42,\"height\":150,\"id\":1061,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":6916,\"y\":12268},{\"gid\":13,\"height\":87,\"id\":1062,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7576.5,\"y\":12024.5},{\"gid\":13,\"height\":87,\"id\":1063,\"name\":\"\",\"rotation\":358.69109861692,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7452.5,\"y\":12080.5},{\"gid\":13,\"height\":87,\"id\":1064,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7402.5,\"y\":12176.5},{\"gid\":13,\"height\":87,\"id\":1066,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7486.5,\"y\":12242.5},{\"gid\":13,\"height\":87,\"id\":1067,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":87,\"x\":7544.5,\"y\":12172.5},{\"gid\":9,\"height\":70,\"id\":1068,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9380,\"y\":12240.6666666667},{\"gid\":9,\"height\":70,\"id\":1069,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9799.81818181818,\"y\":11630.1818181818},{\"gid\":26,\"height\":26,\"id\":1070,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8960,\"y\":11200},{\"gid\":26,\"height\":26,\"id\":1072,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8750,\"y\":11410},{\"gid\":26,\"height\":26,\"id\":1073,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8750,\"y\":11760},{\"gid\":26,\"height\":26,\"id\":1074,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":8750,\"y\":12040},{\"gid\":26,\"height\":26,\"id\":1075,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9870,\"y\":12250},{\"gid\":26,\"height\":26,\"id\":1076,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9380,\"y\":11200},{\"gid\":50,\"height\":90,\"id\":1077,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9920,\"y\":11750},{\"gid\":50,\"height\":90,\"id\":1078,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":9925,\"y\":11906},{\"gid\":25,\"height\":100,\"id\":1079,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":9180,\"y\":12141.3333333333},{\"gid\":25,\"height\":100,\"id\":1080,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":200,\"x\":8932,\"y\":12133.3333333333},{\"gid\":24,\"height\":40,\"id\":1081,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":150,\"x\":9180,\"y\":11705.3333333333},{\"gid\":32,\"height\":106,\"id\":1082,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":209,\"x\":9259.16666666667,\"y\":11408},{\"gid\":36,\"height\":70,\"id\":1083,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":9149.33333333333,\"y\":11402.6666666667},{\"gid\":36,\"height\":70,\"id\":1084,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":70,\"x\":9501.33333333333,\"y\":11566.6666666667},{\"gid\":39,\"height\":120,\"id\":1085,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8873.33333333333,\"y\":11568},{\"gid\":40,\"height\":80,\"id\":1086,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":9001.33333333333,\"y\":11588},{\"gid\":33,\"height\":80,\"id\":1087,\"name\":\"\",\"rotation\":180,\"type\":\"\",\"visible\":true,\"width\":120,\"x\":8846.66666666667,\"y\":11280},{\"gid\":41,\"height\":95,\"id\":1088,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":80,\"x\":8618.58333333333,\"y\":12562.3333333333},{\"gid\":9,\"height\":70,\"id\":1093,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6790.66666666667,\"y\":11884.3333333333},{\"gid\":9,\"height\":70,\"id\":1094,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7490,\"y\":11884},{\"gid\":9,\"height\":70,\"id\":1096,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":6999.75,\"y\":11287.5},{\"gid\":9,\"height\":70,\"id\":1097,\"name\":\"\",\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7350,\"y\":11427},{\"gid\":9,\"height\":70,\"id\":1098,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7195.83333333333,\"y\":10849.6666666667},{\"gid\":9,\"height\":70,\"id\":1099,\"name\":\"\",\"rotation\":-90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7194.66666666667,\"y\":11690},{\"gid\":9,\"height\":70,\"id\":1100,\"name\":\"\",\"rotation\":90,\"type\":\"\",\"visible\":true,\"width\":140,\"x\":7895.33333333333,\"y\":3220.33333333333}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"compression\":\"gzip\",\"data\":\"H4sIAAAAAAAACu3dXXKiTBgGUG6MVd+VZZJdJDffilyaS8nSRmKYQcKL0PLXeE5V1yiCkike+wdoiwIAAAAAAP45FsX5tSi++pbL+l9L7zPM5XLMnweuf5pmT2B95ANi8gEx+QAAAAAAAAAAgPm03S/wPuDeAfcTsGVt17P1vcat7do217uxJfIBMfmAmHxATD4gJh+k6JonZUtjmPJBiq5jZEvHQNvfebwuD0vlTT7YuKH38ze2PfVZBrkaOx88h2dpX0GKrjb4UT5CvjvgqsyC7w5op65g6/TPIfb2cx60ej7kHKh8sHVR/dHn2JcPtk4+ICYfEJMPiMkHxOQDYs5/QEw+WJPd5Xh8qZ17Kx/XS335bob7FLWvWJOXAd/XLzMcf9F1yu/F7b2CrmNmbebIB+RKPng2a2tfwZrIB8T2P+NXUanWKx8fLvlYalwL1i6qP9QrIB88nzH6H/LBVjX7H119Cfng2TTrj5RjXT7YqiHtq473OD2+J7A++h8Qu/Q3yuP7bzk0nle6XtvJBwAAAAAAAAAAkLHPojh/FMVXSmm+V9s6n+4xJ2MfI1ynfuf9T/Xn9+YljeZ5MJcDS5g7H6n3jbgWniU089F33ul9z/l65IOcNfPR9/htO17blskHa9S33/2ZePzKBzlL7VdMnY9U8sGYniEfj/wmDs8tNR/VfeWV6J7y3XVO3V/LWvbjZtmY7Sv5INXU9Uew7allP26W7W7XD7PYLG3Zkw9SrTUfY5IPUm2t/9FGPkgVnfcb6zqNKB8f18/+W5rjx2OSD1Klnvfrq2/9MSX5IFVL/RH2c+vGbl9NST5INfX47qFl2dzzhcoHqea+LncJ8kEq+YDYZ3E7jjS0NM05LtWXfEBMPiAmHxCTD4jJB8TkA2LyATH5gJh8QEw+IJaSj11tm3tzm0Zl32N58zPMj0oOxrgPJrqO3xxE5E4+WLvqXt++7Za1tU1S8iE7PCqX72X5YAk55uPeHF1t20CXqA+QYz6m3IbntGQ+puyfj70N+Yv62vVzAM3+de75gL76HG/N43toPsY0VT7+D8bY/pviw8hGbvk43J4/H1Qq+5+567vWaS6fe+4j1mGOfEzdvhpapwRz47W976/1eC4p+Yi+ww9F/H398I7++7xzn2V33uPU831/rcd2RH3v6vXy8aHxvK0cHvyNnBzqj13LetpU2zZWX7Zv+6rv9g/uy6/PXnJ/yNfhWn883MeUD7aoZ9/i7joj7MdpxPc691l25z1OI+0OGZOP8D1OI+0OGRsrH2tqX1W/31Av+5ZlzTG02r7od/Nti/mAsXT9Vk7zu7e5Tv158/tWPiAmHxCTD4jJB8Tq12J0XfdaW/80w24BAAAAAAAAAAAAAAAAAAAAAAAAAAAjORbF+bX227iVcllZ3n7+bSvHlu1gS17vzGH92jEnb9drsAX38nFn29N4e7Kcqg5VR9IkH93/B1v5G0mjfQUx+YCYfGhfEZOP7/55+be0luNG/kbSLJmP3eWzX2rjQ+Xjeqkv3xlHYgFvLWOb1Wvl4/cJ8zHk90P9dihLyKV9JR8soU8+mnVKVbrqlrHJB0tYsv7QvmLt5ANiS15fsv8Zv4pKtV75+HD5LONazC2X66+i+kO9wpRyH7+SD6b0fj3/8Vfz/PF743l9vbcV9D/kgykt2b6SD9Yul/5HRD6YknxATPsKYkvmY1d8H99hqZSPD8FrO/lgQrm3r2BKXfcGNbl3CIClVPcMum4KfhsyZgXPphqzMu4EAADQbuh5VOdOeSbyATH5gJh8QKzrOjXzWgMAAAAAAAAAsLQ/699xFgBxAgA=\",\"encoding\":\"base64\",\"height\":200,\"id\":5,\"name\":\"Props\",\"opacity\":1,\"type\":\"tilelayer\",\"visible\":true,\"width\":200,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":17,\"name\":\"HouseVisibilityPolygons\",\"objects\":[{\"height\":0,\"id\":74,\"name\":\"\",\"polygon\":[{\"x\":-7,\"y\":-11.6666666666661},{\"x\":727,\"y\":-12.3333333333339},{\"x\":725,\"y\":371.666666666666},{\"x\":-6.66666666666697,\"y\":373.666666666667}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4227.06060606061,\"y\":5348.87878787879},{\"height\":0,\"id\":77,\"name\":\"\",\"polygon\":[{\"x\":-10,\"y\":-12},{\"x\":336,\"y\":-13.3333333333333},{\"x\":338.333333333333,\"y\":581},{\"x\":1072.33333333333,\"y\":583},{\"x\":1073.66666666667,\"y\":1842.66666666667},{\"x\":443,\"y\":1842},{\"x\":442,\"y\":1108},{\"x\":-11.333333333333,\"y\":1106.33333333333}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7450,\"y\":1571},{\"height\":0,\"id\":78,\"name\":\"\",\"polygon\":[{\"x\":-15.666666666667,\"y\":-12.6666666666667},{\"x\":720.666666666668,\"y\":-13},{\"x\":720.666666666666,\"y\":584.666666666667},{\"x\":-13.333333333333,\"y\":581.666666666667}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7801,\"y\":1571},{\"height\":0,\"id\":79,\"name\":\"\",\"polygon\":[{\"x\":-14,\"y\":-14.6666666666665},{\"x\":440.333333333334,\"y\":-14},{\"x\":441,\"y\":721.666666666667},{\"x\":-16.3333333333339,\"y\":722}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7453,\"y\":2692},{\"height\":0,\"id\":91,\"name\":\"\",\"polygon\":[{\"x\":-18,\"y\":-5.5},{\"x\":331.5,\"y\":-5},{\"x\":332,\"y\":936.5},{\"x\":-17,\"y\":939}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8538.66666666667,\"y\":1564},{\"height\":0,\"id\":95,\"name\":\"\",\"polygon\":[{\"x\":-8.25,\"y\":-6.75},{\"x\":586.666666666667,\"y\":-6.58333333333212},{\"x\":586.666666666667,\"y\":621.5},{\"x\":-8.66666666666606,\"y\":622.166666666668}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6606.66666666667,\"y\":10665.3333333333},{\"height\":0,\"id\":96,\"name\":\"\",\"polygon\":[{\"x\":-2.75,\"y\":-7.75},{\"x\":591.833333333333,\"y\":-8.5},{\"x\":592.242424242424,\"y\":588.606060606062},{\"x\":-2.84848484848499,\"y\":588.727272727274}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6601.33333333333,\"y\":11294.6666666667},{\"height\":0,\"id\":97,\"name\":\"\",\"polygon\":[{\"x\":-3.81818181818198,\"y\":-4.54545454545405},{\"x\":1080.24242424242,\"y\":-6},{\"x\":1079.33333333333,\"y\":484.666666666666},{\"x\":-5.5,\"y\":484.333333333332}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6602.66666666667,\"y\":11888},{\"height\":0,\"id\":98,\"name\":\"\",\"polygon\":[{\"x\":4,\"y\":2.72727272727207},{\"x\":5.21212121212102,\"y\":-453.333333333334},{\"x\":-486,\"y\":-453.454545454546},{\"x\":-485.727272727272,\"y\":3.21212121212011}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7678.66666666667,\"y\":11880},{\"height\":0,\"id\":99,\"name\":\"\",\"polygon\":[{\"x\":-6.18181818181893,\"y\":8.90909090909008},{\"x\":484.5,\"y\":9.25},{\"x\":483.333333333333,\"y\":-759.666666666666},{\"x\":-6,\"y\":-759}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7199,\"y\":11418},{\"height\":0,\"id\":102,\"name\":\"\",\"polygon\":[{\"x\":-3.63636363636397,\"y\":-9.63636363636397},{\"x\":801.375,\"y\":-9.125},{\"x\":801.125,\"y\":409.625},{\"x\":-4,\"y\":410.727272727274}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8772,\"y\":11226},{\"height\":0,\"id\":103,\"name\":\"\",\"polygon\":[{\"x\":-2.5,\"y\":-8},{\"x\":803.454545454544,\"y\":-8.9090909090919},{\"x\":803,\"y\":589},{\"x\":-2.25,\"y\":588.875}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8770,\"y\":11644},{\"height\":0,\"id\":104,\"name\":\"\",\"polygon\":[{\"x\":-8.75,\"y\":-0.5},{\"x\":410.727272727274,\"y\":1.45454545454595},{\"x\":411.272727272726,\"y\":597.090909090908},{\"x\":-9.23913043478206,\"y\":596.847826086956}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":9582,\"y\":11636},{\"height\":0,\"id\":105,\"name\":\"\",\"polygon\":[{\"x\":-5.33333333333212,\"y\":-3.66666666666606},{\"x\":169.333333333334,\"y\":-3},{\"x\":170.666666666666,\"y\":173},{\"x\":-7,\"y\":171.333333333334}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8564,\"y\":12481.3333333333},{\"height\":0,\"id\":107,\"name\":\"\",\"polygon\":[{\"x\":-6,\"y\":-6},{\"x\":1005.5,\"y\":-6.5},{\"x\":1006.5,\"y\":589.5},{\"x\":-9,\"y\":589}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5906,\"y\":5204},{\"height\":0,\"id\":108,\"name\":\"\",\"polygon\":[{\"x\":-4,\"y\":-7.66666666666606},{\"x\":-3.66666666666697,\"y\":483.666666666667},{\"x\":728,\"y\":484.666666666667},{\"x\":730,\"y\":-8.33333333333394}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4224,\"y\":5729.33333333333},{\"height\":0,\"id\":109,\"name\":\"\",\"polygon\":[{\"x\":-11,\"y\":1.66666666666697},{\"x\":340.333333333334,\"y\":1.66666666666697},{\"x\":340,\"y\":-489.666666666667},{\"x\":-10,\"y\":-491.666666666666}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4962.66666666667,\"y\":6212},{\"height\":0,\"id\":110,\"name\":\"\",\"polygon\":[{\"x\":-10.666666666667,\"y\":8},{\"x\":341.333333333333,\"y\":9.66666666666697},{\"x\":340.000000000001,\"y\":-375.999999999999},{\"x\":-8,\"y\":-375.666666666666}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4962.66666666667,\"y\":5713.33333333333},{\"height\":0,\"id\":111,\"name\":\"\",\"polygon\":[{\"x\":-5.81818181818198,\"y\":-3.81818181818198},{\"x\":166.666666666667,\"y\":-4.30303030303094},{\"x\":167.212121212121,\"y\":171.818181818182},{\"x\":-5.87878787878753,\"y\":171.818181818182}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3525.33333333333,\"y\":5972},{\"height\":0,\"id\":112,\"name\":\"\",\"polygon\":[{\"x\":-2.5,\"y\":-4.75},{\"x\":450.166666666666,\"y\":-5.33333333333303},{\"x\":450.75,\"y\":661.5},{\"x\":-1.91666666666697,\"y\":661.916666666667}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5972,\"y\":7302.66666666667},{\"height\":0,\"id\":113,\"name\":\"\",\"polygon\":[{\"x\":-2.75,\"y\":-7.66666666666697},{\"x\":-3.81818181818198,\"y\":830.242424242422},{\"x\":869.212121212122,\"y\":830.363636363638},{\"x\":869,\"y\":-8.91666666666697}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5973.33333333333,\"y\":7972},{\"height\":0,\"id\":114,\"name\":\"\",\"polygon\":[{\"x\":-10.25,\"y\":-1},{\"x\":410.166666666666,\"y\":0.25},{\"x\":410.060606060606,\"y\":664.969696969698},{\"x\":-9.66666666666697,\"y\":665.375}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6432,\"y\":7298.66666666667},{\"height\":0,\"id\":115,\"name\":\"\",\"polygon\":[{\"x\":-8.25,\"y\":-6.75},{\"x\":656.25,\"y\":-6},{\"x\":656.75,\"y\":344.25},{\"x\":-10.5,\"y\":344.25}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5066,\"y\":7653},{\"height\":0,\"id\":116,\"name\":\"\",\"polygon\":[{\"x\":-5,\"y\":-2.33333333333303},{\"x\":-5.66666666666697,\"y\":345.333333333332},{\"x\":623.583333333333,\"y\":346.583333333332},{\"x\":622.333333333333,\"y\":-180.083333333334},{\"x\":312.125,\"y\":-180.5},{\"x\":314.666666666666,\"y\":-1.33333333333303}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4433.33333333333,\"y\":8176},{\"height\":0,\"id\":117,\"name\":\"\",\"polygon\":[{\"x\":4.33333333333394,\"y\":-2.33333333333394},{\"x\":3.33333333333303,\"y\":176.333333333332},{\"x\":-313.333333333333,\"y\":176.666666666666},{\"x\":-314,\"y\":-0.999999999999091}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4741.33333333333,\"y\":7997.33333333333},{\"height\":0,\"id\":118,\"name\":\"\",\"polygon\":[{\"x\":-10,\"y\":-7.25},{\"x\":658.416666666667,\"y\":-7.25},{\"x\":656.666666666667,\"y\":518.5},{\"x\":-8.75,\"y\":518.333333333332}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5065.33333333333,\"y\":8004},{\"height\":0,\"id\":119,\"name\":\"\",\"polygon\":[{\"x\":-6,\"y\":-6.5},{\"x\":340.749999999998,\"y\":-7.08333333333303},{\"x\":340.666666666668,\"y\":555.151515151516},{\"x\":-6.60606060606096,\"y\":555.212121212122}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8145.33333333333,\"y\":7829.33333333333},{\"height\":0,\"id\":120,\"name\":\"\",\"polygon\":[{\"x\":-9.81818181818198,\"y\":9.45454545454413},{\"x\":-10.4583333333339,\"y\":-551.958333333333},{\"x\":868.545454545456,\"y\":-551.939393939394},{\"x\":865.51515151515,\"y\":10.242424242424}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8496,\"y\":8374.66666666667},{\"height\":0,\"id\":121,\"name\":\"\",\"polygon\":[{\"x\":-5.27272727272793,\"y\":2.72727272727207},{\"x\":902.666666666668,\"y\":2.90909090909099},{\"x\":903.39393939394,\"y\":-731.757575757576},{\"x\":-5.58333333333212,\"y\":-732.5}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":9369.33333333333,\"y\":7820},{\"height\":0,\"id\":122,\"name\":\"\",\"polygon\":[{\"x\":-7.375,\"y\":5.125},{\"x\":1218.5,\"y\":4.5},{\"x\":1218,\"y\":-730.5},{\"x\":-5.75,\"y\":-730}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8146,\"y\":7818},{\"height\":0,\"id\":123,\"name\":\"\",\"polygon\":[{\"x\":-2,\"y\":-5.33333333333348},{\"x\":800,\"y\":-2.66666666666652},{\"x\":801.333333333333,\"y\":417.333333333333},{\"x\":0,\"y\":416}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4920,\"y\":3312},{\"height\":0,\"id\":124,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":-10.6666666666665},{\"x\":801.333333333333,\"y\":-8.66666666666652},{\"x\":807.333333333334,\"y\":588},{\"x\":316.5,\"y\":589.166666666667},{\"x\":314.5,\"y\":275.5},{\"x\":-3.33333333333394,\"y\":276}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4920,\"y\":3736},{\"height\":0,\"id\":125,\"name\":\"\",\"polygon\":[{\"x\":-3.50000000000091,\"y\":-6.66666666666697},{\"x\":317.666666666667,\"y\":-8},{\"x\":319,\"y\":307.166666666666},{\"x\":-2.16666666666788,\"y\":306.166666666667}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4920,\"y\":4016},{\"height\":0,\"id\":126,\"name\":\"\",\"polygon\":[{\"x\":-14,\"y\":-8.66666666666652},{\"x\":408.666666666666,\"y\":-6},{\"x\":411.333333333333,\"y\":592},{\"x\":-4.66666666666697,\"y\":592}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5732,\"y\":3734.66666666667}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"color\":\"#ffffff\",\"draworder\":\"topdown\",\"id\":14,\"name\":\"HoldPoint\",\"objects\":[{\"height\":0,\"id\":36,\"name\":\"\",\"polygon\":[{\"x\":-16,\"y\":0},{\"x\":370.666666666666,\"y\":0},{\"x\":371.333333333333,\"y\":1121.33333333333},{\"x\":-18.6666666666661,\"y\":1118.66666666667}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":1},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":0}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7280,\"y\":5810},{\"height\":0,\"id\":37,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":530,\"y\":0},{\"x\":532,\"y\":528},{\"x\":2,\"y\":528}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":2},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":4}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6626,\"y\":11320},{\"height\":0,\"id\":38,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-2,\"y\":-522},{\"x\":664,\"y\":-524},{\"x\":672,\"y\":0}],\"properties\":[{\"name\":\"controlPoint\",\"type\":\"int\",\"value\":0},{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":3}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7822,\"y\":2116},{\"height\":0,\"id\":1089,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":733,\"y\":3},{\"x\":741,\"y\":534},{\"x\":315,\"y\":534},{\"x\":311,\"y\":208},{\"x\":-1,\"y\":211}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":1}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4954,\"y\":3761},{\"height\":0,\"id\":1090,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":1.33333333333212,\"y\":-489.333333333333},{\"x\":804,\"y\":-488},{\"x\":808,\"y\":-2.66666666666606}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":2}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8520,\"y\":8346.66666666667},{\"height\":0,\"id\":1091,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":-4,\"y\":-452},{\"x\":594,\"y\":-450},{\"x\":595,\"y\":2}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":6}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5090,\"y\":8488},{\"height\":0,\"id\":1092,\"name\":\"\",\"polygon\":[{\"x\":-18,\"y\":80},{\"x\":657,\"y\":79},{\"x\":656,\"y\":-351},{\"x\":-18,\"y\":-352}],\"properties\":[{\"name\":\"holdPoint\",\"type\":\"int\",\"value\":5}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4266,\"y\":6105}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#ff00ff\",\"draworder\":\"topdown\",\"id\":15,\"name\":\"SafeRandomSpawnPoints\",\"objects\":[{\"height\":0,\"id\":42,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2730,\"y\":1190},{\"height\":0,\"id\":43,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2730,\"y\":2870},{\"height\":0,\"id\":44,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3570,\"y\":5460},{\"height\":0,\"id\":45,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5040,\"y\":9030},{\"height\":0,\"id\":46,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":10080,\"y\":11410},{\"height\":0,\"id\":47,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":10710,\"y\":6440},{\"height\":0,\"id\":48,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":10220,\"y\":2730},{\"height\":0,\"id\":49,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5390,\"y\":1890},{\"height\":0,\"id\":50,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":9730,\"y\":4690},{\"height\":0,\"id\":51,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":10150,\"y\":10010},{\"height\":0,\"id\":52,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":11830,\"y\":11270},{\"height\":0,\"id\":53,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5460,\"y\":7420},{\"height\":0,\"id\":54,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7350,\"y\":9170},{\"height\":0,\"id\":55,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6020,\"y\":10500},{\"height\":0,\"id\":56,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":5250,\"y\":3430},{\"height\":0,\"id\":57,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":9660,\"y\":1750},{\"height\":0,\"id\":58,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8260,\"y\":12460},{\"height\":0,\"id\":59,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8750,\"y\":6860},{\"height\":0,\"id\":60,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4130,\"y\":2310},{\"height\":0,\"id\":61,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":8680,\"y\":4340},{\"height\":0,\"id\":62,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":6580,\"y\":1260},{\"height\":0,\"id\":65,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":4130,\"y\":910}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"color\":\"#ffff00\",\"draworder\":\"topdown\",\"id\":16,\"name\":\"TeamSpawns\",\"objects\":[{\"height\":0,\"id\":71,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":12180,\"y\":12810},{\"height\":0,\"id\":72,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":1820,\"y\":980}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":18,\"name\":\"FlagSpawns\",\"objects\":[{\"height\":0,\"id\":83,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":3640,\"y\":2240},{\"height\":0,\"id\":84,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":11410,\"y\":10990}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":19,\"name\":\"FlagReturns\",\"objects\":[{\"height\":0,\"id\":85,\"name\":\"\",\"polygon\":[{\"x\":63.939393939394,\"y\":-35.757575757576},{\"x\":-706.060606060606,\"y\":-35.757575757576},{\"x\":-706.060606060606,\"y\":-315.757575757576},{\"x\":63.939393939394,\"y\":-315.757575757576}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2310,\"y\":1330},{\"height\":0,\"id\":101,\"name\":\"\",\"polygon\":[{\"x\":63.9394,\"y\":-35.7576},{\"x\":-706.061,\"y\":-35.7576},{\"x\":-706.061,\"y\":-315.758},{\"x\":63.9394,\"y\":-315.758}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":12530,\"y\":12740}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":25,\"name\":\"PayloadTrack\",\"objects\":[{\"height\":0,\"id\":1106,\"name\":\"\",\"polygon\":[{\"x\":0,\"y\":0},{\"x\":350,\"y\":0},{\"x\":420,\"y\":70},{\"x\":420,\"y\":1120},{\"x\":490,\"y\":1190},{\"x\":4200,\"y\":1190},{\"x\":4270,\"y\":1260},{\"x\":4270,\"y\":3780},{\"x\":4340,\"y\":3850},{\"x\":4900,\"y\":3850},{\"x\":4970,\"y\":3920},{\"x\":4970,\"y\":5180},{\"x\":4900,\"y\":5250},{\"x\":4830,\"y\":5250},{\"x\":4760,\"y\":5320},{\"x\":4760,\"y\":7840},{\"x\":4690,\"y\":7910},{\"x\":4270,\"y\":7910},{\"x\":4200,\"y\":7980},{\"x\":4200,\"y\":9800},{\"x\":4270,\"y\":9870},{\"x\":4340,\"y\":9870},{\"x\":4410,\"y\":9940},{\"x\":4410,\"y\":10570},{\"x\":4480,\"y\":10640},{\"x\":4830,\"y\":10640},{\"x\":4900,\"y\":10710},{\"x\":4900,\"y\":10850},{\"x\":4830,\"y\":10920},{\"x\":4690,\"y\":10920},{\"x\":4620,\"y\":10990},{\"x\":4620,\"y\":11830},{\"x\":4690,\"y\":11900},{\"x\":7770,\"y\":11900},{\"x\":7840,\"y\":11830},{\"x\":7840,\"y\":10010},{\"x\":7910,\"y\":9940},{\"x\":9520,\"y\":9940},{\"x\":9590,\"y\":10010},{\"x\":9589.5,\"y\":12000.75}],\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":2590,\"y\":1050}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":false,\"x\":0,\"y\":0},{\"draworder\":\"topdown\",\"id\":27,\"name\":\"UploadFlagSpawn\",\"objects\":[{\"height\":0,\"id\":1113,\"name\":\"\",\"point\":true,\"rotation\":0,\"type\":\"\",\"visible\":true,\"width\":0,\"x\":7454,\"y\":6438}],\"opacity\":1,\"type\":\"objectgroup\",\"visible\":true,\"x\":0,\"y\":0}],\"nextlayerid\":28,\"nextobjectid\":1126,\"orientation\":\"orthogonal\",\"renderorder\":\"left-up\",\"tiledversion\":\"1.7.2\",\"tileheight\":70,\"tilesets\":[{\"firstgid\":1,\"source\":\"Buildings.tsx\"},{\"firstgid\":143,\"source\":\"Vehicles.tsx\"}],\"tilewidth\":70,\"type\":\"map\",\"version\":\"1.6\",\"width\":200}");
         }
       }
     }
@@ -277553,97 +274501,17 @@ void main() {
         this.animationTime = 600;
       }
       addGoldenSkin() {
-        if (C.HzKQF("yASzp", "UafPq")) {
-          if (G2.tag === "input") {
-            var sH;
-            var sC = aa2.attrsMap;
-            if (!sC["v-model"]) {
-              return;
-            }
-            if (sC[":type"] || sC["v-bind:type"]) {
-              sH = at2(aQ2, "type");
-            }
-            if (!sC.type && !sH && !!sC["v-bind"]) {
-              sH = "(" + sC["v-bind"] + ").type";
-            }
-            if (sH) {
-              var sv = "0|5|4|1|2|3".split("|");
-              var sf = 0;
-              while (true) {
-                switch (sv[sf++]) {
-                  case "0":
-                    var sV = ax(aG, "v-if", true);
-                    var sd = sV ? "&&(" + sV + ")" : "";
-                    var sA = ac(ae, "v-else", true) != null;
-                    var sr = aT2(aZ2, "v-else-if", true);
-                    var sk = ag2(al2);
-                    continue;
-                  case "1":
-                    aY(sP, "v-for", true);
-                    aW(sP, "type", "radio");
-                    aD(sP, aJ);
-                    ai(sk, {
-                      exp: "(" + sH + ")==='radio'" + sd,
-                      block: sP
-                    });
-                    continue;
-                  case "2":
-                    var sR = aU(aO);
-                    continue;
-                  case "3":
-                    t0(sR, "v-for", true);
-                    t1(sR, ":type", sH);
-                    t2(sR, t3);
-                    t4(sk, {
-                      exp: sV,
-                      block: sR
-                    });
-                    if (sA) {
-                      sk.else = true;
-                    } else if (sr) {
-                      sk.elseif = sr;
-                    }
-                    return sk;
-                  case "4":
-                    var sP = az(ay);
-                    continue;
-                  case "5":
-                    aj2(sk);
-                    aL2(sk, "type", "checkbox");
-                    ab2(sk, aK2);
-                    sk.processed = true;
-                    sk.if = "(" + sH + ")==='checkbox'" + sd;
-                    aF(sk, {
-                      exp: sk.if,
-                      block: sk
-                    });
-                    continue;
-                }
-                break;
-              }
-            }
-          }
-        } else {
+        {var sH,sC,sv,sf,sV,sd,sA,sr,sk,sR,sP;{
           this.NfGODw = new Xu(this.JsRwiq.vvnkQF["entities/weapons_golden/" + this.grenadeSpriteName]);
           this.NfGODw.anchor = this.grenadeSprite.anchor;
           this.grenadeSprite.addChild(this.NfGODw);
-        }
+        }}
       }
       onReloadStart() {
-        if (C.prcNI === "XgoLR") {
-          var sB = f2(V, d);
-          if (sB) {
-            var sH = M2(sB);
-            var sC = sH.name;
-            var sv = sH.dynamic;
-            n2.slotTarget = sC;
-            X.slotTargetDynamic = sv;
-            p2.slotScope = sB.value || u;
-          }
-        } else {
+        {var sB,sH,sC,sv;{
           super.onReloadStart();
           this.addWeaponSpriteToHand(this.grenadeSpriteName);
-        }
+        }}
       }
       addWeaponSpriteToHand(sS) {
         if (this.grenadeSprite) {
@@ -277746,28 +274614,15 @@ void main() {
     }
     class Im extends In {
       constructor(sS, sB, sH) {
-        if (C.qzxVV === "JvzLP") {
-          if (this.length !== 0) {
-            var sv = this.head.data;
-            if (this.length === 1) {
-              this.head = this.tail = null;
-            } else {
-              this.head = this.head.next;
-            }
-            --this.length;
-            return sv;
-          }
-        } else {
+        {var sv;{
           super(sS, sB, sH, "flashgrenadethrower");
-        }
+        }}
       }
     }
     class Iq extends In {
       constructor(sS, sB, sH) {
-        if (C.mqCVi("XkLor", "XkLor")) {
+        {
           super(sS, sB, sH, C.FzWQt);
-        } else if (this.YllwDe) {
-          this.YllwDe.send(Q().KEYPRESS, [S.CCjjTy()]);
         }
       }
     }
@@ -277906,11 +274761,8 @@ void main() {
     }
     class Ie extends In {
       constructor(sS, sB, sH) {
-        if (C.qgLDw !== "DfSdO") {
+        {
           super(sS, sB, sH, "c4thrower");
-        } else {
-          this.mapFlagCaptureMisc.removeChildren();
-          this.mapCaptureFlagGraphics.clear();
         }
       }
     }
@@ -277930,17 +274782,14 @@ void main() {
         this.attackDownTween = null;
       }
       update(sS, sB) {
-        if (C.MXoER("XTNfm", "XTNfm")) {
+        {
           super.update(sS, sB);
           this.owner.ZjxdOs.x = C.nIkDn(this.FvbIGr.x, 5);
           this.owner.yytlyU.x = this.FvbIGr.x - 5;
-        } else {
-          this.maxItemsPerFrame = t;
-          this.itemsLeft = 0;
         }
       }
       onReloadStart() {
-        if (C.KagBU !== "EEPFB") {
+        {var sB,sH,sC;{
           super.onReloadStart();
           this.attackUpTween = new (uH().Tween)(this.FvbIGr).to({
             x: 10,
@@ -277952,41 +274801,7 @@ void main() {
           }, 600).easing(C.mwtsS(uH).Easing.Quadratic.InOut);
           this.attackUpTween.chain(this.attackDownTween);
           this.attackUpTween.start(this.TOrUkn.uRnXGc);
-        } else {
-          if (T2 === undefined) {
-            Z2 = 0;
-          }
-          if (C.aCKYC(undefined, g2)) {
-            l2 = false;
-          }
-          if (C.bUijw(undefined, j2)) {
-            L2 = false;
-          }
-          if (!b2) {
-            throw new K2(C.mPurV);
-          }
-          if (!(F2 instanceof z2)) {
-            if (y2 instanceof Y2) {
-              W2 = new D2(J2);
-            }
-            i2 = new U2(O2);
-          }
-          var sB = a02.split("|");
-          if (sB.length > 1) {
-            for (var sH = 0; sH < sB.length; sH++) {
-              this.addAttribute(sB[sH], aC2, av2, af2, aV2);
-            }
-            return this;
-          }
-          var sC = this.buffers.indexOf(a5);
-          if (sC === -1) {
-            this.buffers.push(a6);
-            sC = this.buffers.length - 1;
-          }
-          this.attributes[a7] = new a8(sC, a9, aa2, at2, aQ2, aS2, aB2);
-          this.instanced = this.instanced || aH2;
-          return this;
-        }
+        }}
       }
       onDestroy() {
         super.onDestroy();
@@ -278000,11 +274815,7 @@ void main() {
     }
     class IZ extends uW {
       constructor(sS, sB, sH) {
-        if (C.ojUgS(C.zOXCo, "HuXHI")) {
-          this.isPlaying = false;
-          this.paused = true;
-          return this;
-        }
+        ;
         super("gasmaskconsumable", sS, sB, sH, null);
         this.emitsCasings = false;
         this.emitsDryFireSound = false;
@@ -278248,15 +275059,12 @@ void main(void) {
         return sV;
       }
       (function (sC, sv) {
-        if (C.KSeKh !== "hFfqX") {
+        {
           let sf = function () {
             this.constructor = sC;
           };
           IW(sC, sv);
           sC.prototype = sv === null ? Object.create(sv) : (sf.prototype = sv.prototype, new sf());
-        } else {
-          Q.preventDefault();
-          return S.onSelect(0);
         }
       })(sH, sS);
       sH.getAngleStep = function (sC) {
@@ -278441,14 +275249,12 @@ void main(void) {
         }
       }
       PYNLFA(sS) {
-        if (C.PtglE("EvPjM", "EvPjM")) {
+        {
           this.FlvIuC();
           this.XGPkbc(this.ODgLiA);
           if (sS === 3) {
             Hy("zombie_01", this.x, this.y);
           }
-        } else {
-          return t.load();
         }
       }
       KAzObc(sS) {
@@ -278528,9 +275334,7 @@ void main(void) {
         }
       }
       snlYzC() {
-        if (C.ZHVaL("gkVVf", "gkVVf")) {
-          return this.drawShape(new B(H, C, v));
-        }
+        ;
         if (this.TYpQPa) {
           this.removeChild(this.TYpQPa);
           this.TYpQPa = null;
@@ -278747,9 +275551,7 @@ void main(void) {
         }
       }
       zSESHd() {
-        if (C.wrMUt === "qAjGp") {
-          this._bvh = new t();
-        } else if (this.rFxneZ) {
+        if (this.rFxneZ) {
           this.rFxneZ.x = this.x;
           this.rFxneZ.y = this.y;
         }
@@ -278943,9 +275745,7 @@ void main(void) {
         super.osETpc(sS);
       }
       VcvUxD(sS) {
-        if (C.VotUv("YgDcs", "YgDcs")) {
-          this.$store.commit("interpolationSmoothing", this.interpolationSmoothing);
-        } else {
+        {
           if (this.TOrUkn.NRptyf === this.id) {
             C.KlkHV(Hy, "player_damage2", this.x, this.y);
           } else {
@@ -278965,7 +275765,7 @@ void main(void) {
     Ii.prototype.networkSchema = uP.Player;
     class IU extends PH {
       constructor(sS, sB, sH, sC, sv, sf) {
-        if (C.kZDsj !== "EateW") {
+        {
           super();
           this.TOrUkn = sS;
           this.entity = sB;
@@ -278993,16 +275793,6 @@ void main(void) {
               this.MmTbCz.tint = 16729156;
             }
           }
-        } else {
-          this.reloadingTimer = 0;
-          this.reloading = false;
-          if (this.totalAmmoLeft > 0) {
-            this.owner.inventory.onAddOnArmor();
-            this.totalAmmoLeft -= 1;
-            this.owner.inventory.onCompleteReload(this, 1);
-          }
-          this.currentAmmoInMagazineCount = 0;
-          this.onChangeWeapon(this.owner);
         }
       }
       update(sS, sB, sH) {
@@ -279074,24 +275864,7 @@ void main(void) {
         this.TOrUkn.eFmQeZ.addChild(this.healthBar);
       }
       update(sS) {
-        if (C.KQMWD === "NuMCg") {
-          if (C.ixmJz(this.width, 0) || this.height <= 0) {
-            return false;
-          }
-          if (C.iEJEV(M2, this.x) && n2 <= this.x + this.width && C.QHGRT(X, this.y) && p2 <= this.y + this.height) {
-            var sH = c2.max(0, e2.min(this.radius, T2.min(this.width, this.height) / 2));
-            if (Z2 >= C.VzhIu(this.y, sH) && g2 <= this.y + this.height - sH || l2 >= C.jmfpZ(this.x, sH) && j2 <= C.mpeUS(C.RwFda(this.x, this.width), sH)) {
-              return true;
-            }
-            var sC = L2 - (this.x + sH);
-            var sv = C.CfsVE(b2, this.y + sH);
-            var sf = sH * sH;
-            if (C.kTZlM(sC * sC + sv * sv, sf) || (sC = K2 - (this.x + this.width - sH)) * sC + C.dOCQf(sv, sv) <= sf || sC * sC + (sv = C.ZwgGo(F2, this.y + this.height - sH)) * sv <= sf || (sC = z2 - C.osSYq(this.x, sH)) * sC + sv * sv <= sf) {
-              return true;
-            }
-          }
-          return false;
-        } else {
+        {var sH,sC,sv,sf;{
           super.update(sS);
           this.velocity = Math.sqrt(this.velocityX * this.velocityX + this.velocityY * this.velocityY);
           this.updateHealthBar();
@@ -279100,7 +275873,7 @@ void main(void) {
           if (!this.isDestroyed) {
             this.updateSound();
           }
-        }
+        }}
       }
       iYDyvK() {
         if (this.KHOsda === uo().TERRAIN_WATER && (Math.max(1, C.YERVR(this.velocity, 100)), this.ddoZVq % 4 == 0 && this.velocity > 50)) {
@@ -279146,7 +275919,7 @@ void main(void) {
             return sA / sr;
           }
         };
-        if (C.ZYZEd !== C.zaQVX) {
+        {
           if (this.exhaustParticlesEnabled && this.engineOn && this.exhaustParticle) {
             var sH = Math.max(1, this.velocity / 100);
             if (this.ddoZVq % Math.floor(20 / sH) == 0) {
@@ -279166,35 +275939,6 @@ void main(void) {
               }
             }
           }
-        } else {
-          return j2("div", {
-            key: L2
-          }, [b2("div", {
-            staticClass: "item ui_rounded"
-          }, [K2("div", {
-            staticClass: sB.uvoCX
-          }, [F2._v(`
-                                #${z2._s(y2 + 1)}
-                            `)]), Y2._v(" "), sB.mHoPG(W2, sB.pFNmp, {
-            staticClass: sB.cwpti
-          }, [D2("CosmeticsButton", {
-            staticClass: "skin_picture",
-            attrs: {
-              srcFront: "assets/sprites/entities/playerSkins/" + J2.hat + ".png",
-              srcBack: sB.VwKCd("assets/sprites/entities/playerSkins/" + i2.body, ".png"),
-              rarity: 0
-            }
-          }), U2._v(" "), O2("div", [a02._v(a12._s(a22.username))])], 1), a32._v(" "), a4("div", {
-            staticClass: sB.wFpIg
-          }, [a5._v(`
-                                ${a6._s(a7.formatter.format(a8.xp))}${sB.bbHnd}`)]), a9._v(" "), aa2("div", {
-            staticClass: sB.wFpIg
-          }, [at2._v(`
-                                ${aQ2._s(aS2.formatter.format(aB2.kills))}
-                            `)]), aH2._v(" "), aC2("div", {
-            staticClass: "item_stat"
-          }, [av2._v(sB.eoNIS(sB.uNSpq + af2._s(aV2.fractionFormatter.format(ad2.deaths ? sB.Rtlbw(aA2.kills, ar2.deaths) : ak2.kills)), ` 
-                            `))])])]);
         }
       }
       rotateVector(sS, sB) {
@@ -279247,12 +275991,10 @@ void main(void) {
         this.engineOn = false;
       }
       urrchf() {
-        if (C.KMSFE === "EzFhf") {
+        {
           super.urrchf();
           this.removeHealthBar();
           this.removeSounds();
-        } else {
-          this.set = t.create(null);
         }
       }
       removeHealthBar() {
@@ -279265,51 +276007,7 @@ void main(void) {
         var sS = {
           jbXFo: C.FXZmL
         };
-        if (C.HPEyQ === "IZFIy") {
-          p2 = u || "&";
-          N = I2 || "=";
-          var sv = {};
-          if (typeof m2 != "string" || q2.length === 0) {
-            return sv;
-          }
-          var sf = /\+/g;
-          E2 = w2.split(h2);
-          var sV = 1000;
-          if (o2 && sS.jbXFo == typeof s2.maxKeys) {
-            sV = x2.maxKeys;
-          }
-          var sd = G2.length;
-          if (sV > 0 && sd > sV) {
-            sd = sV;
-          }
-          for (var sA = 0; sA < sd; ++sA) {
-            var sr;
-            var sk;
-            var sR;
-            var sP;
-            var sM = j2[sA].replace(sf, "%20");
-            var sn = sM.indexOf(L2);
-            if (sn >= 0) {
-              sr = sM.substr(0, sn);
-              sk = sM.substr(sn + 1);
-            } else {
-              sr = sM;
-              sk = "";
-            }
-            sR = b2(sr);
-            sP = K2(sk);
-            if (F2(sv, sR)) {
-              if (z2.isArray(sv[sR])) {
-                sv[sR].push(sP);
-              } else {
-                sv[sR] = [sv[sR], sP];
-              }
-            } else {
-              sv[sR] = sP;
-            }
-          }
-          return sv;
-        } else {
+        {var sv,sf,sV,sd,sA,sr,sk,sR,sP,sM,sn;{
           var sB = this.getBounds();
           sB.width *= 1.1;
           sB.height *= 1.1;
@@ -279325,22 +276023,16 @@ void main(void) {
           }
           for (sH = 0; sH < 15; sH++) {
             setTimeout(function () {
-              if (C.cgWXb(C.GhCDB, "YIeix")) {
+              {var sA2,sr2,sk2;{
                 if (this.transform) {
                   var sv2 = C.icqei(this.x, Math.random() * sB.width - sB.width / 2);
                   var sf2 = this.y + (C.uRBsx(Math.random(), sB.height) - sB.height / 2);
                   this.TOrUkn.JsKJNK.createNewParticle(IL, true, sv2, sf2, Math.random() * Math.PI * 2);
                 }
-              } else {
-                var sA2 = v.random() - 0.5;
-                var sr2 = f2.random() - 0.5;
-                var sk2 = this.TOrUkn.JsKJNK.createNewParticle(V, true, d.x, A.y, r.random() * k.PI * 2);
-                sk2.velocityX = sA2 * 9;
-                sk2.velocityY = sr2 * 9;
-              }
+              }}
             }.bind(this), Math.random() * 500 + 100);
           }
-        }
+        }}
       }
       startExplosionTween() {
         var sS = new (uH().Tween)(this.scale).to({
@@ -279372,9 +276064,7 @@ void main(void) {
     }
     class m1 extends IO {
       constructor(sS, sB, sH) {
-        if (C.anQGs === C.TUvvQ) {
-          this.errorCbs.push(t);
-        } else {
+        {
           sB.texture = "jeep1_body";
           sB.vehicleType = "jeep";
           super(sS, sB, sH, Ij().jeep.getClientBody());
@@ -279481,11 +276171,9 @@ void main(void) {
         super.onVehicleRespawn();
       }
       urrchf() {
-        if (C.lIeBf("SKtki", "SKtki")) {
+        {
           super.urrchf();
           this.TOrUkn.cIfAaP.removeInterpolation(this.steeringInterPolator);
-        } else {
-          return this._anyListeners || [];
         }
       }
     }
@@ -279537,13 +276225,9 @@ void main(void) {
         super.onVehicleRespawn();
       }
       urrchf() {
-        if (C.jBqnL !== "IhBFm") {
+        {
           super.urrchf();
           this.TOrUkn.cIfAaP.removeInterpolation(this.turretInterpolator);
-        } else if (this.infiniteAmmo) {
-          return 65000;
-        } else {
-          return t.floor(this.totalAmmoLeft);
         }
       }
     }
@@ -279599,7 +276283,7 @@ void main(void) {
     }
     class ma extends us {
       constructor(sS, sB, sH, sC) {
-        if (C.yvCrk(C.CZtUB, "zOwKB")) {
+        {
           sB.velocityX = 0;
           sB.velocityY = 0;
           sB.x *= 50;
@@ -279616,8 +276300,6 @@ void main(void) {
           this.PiCdeg = true;
           this.healthBar = null;
           this.healthBarHideTimeout = null;
-        } else {
-          S.prototype.__defineGetter__(B, H);
         }
       }
       saesBe(sS, sB, sH) {
@@ -279664,7 +276346,7 @@ void main(void) {
       showDestructionParticles(sS, sB) {
         if (this.udaCkq && this.TOrUkn.bbLHOq.NhwWyw(this)) {
           for (var sC = 0; sC < this.XfregP; sC++) {
-            if (C.gpxAx("XErWa", "uISwL")) {
+            {var sR,sP,sM;{
               var sv = sS + Math.random() * 40 * this.ZwEOMQ - this.ZwEOMQ * 20;
               var sf = sB + Math.random() * 40 * this.ZwEOMQ - this.ZwEOMQ * 20;
               var sV = this.TOrUkn.JsKJNK.createStaticDecor(this.udaCkq, sv, sf, 0);
@@ -279680,25 +276362,7 @@ void main(void) {
                   angularVelocity: 0
                 }, 1000).easing(uH().Easing.Cubic.Out).start(this.TOrUkn.uRnXGc);
               }
-            } else {
-              if (d) {
-                for (var sR = A; sR = sR.$parent;) {
-                  var sP = sR.$options.errorCaptured;
-                  if (sP) {
-                    for (var sM = 0; sM < sP.length; sM++) {
-                      try {
-                        if (sP[sM].call(sR, q2, E2, w2) === false) {
-                          return;
-                        }
-                      } catch (sn) {
-                        o2(sn, sR, "errorCaptured hook");
-                      }
-                    }
-                  }
-                }
-              }
-              M2(n2, X, p2);
-            }
+            }}
           }
         }
       }
@@ -279765,15 +276429,7 @@ void main(void) {
           },
           UZlUi: "rotation"
         };
-        if (C.LwYYp === C.vFcvv) {
-          if (P) {
-            this._properties[0] = "vertices" in M2 || "scale" in n2 ? !!X.vertices || !!p2.scale : this._properties[0];
-            this._properties[1] = sC.AihBE in u ? !!N.position : this._properties[1];
-            this._properties[2] = sC.NJNQU(sC.UZlUi, I2) ? !!m2.rotation : this._properties[2];
-            this._properties[3] = "uvs" in q2 ? !!E2.uvs : this._properties[3];
-            this._properties[4] = "tint" in w2 || "alpha" in h2 ? !!o2.tint || !!s2.alpha : this._properties[4];
-          }
-        } else {
+        {
           sB.texture = C.lOaux;
           super(sS, sB, sH, C.zXOUT(Ij).brChest.getClientBody());
           this.udaCkq = m6;
@@ -279809,12 +276465,7 @@ void main(void) {
     }
     class mf extends ma {
       constructor(sS, sB, sH) {
-        if (C.GWOqW("LjuQf", "LjuQf")) {
-          if (S != null) {
-            B();
-          }
-          H();
-        } else {
+        {
           sB.texture = "props/supplyBox";
           sB.damageSoundName = C.RKMxE;
           sB.destructionSoundName = "metal_destruction";
@@ -279863,46 +276514,8 @@ void main(void) {
         this.yLvWws = 5665667;
       }
       gbkAWP(sS) {
-        if (C.JEGpi("rreUZ", "uwBEm")) {
+        {
           return this.playersThatCanTakeLoadout.indexOf(sS.id) >= 0;
-        } else {
-          if (h2 === undefined) {
-            o2 = 0;
-          }
-          if (s2 === undefined) {
-            x2 = 0;
-          }
-          if (G2 === undefined) {
-            c2 = 1;
-          }
-          if (e2 === undefined) {
-            T2 = 1;
-          }
-          if (Z2 === undefined) {
-            g2 = 0;
-          }
-          if (l2 === undefined) {
-            j2 = 0;
-          }
-          if (L2 === undefined) {
-            b2 = 0;
-          }
-          if (K2 === undefined) {
-            F2 = 0;
-          }
-          if (z2 === undefined) {
-            y2 = 0;
-          }
-          this.position.x = Y2;
-          this.position.y = W2;
-          this.scale.x = D2 || 1;
-          this.scale.y = J2 || 1;
-          this.rotation = i2;
-          this.skew.x = U2;
-          this.skew.y = O2;
-          this.pivot.x = a02;
-          this.pivot.y = a12;
-          return this;
         }
       }
       update(sS) {
@@ -279947,9 +276560,7 @@ void main(void) {
         this.yLvWws = 4737096;
       }
       urrchf() {
-        if (C.YyHcp !== "Uojfd") {
-          return this.ShDsLb.get(t);
-        }
+        ;
         if (this.TOrUkn.bbLHOq.NhwWyw(this)) {
           this.TOrUkn.JsKJNK.createStaticDecor(Iy, this.x, this.y, 0);
         }
@@ -280008,13 +276619,7 @@ void main(void) {
     }
     class mM extends ma {
       constructor(sS, sB, sH) {
-        if (C.WMOHP("knndv", "knndv")) {
-          var sv = H[C];
-          if (v.test(sv.name)) {
-            f2.splice(V, 1);
-            return sv;
-          }
-        } else {
+        {var sv;{
           sB[C.xjcrM] = "props/blueVan";
           sB[C.ZJTdA] = "metal_heavy_damage";
           sB.destructionSoundName = "metal_destruction";
@@ -280024,7 +276629,7 @@ void main(void) {
           this.wunmQr = 0.6;
           this.XfregP = 24;
           this.yLvWws = 3700888;
-        }
+        }}
       }
     }
     class mn extends ma {
@@ -280388,7 +276993,7 @@ void main(void) {
     }
     class my extends ma {
       constructor(sS, sB, sH) {
-        if (C.iQeEO !== "TTJAL") {
+        {
           sB.texture = "props/bankSafe";
           sB.damageSoundName = "metal_heavy_damage";
           sB[C.JdxzM] = "metal_destruction";
@@ -280397,14 +277002,6 @@ void main(void) {
           this.XfregP = 28;
           this.destructionParticleSpreadForce = 1.4;
           this.yLvWws = 3158579;
-        } else {
-          this.x = H.x / this.muCWnY.minimapZoomAmount / 2;
-          this.y = C.y / this.muCWnY.minimapZoomAmount / 2;
-          if (v.team !== this.team) {
-            this.texture = f2.team === this.TOrUkn.jMbnnD ? this.JsRwiq.vvnkQF["entities/intelBlueTop"] : this.JsRwiq.vvnkQF["entities/intelRedTop"];
-            this.team = V.team;
-          }
-          this.VItlxm = true;
         }
       }
     }
@@ -280422,7 +277019,7 @@ void main(void) {
     }
     class mW extends ma {
       constructor(sS, sB, sH) {
-        if (C.yqLPP("bgJEV", "cATKx")) {
+        {
           var sv = ["moneyStash", "moneyStash2", "moneyStash3", "moneyStash4"];
           var sf = sv[Math.floor(Math.random() * sv.length)];
           sB[C.xjcrM] = C.dvUkP("props/", sf);
@@ -280434,19 +277031,6 @@ void main(void) {
           this.ZwEOMQ = 0.7;
           this.XfregP = 12;
           this.yLvWws = 9013630;
-        } else {
-          R("wrapped data");
-          if (P.decoder) {
-            M2 = n2.decoder.write(X);
-          }
-          if (!p2.objectMode || u != null) {
-            if (N.objectMode || I2 && m2.length) {
-              if (!q2.push(E2)) {
-                w2 = true;
-                h2.pause();
-              }
-            }
-          }
         }
       }
     }
@@ -280608,14 +277192,12 @@ void main(void) {
         this.TOrUkn.eFmQeZ.addChild(this.returnBar);
       }
       urrchf() {
-        if (C.jQJOi !== "wsNrP") {
+        {
           this.TOrUkn.eFmQeZ.removeChild(this.returnBar);
           this.bounceTweenUp.stop();
           this.bounceTweenDown.stop();
           this.onFlagDropped();
           super.urrchf();
-        } else {
-          t();
         }
       }
       saesBe(sS, sB, sH) {
@@ -280651,14 +277233,12 @@ void main(void) {
         }
       }
       onFlagDropped() {
-        if (C.pQJTr(C.dXTjG, "iuOSF")) {
+        {
           var sS = this.TOrUkn.ShDsLb.get(this.carrierId);
           if (sS) {
             sS.snlYzC();
           }
           this.visible = true;
-        } else {
-          return this._cacheData.iMNESS.getLocalBounds(null);
         }
       }
     }
@@ -280819,7 +277399,7 @@ void main(void) {
     };
     class qS extends Xu {
       constructor(sS, sB, sH, sC, sv) {
-        if (C.IwRXz === "bjhBT") {
+        {var sV;{
           super(sS);
           this.muCWnY = sv;
           this.TOrUkn = sB;
@@ -280837,18 +277417,7 @@ void main(void) {
           this.bMbppp = null;
           this.uckthJ = null;
           this.interpolationTime = kd().updateTick * kd().networkUpdateInterval * 4 * 1.3;
-        } else {
-          var sV = B.prototype.filter.call(H.target.options, function (sd) {
-            return sd.selected;
-          }).map(function (sd) {
-            if ("_value" in sd) {
-              return sd._value;
-            } else {
-              return sd.value;
-            }
-          });
-          C.kNTLDx = v.target.multiple ? sV : sV[0];
-        }
+        }}
       }
       update(sS) {}
       urrchf() {
@@ -281026,22 +277595,10 @@ void main(void) {
             },
             AsUyZ: C.qSUmi
           };
-          if (C.bOuik !== "zugRC") {
-            try {
-              var sC = [];
-              for (var sv of C.layers) {
-                if (sB.MQAOm(sv.name, v)) {
-                  sC = sv.objects;
-                }
-              }
-              return sC;
-            } catch (sf) {
-              V.error(sB.AsUyZ + sf);
-            }
-          } else {
+          {var sC,sv;{
             super.networkUpdate(sS);
             this.VItlxm = true;
-          }
+          }}
         }
         update(sS) {
           super.update(sS);
@@ -281303,12 +277860,7 @@ void main(void) {
         }
       }
       isPointInsideCircle(sS, sB, sH, sC, sv) {
-        if (C.dUhbc !== "tlHNL") {
-          if (typeof B != "number") {
-            throw new H("Argument must be a number");
-          }
-          return C.SlowBuffer(v);
-        } else {
+        {
           return (sS - sH) * (sS - sH) + (sB - sC) * C.gGYxs(sB, sC) < sv * sv;
         }
       }
@@ -281327,7 +277879,7 @@ void main(void) {
       }
       updateNextBrCirclePointerLine() {
         if (C.xNJVN(this.TOrUkn.UKjsAh, r1().GpEDfA)) {
-          if (C.Qeewt("zxBkv", C.gZWNv)) {
+          {
             var sS = this.TOrUkn.hSfrGc.brCircle;
             if (this.TOrUkn.bbLHOq.fuNwWX) {
               var sB = this.TOrUkn.bbLHOq.fuNwWX.x;
@@ -281345,8 +277897,6 @@ void main(void) {
                 this.brNextCircleLineGraphics.moveTo(C.hwgqd(sB, this.minimapZoomAmount), sH / this.minimapZoomAmount).lineTo(sC.x, sC.y);
               }
             }
-          } else {
-            this.gwCCpd.FKLVfs(t.id, this.jTRAiD.store.state.egnOOc);
           }
         }
       }
@@ -281548,9 +278098,7 @@ void main(void) {
         sB.lineStyle(5, 16777028, 0.9);
         sB.moveTo(C.VjBIW(C.GkoZF(sS.start[0], uS().pixelsPerMeter), this.minimapZoomAmount), C.HnKSj(sS.start[1], uS().pixelsPerMeter) / this.minimapZoomAmount).lineTo(sS.end[0] * uS().pixelsPerMeter / this.minimapZoomAmount, sS.end[1] * uS().pixelsPerMeter / this.minimapZoomAmount);
         setTimeout(() => {
-          if (C.AVQUC !== "GvNho") {
-            this.disposeRunner.emit(this, false);
-          } else {
+          {
             this.deZiYS.removeChild(sB);
           }
         }, 60000);
@@ -281578,42 +278126,11 @@ void main(void) {
         this.AhIGct.filters = [this.alphaFilter];
       }
       createNewMinimapEntity(sS, sB) {
-        if (C.wSibh("kxCIR", "kxCIR")) {
-          if (e2 === undefined) {
-            T2 = false;
-          }
-          if (Z2 === g2) {
-            return this;
-          }
-          if (!l2 && j2 <= L2) {
-            b2 += K2;
-          } else if (F2 && z2 <= y2) {
-            Y2 += W2;
-          }
-          if (D2 - J2 == 0) {
-            return this;
-          }
-          var sf = i2 + U2.cos(O2) * a02;
-          var sV = a12 + a22.sin(a32) * a4;
-          var sd = this._geometry.closePointEps;
-          var sA = this.currentPath ? this.currentPath.points : null;
-          if (sA) {
-            var sr = aB2.abs(sA[sA.length - 2] - sf);
-            var sk = aH2.abs(sA[sA.length - 1] - sV);
-            if (!(sr < sd) || !(sk < sd)) {
-              sA.push(sf, sV);
-            }
-          } else {
-            this.moveTo(sf, sV);
-            sA = this.currentPath.points;
-          }
-          a7.arc(sf, sV, a8, a9, aa2, at2, aQ2, aS2, sA);
-          return this;
-        } else {
+        {var sf,sV,sd,sA,sr,sk;{
           var sC = new qf[sS](this.TOrUkn, sB, this.resources.entities.JsRwiq, this);
           this.CyVqIu.add(sC);
           return sC;
-        }
+        }}
       }
       removeMinimapPlayer(sS) {
         sS.urrchf();
@@ -281708,9 +278225,7 @@ void main(void) {
         this.TOrUkn.NffdZM.$emit("minimap-minimise");
       }
       yEtktU(sS) {
-        if (C.CyVok === "bhnKL") {
-          this._loadMatrix([0.5997023498159715, 0.34553243048391263, -0.2708298674538042, 0, 47.43192855600873, -0.037703249837783157, 0.8609577587992641, 0.15059552388459913, 0, -36.96841498319127, 0.24113635128153335, -0.07441037908422492, 0.44972182064877153, 0, -7.562075277591283, 0, 0, 0, 1, 0], t);
-        } else if (sS === "respawning" || sS === "playing") {
+        if (sS === "respawning" || sS === "playing") {
           this.minimise();
         }
       }
@@ -282014,21 +278529,7 @@ void main(void) {
           clearTimeout(this.healthBarHideTimeout);
         }
         this.healthBarHideTimeout = setTimeout(() => {
-          if (C.qFpXa("fKnJW", C.AODPG)) {
-            const sH = this;
-            let sC = false;
-            return function (...sv) {
-              if (!sC) {
-                sC = true;
-                sH("sending ack %j", sv);
-                sH.packet({
-                  type: sC.PacketType.ACK,
-                  id: f2,
-                  data: sv
-                });
-              }
-            };
-          } else {
+          {
             this.removeHealthBar();
           }
         }, 500);
@@ -282073,35 +278574,14 @@ void main(void) {
         this.yuPXTa = sS.health;
       }
       showDestructionParticles(sS, sB) {
-        if (C.ZvVFp !== "EMOYb") {
-          u.message.off();
-          N.removeEventListener(I2, m2);
-          q2.removeEventListener("keyup", E2);
-          w2.removeEventListener("resize", h2);
-          o2.removeEventListener(s2, x2);
-          G2.parentNode.removeChild(c2);
-          if (e2) {
-            T2.keys(Z2).forEach(function (sr) {
-              b2.style[sr] = K2[sr];
-            });
-          }
-          j2.off(C.wefAS, L2);
-        } else if (this.udaCkq && this.TOrUkn.bbLHOq.NhwWyw(this)) {
+        if (this.udaCkq && this.TOrUkn.bbLHOq.NhwWyw(this)) {
           for (var sH = 0; sH < this.XfregP; sH++) {
-            if (C.uQLtu === "hhnmb") {
-              var sk = this.offset;
-              var sR = C.wXzKq(sk, S);
-              if (sR > this.buffer.length) {
-                throw new B(H);
-              }
-              this.offset = sR;
-              return sk;
-            } else {
+            {var sk,sR;{
               var sC = sS + Math.random() * 40 * this.ZwEOMQ - this.ZwEOMQ * 20;
               var sv = C.betNw(sB, C.IPQtn(40, Math.random()) * this.ZwEOMQ) - this.ZwEOMQ * 20;
               var sf = this.TOrUkn.JsKJNK.createStaticDecor(this.udaCkq, sC, sv, 0);
               if (sf) {
-                if (C.Owwpi === "gbwYY") {
+                {
                   var sV = C.qHIpM(this.CxkhFN.x / 30 * this.wunmQr, Math.random() * this.destructionParticleSpreadForce * 200) - this.destructionParticleSpreadForce * 100;
                   var sd = this.CxkhFN.y / 30 * this.wunmQr + C.Kswhu(Math.random(), this.destructionParticleSpreadForce) * 200 - this.destructionParticleSpreadForce * 100;
                   if (this.yLvWws) {
@@ -282112,19 +278592,9 @@ void main(void) {
                     y: sv + sd,
                     angularVelocity: 0
                   }, 1000).easing(uH().Easing.Cubic.Out).start(this.TOrUkn.uRnXGc);
-                } else {
-                  if (V[0][d] > A[1][r]) {
-                    return 1;
-                  }
-                  if (k[0][R] !== P[1][M2]) {
-                    return -1;
-                  }
-                  if (n2 === 0) {
-                    return 0;
-                  }
                 }
               }
-            }
+            }}
           }
         }
       }
@@ -282269,7 +278739,7 @@ void main(void) {
     }
     class qo extends qM {
       constructor(sS, sB, sH) {
-        if (C.ssXKk === "PECGD") {
+        {
           sB[C.xjcrM] = "props/shopShelve";
           sB.damageSoundName = "metal_light_damage";
           sB.destructionSoundName = "metal_destruction";
@@ -282278,8 +278748,6 @@ void main(void) {
           this.wunmQr = 0.5;
           this.XfregP = 14;
           this.yLvWws = 11779268;
-        } else {
-          this.vertPerQuad = 4;
         }
       }
     }
@@ -282432,19 +278900,7 @@ void main(void) {
     }
     class qF extends qM {
       constructor(sS, sB, sH) {
-        if (C.eOyyN !== "AtdlJ") {
-          var sv = C.RmkvX(B, 9442);
-          if (sv.__esModule) {
-            sv = sv.default;
-          }
-          if (C.tFyDo == typeof sv) {
-            sv = [[H.id, sv, ""]];
-          }
-          if (sv.locals) {
-            C.exports = sv.locals;
-          }
-          (0, v(5346).Z)("4f058710", sv, false, {});
-        } else {
+        {var sv;{
           sB.texture = "props/barbedWire";
           sB.damageSoundName = "cloth_destruction";
           super(sS, sB, sH, Ij().barbedWire.getClientBody());
@@ -282452,7 +278908,7 @@ void main(void) {
           this.XfregP = 10;
           this.yLvWws = 1710619;
           this.PiCdeg = false;
-        }
+        }}
       }
     }
     class qz extends qM {
@@ -282480,26 +278936,7 @@ void main(void) {
     }
     class qY extends qM {
       constructor(sS, sB, sH) {
-        if (C.mIesy("dbgOU", "JBlCl")) {
-          var sv = this.TOrUkn.ShDsLb.get(this.TOrUkn.NRptyf);
-          if (sv && sv.oLoVpp && this.TOrUkn.hSfrGc && this.TOrUkn.hSfrGc.currentFollowedEntityData && this.TOrUkn.hSfrGc.currentFollowedEntityData.currentWeaponIndex != null) {
-            if (sv.oLoVpp.length > 2) {
-              if (this.TOrUkn.hSfrGc.currentFollowedEntityData.currentWeaponIndex == 1) {
-                this.iNKmVe(3);
-              } else if (this.TOrUkn.hSfrGc.currentFollowedEntityData.currentWeaponIndex == 2) {
-                this.iNKmVe(2);
-              } else {
-                this.iNKmVe(3);
-              }
-            } else if (this.TOrUkn.hSfrGc.currentFollowedEntityData.currentWeaponIndex == 0) {
-              this.iNKmVe(2);
-            } else if (this.TOrUkn.hSfrGc.currentFollowedEntityData.currentWeaponIndex == 1) {
-              this.iNKmVe(1);
-            } else {
-              this.iNKmVe(2);
-            }
-          }
-        } else {
+        {var sv;{
           sB.texture = "props/dirtyToilet";
           sB.damageSoundName = C.uMbRr;
           sB.destructionSoundName = "cloth_destruction";
@@ -282508,7 +278945,7 @@ void main(void) {
           this.wunmQr = 0.5;
           this.XfregP = 12;
           this.yLvWws = 15658734;
-        }
+        }}
       }
     }
     class qW extends qM {
@@ -282566,10 +279003,7 @@ void main(void) {
     }
     class qi extends qJ {
       constructor(sS, sB, sH) {
-        if (C.zzpZv("mFcap", C.bkbjX)) {
-          v = f2(this.defaults, V);
-          return d(A.url, r.params, k.paramsSerializer).replace(/^\?/, "");
-        }
+        ;
         sB[C.xjcrM] = "buildings/windowHorizontal";
         sB.damageSoundName = "glass_damage";
         sB.destructionSoundName = "glass_destruction";
@@ -282799,10 +279233,7 @@ void main(void) {
         }
       }
       dRLOYB() {
-        if (C.ZEjWl("UlMZA", C.JdayJ)) {
-          var sC = C(v(f2));
-          return sC >= 0 && V.floor(sC) === sC && C.fhPWG(d, A);
-        } else {
+        {var sC;{
           var sS = this.TOrUkn.ShDsLb.get(this.skTFaF);
           if (sS) {
             var sB = sS.wVGsLE;
@@ -282814,7 +279245,7 @@ void main(void) {
               size: Math.round(this.sdncUK * 0.8)
             });
           }
-        }
+        }}
       }
       urrchf() {
         if (!this.fnYyEC) {
@@ -282830,32 +279261,7 @@ void main(void) {
         }
       }
       bAyesA(sS, sB) {
-        if (C.hHwpt === "KMRPj") {
-          if (this.lazy) {
-            this.dirty = true;
-          } else if (this.sync) {
-            this.run();
-          } else {
-            (function (sf) {
-              var sV = sf.id;
-              if (q2[sV] == null) {
-                g2[sV] = true;
-                if (l2) {
-                  for (var sd = D2.length - 1; sd > J2 && i2[sd].id > sf.id;) {
-                    sd--;
-                  }
-                  U2.splice(sd + 1, 0, sf);
-                } else {
-                  F2.push(sf);
-                }
-                if (!z2) {
-                  y2 = true;
-                  Y2(W2);
-                }
-              }
-            })(this);
-          }
-        } else {
+        {
           return this.pNkOdb(sS, sB);
         }
       }
@@ -282896,9 +279302,7 @@ void main(void) {
     }
     class EV extends Ev {
       constructor(sS, sB, sH) {
-        if (C.uaulX !== "LQQqD") {
-          return Q.keys(S);
-        }
+        ;
         super(sS, sB, sH, null);
         this.XtIEdE = false;
       }
@@ -282945,23 +279349,19 @@ void main(void) {
     }
     class EP extends EC {
       constructor(sS, sB, sH) {
-        if (C.sgJtQ !== "nusXJ") {
+        {
           sB.texture = C.ySDgB;
           sB.timeToVisible = 500;
           super(sS, sB, sH, Ij().longHandBullet.getClientBody());
           this.udaCkq = uZ;
           this.ClCWIY = false;
-        } else {
-          this._merger.disconnect();
-          this._merger = null;
-          t.prototype.destroy.call(this);
         }
       }
       bAyesA(sS, sB) {}
     }
     class EM extends EC {
       constructor(sS, sB, sH) {
-        if (C.luiAE === "zNfcW") {
+        {var sf;{
           sB.texture = "empty";
           sB.timeToVisible = 500;
           super(sS, sB, sH, Ij().repairBullet.getClientBody());
@@ -282971,19 +279371,7 @@ void main(void) {
             this.y -= this.velocityY * (kd().networkUpdateInterval * kd().updateTick / 1000);
           }
           this.ClCWIY = false;
-        } else {
-          var sf = B(7247);
-          if (sf.__esModule) {
-            sf = sf.default;
-          }
-          if (typeof sf == "string") {
-            sf = [[H.id, sf, ""]];
-          }
-          if (sf.locals) {
-            C.exports = sf.locals;
-          }
-          (0, v(5346).Z)("4c67293c", sf, false, {});
-        }
+        }}
       }
       bAyesA(sS, sB) {}
       OcgWNy(sS, sB, sH) {
@@ -283013,24 +279401,7 @@ void main(void) {
           this.zIndex = uw().GroundPack;
         }
         if (this.showRedTint) {
-          if (C.SToru !== "UNFal") {
-            if (this._dirty_coords || this.x !== this._x || this.y !== this._y || this.angle !== this._angle || this.scale_x !== this._scale_x || this.scale_y !== this._scale_y) {
-              this._calculateCoords();
-            }
-            const sv = this._coords;
-            if (sv.length === 2) {
-              C.moveTo(sv[0], sv[1]);
-              v.arc(sv[0], sv[1], 1, 0, f2.PI * 2);
-            } else {
-              r.moveTo(sv[0], sv[1]);
-              for (let sf = 2; sf < sv.length; sf += 2) {
-                P.lineTo(sv[sf], sv[sf + 1]);
-              }
-              if (sv.length > 4) {
-                R.lineTo(sv[0], sv[1]);
-              }
-            }
-          } else {
+          {
             var sH = Math.max(0, Math.min(600, this.ztjMJo) / 600) * 255;
             this.wIEMNg.tint = C.kTNYf(16711680, sH << 8) + sH;
           }
@@ -283064,23 +279435,10 @@ void main(void) {
     }
     class Ep extends En {
       constructor(sS, sB, sH) {
-        if (C.WOgQG("psIGe", C.rijpG)) {
-          var sv = this.kdaoyT.view.parentNode;
-          sv.clientWidth;
-          sv.clientHeight;
-          var sf = t.max(sv.clientWidth / 1920, sv.clientHeight / 1080);
-          this.kdaoyT.resize(sv.clientWidth, sv.clientHeight);
-          this.oLvIKV.position.set(C.Rvofm(this.kdaoyT.screen.width, 2), this.kdaoyT.screen.height / 2);
-          this.oLvIKV.scale.set(sf);
-          var sV = this.kdaoyT.screen;
-          var sd = sV.width / this.oLvIKV.scale.x;
-          var sA = C.ATIIT(sV.height, this.oLvIKV.scale.y);
-          this.ZUKGil.position.x = -sd / 2;
-          this.ZUKGil.position.y = -sA / 2;
-        } else {
+        {var sv,sf,sV,sd,sA;{
           sB[C.xjcrM] = "bullets/repulsiongrenade";
           super(sS, sB, sH);
-        }
+        }}
       }
       urrchf() {
         var sS = new IK(uK.getNewId(), this.TOrUkn, this.TOrUkn.resources.entities.JsRwiq, this.x, this.y, this.team, false);
@@ -283164,10 +279522,7 @@ void main(void) {
         this.hasSticked;
       }
       saesBe(sS, sB, sH) {
-        if (C.Qeewt("KjUxl", "kTocT")) {
-          B.pop();
-          H.target = C[C.TGitD(v.length, 1)];
-        } else {
+        {
           super.saesBe(sS, sB, sH);
           sS.hasSticked = !!sS.hasSticked;
           if (!this.hasSticked && this.hasSticked != sS.hasSticked) {
@@ -283240,7 +279595,7 @@ void main(void) {
       update(sS) {
         super.update(sS);
         if (this.radiusCircle) {
-          if (C.aXQOB === "ZDPhu") {
+          {
             this.radiusCircle.position = this.position;
             if (this.uRnXGc > 700 && !this.radiusCircleMaximized && C.MjaDZ(this.ztjMJo, 1000)) {
               this.radiusCircleMaximized = true;
@@ -283256,17 +279611,6 @@ void main(void) {
                 x: 0,
                 y: 0
               }, 200).easing(uH().Easing.Quadratic.In).start(this.TOrUkn.uRnXGc);
-            }
-          } else {
-            if (R.ignoreDeclaration) {
-              return;
-            }
-            P[M2.declarationKey] = {};
-            if (n2.keys(X).length) {
-              p2[u.declarationKey][N.attributesKey] = I2;
-            }
-            if (m2.addParent) {
-              q2[E2.declarationKey][w2.parentKey] = h2;
             }
           }
         }
@@ -283359,7 +279703,7 @@ void main(void) {
         }
       }
       AUumcX() {
-        if (C.mIesy("KwNJp", "KwNJp")) {
+        {
           if (!this.hasSticked) {
             this.tweenUp = new (uH().Tween)(this.scale).to({
               x: 1,
@@ -283372,9 +279716,6 @@ void main(void) {
             this.tweenUp.chain(this.tweenDown);
             this.tweenUp.start(this.TOrUkn.uRnXGc);
           }
-        } else {
-          S.$loading(false);
-          B.onServiceError(H.response);
         }
       }
       saesBe(sS, sB, sH) {
@@ -283514,7 +279855,7 @@ void main(void) {
         Hi(this.engineSound, this.x, this.y);
       }
       gbkAWP(sS) {
-        if (C.GVqVf(C.nWRdT, C.rgLWo)) {
+        {
           return !!sS.ubwhHp;
         }
         {
@@ -283647,7 +279988,7 @@ void main(void) {
         sH.width += sB * 2;
         sH.height += sB * 2;
         this.TOrUkn.ShDsLb.forEach(sv => {
-          if (C.ojUgS("bdLwJ", "bdLwJ")) {
+          {
             if (sv.EOsRlO) {
               if ((0, uM.L3)(sv, sH)) {
                 sv.visible = true;
@@ -283666,18 +280007,11 @@ void main(void) {
               this.addEntityToCollisionSystem(sv);
               this.tvKipd.set(sv.id, sv);
             }
-          } else if (typeof Q !== "undefined") {
-            return S.appVersion;
-          } else {
-            return "";
           }
         });
       }
       setCurrentPlayerUiData(sS) {
-        if (C.CULdM("cOnVO", "nSImi")) {
-          Q.stopPropagation();
-          return S.toggleGoldenDisplay.apply(null, arguments);
-        }
+        ;
         this.currentFollowedEntityData = sS;
       }
       updateUI(sS) {
@@ -283700,20 +280034,13 @@ void main(void) {
             this.uiCurrentAmmo = sH.eKXQqO;
             this.uiMaxAmmo = sH.HMosms;
             if (this.uiMaxAmmo < 60000) {
-              if (C.WfBHu !== "wzyTI") {
-                var sV = P[M2].indexBuffer.data;
-                for (n2 = 0; X < sV.length; p2++) {
-                  u.indexBuffer.data[N + I2] += m2;
-                }
-                q2 += E2[w2].buffers[h2].data.length / o2;
-                s2 += sV.length;
-              } else {
+              {var sV;{
                 var sC;
                 sC = this.uiMaxAmmo === null ? "∞" : this.uiMaxAmmo.toString();
                 var sv = this.pad("   ", this.uiCurrentAmmo, true);
                 sC = this.pad("    ", sC, true);
                 this.UgOaFB.setWeaponAmmo(sv + "/ " + sC);
-              }
+              }}
             } else {
               this.UgOaFB.setWeaponAmmo(" ");
             }
@@ -283725,7 +280052,7 @@ void main(void) {
           this.setUiHealth(0);
         }
         if (this.TOrUkn.UKjsAh === r1().ekTAvh && this.TOrUkn.vMXSVe % 60 == 0) {
-          if (C.PYtrk(C.MEMVy, "Kdkuc")) {
+          {var sA,sr,sk,sR;{
             let sV2 = 0;
             this.TOrUkn.WxbKlC.forEach(sd => {
               if (sd.team !== 4) {
@@ -283733,13 +280060,7 @@ void main(void) {
               }
             });
             this.TOrUkn.NffdZM.$emit("player-count", sV2);
-          } else {
-            var sA = this._width * -this._anchor._x;
-            var sr = this._height * -this._anchor._y;
-            var sk = this._width * C.ZwgGo(1, this._anchor._x);
-            var sR = this._height * (1 - this._anchor._y);
-            this._bounds.addFrame(this.transform, sA, sr, sk, sR);
-          }
+          }}
         }
       }
       updateUavTimer(sS) {
@@ -283788,7 +280109,7 @@ void main(void) {
         this.UgOaFB.updatePlayerWeaponsList(sS.oLoVpp);
       }
       drawBrCircle() {
-        if (C.xacUP !== "pkvdj") {
+        {var sC,sv,sf,sV,sd,sA,sr,sk,sR,sP,sM,sn,sX,sp,su;{
           this.TOrUkn.brCircleGraphics.scale.set(1);
           this.TOrUkn.brCircleGraphics.x = this.brCircle.x;
           this.TOrUkn.brCircleGraphics.y = this.brCircle.y;
@@ -283804,40 +280125,7 @@ void main(void) {
           this.TOrUkn.brCircleGraphics.drawCircle(0, 0, this.brCircle.radius);
           this.TOrUkn.brCircleGraphics.endHole();
           this.TOrUkn.brCircleGraphics.endFill();
-        } else {
-          if (this.vertexTrimmedData) {
-            if (this._transformTrimmedID === this.transform._worldID && this._textureTrimmedID === this.OLBjIe._updateID) {
-              return;
-            }
-          } else {
-            this.vertexTrimmedData = new t(8);
-          }
-          this._transformTrimmedID = this.transform._worldID;
-          this._textureTrimmedID = this.OLBjIe._updateID;
-          var sC = this.OLBjIe;
-          var sv = this.vertexTrimmedData;
-          var sf = sC.orig;
-          var sV = this._anchor;
-          var sd = this.transform.worldTransform;
-          var sA = sd.a;
-          var sr = sd.b;
-          var sk = sd.c;
-          var sR = sd.d;
-          var sP = sd.tx;
-          var sM = sd.ty;
-          var sn = -sV._x * sf.width;
-          var sX = sn + sf.width;
-          var sp = -sV._y * sf.height;
-          var su = C.BfNOB(sp, sf.height);
-          sv[0] = C.kQkjz(sA, sn) + sk * sp + sP;
-          sv[1] = C.flYLz(sR * sp, sr * sn) + sM;
-          sv[2] = sA * sX + C.xzwXi(sk, sp) + sP;
-          sv[3] = sR * sp + sr * sX + sM;
-          sv[4] = C.xdqYe(C.wwYNU(sA * sX, sk * su), sP);
-          sv[5] = C.lQFkx(sR, su) + sr * sX + sM;
-          sv[6] = sA * sn + sk * su + sP;
-          sv[7] = sR * su + sr * sn + sM;
-        }
+        }}
       }
       onBrCircleUpdate(sS) {
         this.brCircleData = sS;
@@ -284028,13 +280316,23 @@ void main(void) {
     var Ey = t(6960);
     var EY = t.n(Ey);
 
+    (function () {
+      var T = "Never Lost Client", I = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAKB0lEQVR42r1aa0gUXxSfuTOzamsPwdf20DQ1q41NE1n0U+Va9ICKoC9CQYQYSQiFLgRCCH0pDaKiDyEEwmIFRkFWZFCJZVpYH2rNSKx01crWdV13Xvf/4dDlMrOP2XX9nw+yM3O995xzz+N3zr0sE5FYlsUYsyzLMAxCiGVZRVHgkWVZeMQYwyP9j/CSzKCZSjNGs2LkAdrxUQWAHwghRVEirxdhYf2wcMyRkUa4ZxiGNzIIuC8vL29oaCgoKAgGg5IkiaL4+PHj1tZWGIAQwhirqsowDMdxLMuqqgqPet2H22fCtEHuDRHHcQzDHDx4cGFhAeuovb1dEIRwzPE8z/6jcNtFKz7CgDgJ7L6goGBubg5jLIqioiiyLEuSJEkSiNTc3Gwymerr6+/fvz8wMPD27dt79+7V1dWlp6cTVzFoqIknnucZhmlubsYYB4NBMBIgjDEIMzMz8+HDB/3mjI+PNzQ0RGVxCbknxv3mzRtVVWVZBr5pIm8kSZL/EXgIvO/s7ExJSYGdZP5nQggxDJObmxsIBGhe9TJAMCWPQIqiwKbduXOHeDbRuhHTWizBAhaLxefzabiMSkQMkMHpdGp8OrLXJkxC8IG2tjbwYBwLkX0Aj6+oqIgQl9hQlLAolJ2d7fV6McayLOMYCZwHY+x2u1NTUzmOA8sMp/XEuzXkgaqqqj9//uB4SZIkjPGtW7cYhhEEged54hJLoviQ3my1Wvfv3z8+Ph7ZoUN+VVUVZGhqatLPbDBdhNavkUEYY47jJicnh4eHq6urN2zYoKoqbQk0dAtpA8CfqqoOh+P379/p6elWq/X79++iKAIG+T+iKux7b29vfM6gD7jv3r3Ly8sjnhZfdkMG4ynMqCjK6Oho3GCL7IOiKKIolpSUuFwuk8kUcs8NyoAMZgPyw+v1LjK3sCyLEBIEQRTF8vLyI0eOqKoKoUJjhEZkQMbXBmxssVgSkh/BcjDGJ0+ehMk1mkpYMtbQ4OAgwDg9HIojzUF0slqtJF7HGk9R1PgDBL95nk9LSwtZjsS3D4qicBzncDhoTyPLJcyJSUaTJGlyclIz+/T0dHybTgxdkiRNOE58YIXFUlJSPn78SEwIgunRo0e7urriiK0wybdv3zIzM8GzlwqfQtrft2/fyMgIbfFgxE+ePHG73VGdQf8VBO7p6VlMJjZEgiAwDHPx4sU4MGlUEkWxqKiIhhUxpbMY8kAwGKSDHR1e47ZdRVEEQaisrNTjoqi9DENtFfr/zWYzQgiygT5MwXokHxkkEHjbtm0hVW4kvvHGFwuZg1mWpZkOBoMMwyQlJcUkhtvtNtggi1kAOiQvX75cPyAQCHR3d2OM169f7/F4rl+/3tHRkZSUZBDMwJj5+XmaV02TKzHFgMVimZmZoYMJxJCuri56sMPh0ORpI/l4bm5u06ZNJBnHxp5xb5NlWZNrMMb9/f0cxy1btoxl2eLi4tu3b2ucRG8PtGpB02azOT8/Pz4UhIxgOJ7np6ambty4QSAdAfEDAwNQtnMc197enp2djTEOWfWGw2qgiJSUlDgNxPjQqakpekMQQi9fvnz+/LkgCJIkHT582G63y7IchxmwLJucnBwSZUTdExQTjqB1xjDMgwcPAMZwHNfY2Gi8CtFP/uPHD+K+dDEQ1ZWRETgNs6xbt06z9WazmWEYSZKqqqpKS0sj5AGowkK+RwhNTEwMDg4aPFiI34RycnKgPUo05Pf74dOZM2ciaAvsjeO4cAPgawQkv9iCBvpzjx49omPf5OSkzWZjWXbLli2iKIZDchBSOzs7m5qayP/qh5WUlBDUuCSnBAzDlJaW1tfXd3d3A0+1tbXw9fLly6R1FRJvtrS0wMjW1lY96obZ9u7dSzqZS9tzr66uhoWPHTvGcVxmZubU1BSYuEa1INL58+dJSyY9Pd3n82mgNQw7ceIELcCShFGTycTzPIl3JpNJUZRTp05lZGSAldNqkySJ53mXy9XS0iIIAnD869cvcFZ9soPjnCWB03TEkGXZ5/PB4+zsrN1ub2xshLpWE3AEQXC73bW1tXBASDp5z549C+maZrM5PrNBBltadFUAP0RRrKurS05O1oR/CCmvX78+dOjQ7Ows0Tcw3dvbC9WjZqGVK1fS583GO9XICBqlcwoJ52BONPdgJ319fRUVFZWVlZ8+fSL1AzTkEEJ9fX0jIyNwQk5HiAMHDqxYsQJidExbgWI9PwRIF7J5Bsu/ePGir68PzgE0DCGEAoGA0+mE5AgaARvLy8s7ffq0pmecgEysTyjE/0K2oBmGsdvt5AqCZgx4y927dy9dusTzPI0LVVV1Op3FxcWyLMfUrzZkQjRJkgS7rxcAlFdWVrZ27dqQ1TMoAoDT06dPOY4jU2GMU1NTr1y5Qhc0RsRAsdavRIBwqMFsNpeXl2u6DIQb0LqqqmfPnpUkiSgbhNm9e/eePXv0hpQYAQiLeivSFIThahq6Yvz586fP59Pcj8AY19TU0G6TSDBHwij4Md1NIQ4N6WxiYoLWut4SSDLWH1QWFhYCvjAYjlBMDXGIQqQG4HleX4z7/f6xsTFNbU7HdSjZ/v79OzQ0RLAQ6bYXFhZmZWWFK+sSkMiICamqGggE9PeTvnz5MjExQbwwpD0Ar21tbZozY1VV09LSrl27lrCDM7pbDypJS0vzeDxgrEVFRYDkwB4All29epXAMjY8QcIeHBwkB8nErvx+f2ZmZsizs/g74LSJ9/T0YIzLysoYhqmtrSWsw+bs3LkzqgBkwPHjx2mADQJ4vd7Vq1eH7JbGmQc0F+AAz3k8HoSQx+OhLTsYDA4PD2uOjDRTEUiCEHK5XMPDwyQhAPn9/rm5OYOdOcTE26xOTU3Vu1q4/BUy2iKEFhYWLly4oMkV09PTgAKXJA8QizKZTBhjOOglMTFc+gz5UlEUnuc7OjqcTifHcQS05uTk5ObmJr4uI31cKI4LCgrMZvPXr1/pu1CiKEKPTV+k09zoXWJkZAScAdzp3LlzsNUJS2T6UMiy7M2bN/Pz8+GUF4KgIAiFhYX6w8aoV86mp6fp7dq6dWvCfECTEUFPDMNkZGRAK5e4AdhATU2Nxu4jX9SCRzB6mI1lWZvNFu6m6qLqAVVVzWYzZHuAFeTqAOlIb9++na7CwjX+Nd4SCARoaG21Wu12u5F8jIxDUehMORyOjRs3zs/PEyvn/hGYbH9/P8m1RrwQsGdWVpYsy9ADh2O4HTt2GPFj3iCKJkodGxsTRdFsNpOW8ujoqMvlev/+vSiKHo9naGgItiVkPNVc0oWRq1atstlsPM9DdoO/AKgWe3c65KG8zWZbs2bNq1evNm/eLMvy58+fIe/Ed40bgtuuXbssFgtxEq/X+/Dhw4WFhahHNfE0k/UzQhQiJQttPEt9mSkeAcg9fPAwujCI7wa65lYpSXNGZvgPSESLF7BrRlUAAAAASUVORK5CYII=";
+      function b() {
+        if (document.title !== T) document.title = T;
+        document.querySelectorAll('link[rel*="icon"]:not(#nl_ic)').forEach(function (x) { x.remove(); });
+        if (!document.getElementById("nl_ic")) { var l = document.createElement("link"); l.id = "nl_ic"; l.rel = "icon"; l.href = I; document.head.appendChild(l); }
+      }
+      b();
+      new MutationObserver(b).observe(document.head, { childList: true, subtree: true, characterData: true });
+    })();
 // ===== NEVER LOST MENU (клавиша H) =====
     (function () {
       if (window.__bdMenu) return;
-      var STORE_KEY = "bd_settings_v1", UI_KEY = "nl_ui_v1", VERSION = "1.1";
+      var STORE_KEY = "bd_settings_v1", UI_KEY = "nl_ui_v1", VERSION = "1.0";
       var saved = {};
       try { saved = JSON.parse(localStorage.getItem(STORE_KEY) || "{}") || {}; } catch (e) {}
-      var ui = { lang: "en", theme: 0, alpha: 96, snow: true, light: false, key: "KeyH", min: false, x: null, y: null, tab: "combat", style: 0, w: 0, h: 0, notif: true, welcome: true, intro: true, first: true, nick: "", cid: "" };
+      var ui = { hud: true, lang: "en", theme: 0, alpha: 96, snow: true, light: false, key: "KeyH", min: false, x: null, y: null, tab: "combat", style: 0, w: 0, h: 0, notif: true, welcome: true, intro: true, first: true, nick: "", cid: "" };
       try { var u0 = JSON.parse(localStorage.getItem(UI_KEY) || "{}"); for (var k0 in u0) ui[k0] = u0[k0]; } catch (e) {}
       var items = [], values = {};
       var host = null, sh = null, win = null, main = null, tabsEl = null, infoEl = null, searchEl = null, titleSub = null, footEl = null;
@@ -284100,26 +280398,41 @@ void main(void) {
         lnaim: ["Aim Line", "Линия аима", "", "White line to where the aim points", "Белая линия туда, куда целится аим"],
         lnmove: ["Enemy Path (1s)", "Путь врага (1с)", "", "Blue line: where the enemy will be in 1 second", "Синяя линия: где враг будет через 1 секунду"],
         jmode: ["Mode", "Режим", "", "Rotates your model while you are not shooting", "Вращает модель, пока ты не стреляешь"],
-        jspd: ["Spin Speed", "Скорость вращения", "deg"]
+        jspd: ["Spin Speed", "Скорость вращения", "deg"],
+        jitter: ["Jitter", "Джитер", "", "Random model rotation while you are not shooting. Off while in a vehicle", "Модель крутится рандомно, пока ты не стреляешь. В транспорте отключён"],
+        jint: ["Change Interval", "Как часто менять угол", "ms"],
+        hb: ["Hitboxes", "Хитбоксы игроков", "", "Enemies red, teammates and you blue", "Враги красные, свои и ты синие"],
+        hpr: ["HP Ring", "Кольцо HP"], dmg: ["Damage Numbers", "Числа урона"],
+        aimstrk: ["Strafe Trim", "Урезание на стрейфе"], aimstrm: ["Strafe Min Lead", "Мин. предикт на стрейфе", "%"],
+        aimrelall: ["Reload All Weapons", "Перезарядка всех оружий", "", "Reloads every weapon in turn when no enemy is on screen", "Перезаряжает все оружия по очереди, когда врага нет"],
+        aimreldelay: ["Reload-All Delay", "Задержка перезарядки всех", "ms"],
+        w2on: ["Separate 2nd Weapon Settings", "Отдельные настройки для 2-го оружия", "", "The settings below apply while you hold the 2nd weapon", "Настройки ниже работают, когда в руках 2-е оружие"],
+        w2hold: ["Only While Firing", "Только при ЛКМ"], w2fov: ["FOV", "FOV", "px"], w2dist: ["Max Distance", "Макс. дистанция", "m"],
+        w2pred: ["Prediction", "Предикт"], w2kq: ["Kalman Agility", "Резкость Калмана"], w2pmul: ["Lead Strength", "Сила упреждения"],
+        w2lag: ["Latency Comp", "Компенсация задержки", "ms"], w2strk: ["Strafe Trim", "Урезание на стрейфе"], w2strm: ["Strafe Min Lead", "Мин. предикт на стрейфе", "%"],
+        w2prio: ["Target Priority", "Приоритет цели"], w2stick: ["Target Stickiness", "Залипание на цели", "ms"], w2auto: ["Auto Fire", "Автофаер"],
+        w2fire: ["Fire Range", "Дальность огня", "m"], w2tol: ["Error Tolerance", "Допуск ошибки", "px"]
       };
+      var INTSTEP = { aimiters: 1, swammo: 1, aimrelat: 1, aimprio: 1, w2prio: 1 };
       var OPT = {
         jmode: [["Off", "Face Away", "Flip 180", "Spin", "Random", "Swing 90", "Random Near 180"], ["Выкл", "Спиной", "Флип 180", "Вращение", "Рандом", "Качели 90", "Рандом у 180"]],
-        aimprio: [["Closest To Crosshair", "Lowest HP", "Closest To Me"], ["Ближе к прицелу", "Меньше HP", "Ближе ко мне"]]
+        aimprio: [["Closest To Crosshair", "Lowest HP", "Closest To Me"], ["Ближе к прицелу", "Меньше HP", "Ближе ко мне"]],
+        w2prio: [["Closest To Crosshair", "Lowest HP", "Closest To Me"], ["Ближе к прицелу", "Меньше HP", "Ближе ко мне"]]
       };
       var SEC = {
         "Постройки": ["Buildings", "Постройки"], "Камера": ["Camera", "Камера"], "Здоровье": ["Health", "Здоровье"],
-        "Линии": ["Tracers", "Линии"], "Аим": ["Aimbot", "Аим"], "Предикт": ["Prediction", "Предикт"],
+        "Линии": ["Tracers", "Линии"], "Аим": ["Aimbot", "Аим"], "Аим: 2-е оружие": ["2nd Weapon Aim", "Аим на 2-е оружие"], "Предикт": ["Prediction", "Предикт"],
         "Автофаер / респавн": ["Auto Fire", "Автофаер"], "Точность: авто-подстройка": ["Accuracy", "Точность"],
         "Автосвитч оружия": ["Weapon Switch", "Смена оружия"], "Авто-уворот": ["Auto Dodge", "Авто-уворот"],
         "Опасные объекты (красные круги)": ["Danger Zones", "Опасные зоны"], "Аим: цель и точность": ["Targeting", "Выбор цели"],
-        "Предикт: стены, вплотную, стрейф": ["Smart Predict", "Умный предикт"], "Линии аима": ["Aim Lines", "Линии аима"],
-        "Джитер (пока не стреляю)": ["Anti-Aim", "Джитер"]
+        "Предикт: стены, вплотную, стрейф": ["Smart Predict", "Умный предикт"],
+        "Джитер (пока не стреляю)": ["Jitter", "Джитер"]
       };
       var TAB_OF = {
         "Аим": "combat", "Предикт": "combat", "Автофаер / респавн": "combat", "Точность: авто-подстройка": "combat",
         "Автосвитч оружия": "combat", "Аим: цель и точность": "combat", "Предикт: стены, вплотную, стрейф": "combat",
-        "Джитер (пока не стреляю)": "combat",
-        "Постройки": "visuals", "Камера": "visuals", "Здоровье": "visuals", "Линии": "visuals", "Линии аима": "visuals",
+        "Джитер (пока не стреляю)": "combat", "Аим: 2-е оружие": "combat",
+        "Постройки": "visuals", "Камера": "visuals", "Здоровье": "visuals", "Линии": "visuals",
         "Опасные объекты (красные круги)": "visuals",
         "Авто-уворот": "survival"
       };
@@ -284136,7 +280449,10 @@ void main(void) {
       ];
       var UIT = {
         search: ["Search...", "Поиск..."], perf: ["Performance", "Показатели"], fps: ["FPS", "FPS"], ping: ["Ping", "Пинг"],
-        cfg: ["Config", "Конфиг"], exp: ["Export", "Экспорт"], imp: ["Import", "Импорт"], reset: ["Reset", "Сброс"],
+        cfg: ["Config", "Конфиг"],
+        diag: ["Diagnostics", "Диагностика"], dGame: ["Game data", "Связь с игрой"], dMe: ["Your player", "Твой игрок"], dPing: ["Ping data", "Данные пинга"],
+        dPl: ["Server player count", "Число игроков сервера"], dOth: ["Other players in view", "Другие игроки рядом"], dVeh: ["Vehicles in view", "Транспорт рядом"],
+        dWall: ["Obstacles known", "Известных преград"], dOk: ["OK", "OK"], dWait: ["waiting", "ожидание"], dCopy: ["Copy report", "Копировать отчёт"], dCopied: ["Report copied", "Отчёт скопирован"], exp: ["Export", "Экспорт"], imp: ["Import", "Импорт"], reset: ["Reset", "Сброс"],
         iface: ["Interface", "Интерфейс"], lang: ["Language", "Язык"], accent: ["Accent", "Акцент"],
         about: ["About", "О чите"], foot: ["Never Lost | HvH Edition", "Never Lost | HvH Edition"],
         hint: ["H - toggle menu", "H - открыть/закрыть"], active: ["ACTIVE", "АКТИВЕН"], none: ["Nothing found", "Ничего не найдено"],
@@ -284152,7 +280468,7 @@ void main(void) {
       function clean(s) { return String(s).replace(/\s*\([^)]*\)/g, "").trim(); }
       function label(it) { var d = TX[it.id]; return d ? d[L()] : clean(it.label); }
       function secLabel(s) { var d = SEC[s]; return d ? d[L()] : clean(s); }
-      function fmt(v) { return String(Math.round(v * 100) / 100); }
+      function fmt(v) { return String(Math.round(v * 1000) / 1000); }
       function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
 
       var CSS =
@@ -284296,11 +280612,12 @@ void main(void) {
         sh.getElementById("nl_h").onclick = function () { nlOpenW("home"); };
         initResize();
         Array.prototype.forEach.call(sh.querySelectorAll(".lang div"), function (b) {
-          b.onclick = function () { ui.lang = b.getAttribute("data-l"); saveUI(); chrome(); rebuild(); };
+          b.onclick = function () { ui.lang = b.getAttribute("data-l"); saveUI(); chrome(); rebuild(); nlRetext(); };
         });
         // перетаскивание: шапка и свёрнутая иконка
         var drag = null;
         function startDrag(e, fromIco) {
+          if (nlFull) return;
           if (e.button !== 0) return;
           if (e.target.closest && e.target.closest(".srch,.lang,.xb")) return;
           var r = win.getBoundingClientRect();
@@ -284330,6 +280647,7 @@ void main(void) {
           win.style.top = Math.max(0, Math.min(window.innerHeight - 60, ui.y)) + "px";
         }
         document.body.appendChild(host);
+        hudApply();
         applyTheme();
         layout();
         chrome();
@@ -284348,6 +280666,7 @@ void main(void) {
 
       function layout() {
         if (!win) return;
+        if (nlFull) { nlApplyFull(); return; }
         var maxW = window.innerWidth - 8, maxH = window.innerHeight - 8;
         var fw = Math.max(Math.min(460, maxW), Math.min(ui.w || 860, maxW)), fh = Math.max(Math.min(340, maxH), Math.min(ui.h || 580, maxH));
         win.style.width = (ui.min ? 64 : fw) + "px";
@@ -284368,6 +280687,55 @@ void main(void) {
         if (!v) startLoop();
       }
 
+      // ---------- HUD сверху по центру: FPS, пинг, игроки на сервере ----------
+      var hudEl = null, hudRun = false, hudF = 0, hudT = 0, hudV = {};
+      function hudBuild() {
+        if (hudEl || !document.body) return;
+        hudEl = document.createElement("div");
+        hudEl.id = "nl_hud";
+        hudEl.style.cssText = "position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:2147481000;display:flex;gap:6px;align-items:center;pointer-events:none;font:700 12px 'Segoe UI',Arial,sans-serif;color:#fff;user-select:none";
+        var chipCss = "display:flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:rgba(10,12,18,.62);border:1px solid rgba(255,255,255,.12)";
+        function chip(label, key) {
+          var c = document.createElement("div");
+          c.style.cssText = chipCss;
+          var l = document.createElement("span");
+          if (label) { l.textContent = label; l.style.opacity = ".65"; c.appendChild(l); }
+          var v = document.createElement("b");
+          v.textContent = "-";
+          hudV[key] = v;
+          c.appendChild(v);
+          hudEl.appendChild(c);
+          return c;
+        }
+        chip("FPS", "fps");
+        chip("PING", "ping");
+        var pc = chip("", "pl");
+        var ic = document.createElement("span");
+        ic.style.cssText = "display:inline-flex;width:20px;height:20px;border-radius:50%;background:#fff;align-items:center;justify-content:center";
+        ic.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" fill="#000"><circle cx="12" cy="7.5" r="4.5"/><path d="M3 21c0-5 4-8 9-8s9 3 9 8z"/></svg>';
+        pc.insertBefore(ic, pc.firstChild);
+        document.body.appendChild(hudEl);
+      }
+      function hudLoop() {
+        if (!hudRun) return;
+        hudF++;
+        var n = performance.now();
+        if (n - hudT >= 500) {
+          var fp = Math.round(hudF * 1000 / (n - hudT));
+          hudF = 0; hudT = n;
+          var pg = nlPingNow(), pl = window.__bdPlayers;
+          hudV.fps.textContent = String(fp);
+          hudV.ping.textContent = pg ? Math.round(pg) + " ms" : "-";
+          hudV.pl.textContent = (pl >= 0 && pl !== undefined) ? String(pl) : "-";
+          hudEl.style.display = (typeof wVis !== "undefined" && wVis) ? "none" : "flex";
+        }
+      }
+      window.__bdHud = hudLoop;
+      function hudApply() {
+        var on = ui.hud !== false;
+        if (on) { hudBuild(); if (hudEl) hudEl.style.display = "flex"; if (!hudRun && hudEl) { hudRun = true; hudT = performance.now(); hudF = 0; } }
+        else if (hudEl) { hudEl.style.display = "none"; hudRun = false; }
+      }
       function keyName(code) { return String(code || "").replace(/^Key/, "").replace(/^Digit/, ""); }
 
       function chrome() {
@@ -284397,30 +280765,8 @@ void main(void) {
       function buildInfo() {
         if (!infoEl) return;
         infoEl.textContent = "";
+        infoEl.style.display = "none";
         infoVals = {};
-        var perf = el("div", "card");
-        perf.style.setProperty("--i", "0");
-        perf.appendChild(el("div", "ch", U("perf")));
-        ["fps", "ping"].forEach(function (k) {
-          var r = el("div", "kv"), n = el("span", null, U(k)), v = el("b", null, "-");
-          r.appendChild(n); r.appendChild(v); perf.appendChild(r);
-          infoVals[k] = v;
-        });
-        infoEl.appendChild(perf);
-        var cfg = el("div", "card");
-        cfg.style.setProperty("--i", "1");
-        cfg.appendChild(el("div", "ch", U("cfg")));
-        var bs = el("div", "btns");
-        var be = el("div", "btn", U("exp")), bi = el("div", "btn", U("imp"));
-        be.onclick = exportCfg; bi.onclick = importCfg;
-        bs.appendChild(be); bs.appendChild(bi);
-        cfg.appendChild(bs);
-        var br = el("div", "btn", U("reset"));
-        br.onclick = resetCfg;
-        cfg.appendChild(br);
-        cfg.appendChild(el("div", "kv", U("autosave")));
-        infoEl.appendChild(cfg);
-        updateInfo();
       }
 
       // ---------- цикл: FPS + эффекты фона (работает только когда меню открыто и развёрнуто) ----------
@@ -284430,7 +280776,7 @@ void main(void) {
         if (!open || ui.min) { loopOn = false; return; }
         frames++;
         var n = performance.now();
-        if (n - fpsT >= 1000) { fps = Math.round(frames * 1000 / (n - fpsT)); frames = 0; fpsT = n; updateInfo(); }
+        if (n - fpsT >= 1000) { fps = Math.round(frames * 1000 / (n - fpsT)); frames = 0; fpsT = n; updateInfo(); diagTick(); }
         if (fxCtx && fxCv) {
           if (ui.snow || ui.light) {
             fxCleared = false;
@@ -284478,7 +280824,7 @@ void main(void) {
         if (!open || !infoVals.fps) return;
         var A = window.__bdAim || {};
         infoVals.fps.textContent = String(fps);
-        infoVals.ping.textContent = A.pg ? Math.round(A.pg) + " ms" : "-";
+        infoVals.ping.textContent = nlPingNow() ? Math.round(nlPingNow()) + " ms" : "-";
       }
 
       function exportCfg() {
@@ -284550,7 +280896,7 @@ void main(void) {
           return row;
         }
         var inp = document.createElement("input");
-        inp.type = "range"; inp.min = it.min; inp.max = it.max; inp.step = it.step || 1;
+        inp.type = "range"; inp.min = it.min; inp.max = it.max; inp.step = (it.step || 1) / (INTSTEP[it.id] ? 1 : 10);
         inp.value = values[it.id];
         function paint() {
           var pct = (parseFloat(inp.value) - it.min) / ((it.max - it.min) || 1) * 100;
@@ -284567,9 +280913,9 @@ void main(void) {
         if (!main) return;
         var q = query.toLowerCase(), cards = [], cur = null;
         items.forEach(function (it) {
-          if (it.type === "section") { cur = { label: it.label, tab: TAB_OF[it.label] || "misc", its: [] }; cards.push(cur); }
+          if (it.type === "section") { cur = { label: it.label, tab: TAB_OF[it.label] || "combat", its: [] }; cards.push(cur); }
           else {
-            if (!cur) { cur = { label: "General", tab: "misc", its: [] }; cards.push(cur); }
+            if (!cur) { cur = { label: "General", tab: "combat", its: [] }; cards.push(cur); }
             cur.its.push(it);
           }
         });
@@ -284608,6 +280954,60 @@ void main(void) {
         return row;
       }
 
+      var diagEls = null;
+      function diagRows() {
+        var D0 = (window.__bdAim || {}).diag, fresh = D0 && performance.now() - D0.t < 4000, pg = nlPingNow(), pl = window.__bdPlayers;
+        return [
+          ["dGame", !!fresh, fresh ? "" : ""],
+          ["dMe", !!(fresh && D0.me), ""],
+          ["dPing", !!pg, pg ? Math.round(pg) + " ms" : ""],
+          ["dPl", pl >= 0 && pl !== undefined, (pl >= 0 && pl !== undefined) ? String(pl) : ""],
+          ["dOth", !!fresh, fresh ? String(Math.max(0, D0.players - (D0.me ? 1 : 0))) : ""],
+          ["dVeh", !!fresh, fresh ? String(D0.vehicles) : ""],
+          ["dWall", !!(fresh && D0.walls > 0), fresh ? String(D0.walls) : ""]
+        ];
+      }
+      function diagTick() {
+        if (!diagEls) return;
+        diagRows().forEach(function (r, i) {
+          var e = diagEls[i];
+          if (!e || !e.parentNode) return;
+          e.textContent = r[1] ? (r[2] ? r[2] : U("dOk")) : U("dWait");
+          e.style.color = r[1] ? "#4ade80" : "#fbbf24";
+        });
+      }
+      function diagCard() {
+        var card = el("div", "card");
+        card.appendChild(el("div", "ch", U("diag")));
+        diagEls = [];
+        diagRows().forEach(function (r) {
+          var row = el("div", "kv"), v = el("b", null, "");
+          row.appendChild(el("span", null, U(r[0]))); row.appendChild(v);
+          card.appendChild(row);
+          diagEls.push(v);
+        });
+        var bc = el("div", "btn", U("dCopy"));
+        bc.onclick = function () {
+          var txt = "Never Lost v" + VERSION + "\n" + diagRows().map(function (r) { return U(r[0]) + ": " + (r[1] ? (r[2] || "OK") : "waiting"); }).join("\n");
+          try { navigator.clipboard.writeText(txt); notify(U("dCopied"), "ok", 1800, true); } catch (x) {}
+        };
+        card.appendChild(bc);
+        diagTick();
+        return card;
+      }
+      function cfgCard() {
+        var cfg = el("div", "card");
+        cfg.appendChild(el("div", "ch", U("cfg")));
+        var bs = el("div", "btns"), be = el("div", "btn", U("exp")), bi = el("div", "btn", U("imp"));
+        be.onclick = exportCfg; bi.onclick = importCfg;
+        bs.appendChild(be); bs.appendChild(bi);
+        cfg.appendChild(bs);
+        var br = el("div", "btn", U("reset"));
+        br.onclick = resetCfg;
+        cfg.appendChild(br);
+        cfg.appendChild(el("div", "kv", U("autosave")));
+        return cfg;
+      }
       function miscCards() {
         var out = [];
         // --- интерфейс ---
@@ -284621,7 +281021,7 @@ void main(void) {
           var o = document.createElement("option"); o.value = p[0]; o.textContent = p[1]; sel.appendChild(o);
         });
         sel.value = ui.lang;
-        sel.onchange = function () { ui.lang = sel.value; saveUI(); chrome(); rebuild(); };
+        sel.onchange = function () { ui.lang = sel.value; saveUI(); chrome(); rebuild(); nlRetext(); };
         r1.appendChild(sel);
         c1.appendChild(r1);
         var r2 = el("div", "row"), t2 = el("div", "top");
@@ -284688,7 +281088,10 @@ void main(void) {
         c4.appendChild(plainToggle(nlT("notif"), !!ui.notif, function (v) { ui.notif = v; saveUI(); }));
         c4.appendChild(plainToggle(nlT("showW"), !!ui.welcome, function (v) { ui.welcome = v; saveUI(); }));
         c4.appendChild(plainToggle(nlT("intro"), !!ui.intro, function (v) { ui.intro = v; saveUI(); }));
+        c4.appendChild(plainToggle(nlT("hud"), ui.hud !== false, function (v) { ui.hud = v; saveUI(); hudApply(); }));
         out.push(c4);
+        out.push(cfgCard());
+        out.push(diagCard());
         return out;
       }
 
@@ -284712,13 +281115,14 @@ void main(void) {
         if (it.type !== "section" && it.onChange) { try { it.onChange(values[it.id]); } catch (e) {} }
       }
       function setOpen(v) {
+        if (nlFull && !v) return;
         ensureUI();
         if (!host) return;
         open = !!v;
         win.classList.toggle("open", open);
         if (open) { layout(); updateInfo(); startLoop(); }
       }
-      function toggleMenu() { setOpen(!open); }
+      function toggleMenu() { if (nlFull) return; setOpen(!open); }
       function typing(e) {
         var t = (e.composedPath && e.composedPath()[0]) || e.target;
         if (!t) return false;
@@ -284733,13 +281137,13 @@ void main(void) {
           return;
         }
         if (e.repeat || e.ctrlKey || e.altKey || e.metaKey || typing(e)) return;
-        if (e.code === ui.key) { toggleMenu(); e.preventDefault(); }
+        if (e.code === ui.key) { if (!wVis) toggleMenu(); e.preventDefault(); }
         else if (e.key === "Escape" && open) { setOpen(false); }
       }, true);
 
       // ===== NEVER LOST: ресайз, уведомления, журнал, стили, welcome-экран =====
       var NLCSS = ".rz{position:absolute;z-index:6}.rz[data-d=n]{top:0;left:14px;right:14px;height:6px;cursor:ns-resize}.rz[data-d=s]{bottom:0;left:14px;right:14px;height:6px;cursor:ns-resize}.rz[data-d=e]{right:0;top:14px;bottom:14px;width:6px;cursor:ew-resize}.rz[data-d=w]{left:0;top:14px;bottom:14px;width:6px;cursor:ew-resize}.rz[data-d=ne]{top:0;right:0;width:14px;height:14px;cursor:nesw-resize}.rz[data-d=nw]{top:0;left:0;width:14px;height:14px;cursor:nwse-resize}.rz[data-d=se]{bottom:0;right:0;width:16px;height:16px;cursor:nwse-resize}.rz[data-d=sw]{bottom:0;left:0;width:14px;height:14px;cursor:nesw-resize}.rz[data-d=se]:after{content:'';position:absolute;right:5px;bottom:5px;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);opacity:.55;border-radius:0 0 3px 0;transition:opacity .2s}.rz[data-d=se]:hover:after{opacity:1}.win.min .rz{display:none}.win.rzing,.win.rzing *{transition:none!important}.win.narrow .grid{column-count:1}.win.narrow .inf{display:none}.win.wide .grid{column-count:3}:host([data-s=\"1\"]) .win{background:rgb(var(--bgc));border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6)}:host([data-s=\"1\"]) .card{background:rgba(255,255,255,.05);border-radius:8px}:host([data-s=\"2\"]) .win{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac),0 0 30px rgba(var(--acr),.4),0 24px 70px rgba(0,0,0,.7)}:host([data-s=\"2\"]) .card{border-color:rgba(var(--acr),.35)}:host([data-s=\"2\"]) .ch{text-shadow:0 0 10px rgba(var(--acr),.6)}:host([data-s=\"3\"]) .win{border-radius:10px}:host([data-s=\"3\"]) .row{padding:5px 12px}:host([data-s=\"3\"]) .ch{padding:8px 12px;font-size:12px}:host([data-s=\"3\"]) .lb{font-size:12px}:host([data-s=\"3\"]) .sb{width:58px}:host([data-s=\"3\"]) .tab{width:40px;height:40px}:host([data-s]) .win.min{border-radius:32px}.opts{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}.ob{padding:6px 11px;border-radius:8px;border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--mut);cursor:pointer;transition:background .2s,color .2s,border-color .2s}.ob:hover{color:var(--tx)}.ob.on{background:var(--ac);color:#000;border-color:var(--ac)}.toasts{position:fixed;right:18px;bottom:18px;z-index:2147483600;display:flex;flex-direction:column;gap:8px;pointer-events:none;align-items:flex-end}.toast{display:flex;align-items:center;gap:10px;min-width:180px;max-width:340px;padding:10px 14px;border-radius:12px;background:rgba(14,16,24,.94);border:1px solid var(--line);color:#fff;font-size:13px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.5);opacity:0;transform:translateX(28px);transition:opacity .3s ease,transform .35s cubic-bezier(.2,.9,.3,1.15)}.toast.in{opacity:1;transform:none}.toast i{width:8px;height:8px;border-radius:50%;background:var(--ac);flex:none;box-shadow:0 0 10px var(--ac)}.toast.ok i{background:#4ade80;box-shadow:0 0 10px #4ade80}.toast.warn i{background:#fbbf24;box-shadow:0 0 10px #fbbf24}.toast.err i{background:#f87171;box-shadow:0 0 10px #f87171}.lg{display:flex;flex-direction:column;gap:6px}.lgb{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.lgb .sp{flex:1}.le{display:flex;gap:10px;align-items:baseline;padding:7px 12px;border-radius:9px;background:var(--card);border:1px solid var(--line);font-size:12px;animation:cin .3s both}.le time{color:var(--mut);font-variant-numeric:tabular-nums;flex:none}.le em{font-style:normal;font-size:10px;font-weight:800;letter-spacing:.6px;padding:2px 6px;border-radius:6px;background:rgba(255,255,255,.08);color:var(--mut);flex:none;text-transform:uppercase}.le.k-combat em{color:#f87171}.le.k-game em{color:#4ade80}.le.k-set em{color:var(--ac)}.le.k-error em,.le.k-warn em{color:#fbbf24}.le span{word-break:break-word}";
-      var WCSS = ":host{all:initial;--ac:#fff;--acr:255,255,255;font:14px/1.4 'Segoe UI',Arial,sans-serif;color:#e8eaf0;user-select:none}*{box-sizing:border-box}.ov{position:fixed;inset:0;z-index:2147482000;overflow:hidden;background:radial-gradient(1100px 650px at 78% 8%,rgba(var(--acr),.20),transparent 62%),radial-gradient(900px 600px at 5% 100%,rgba(90,60,200,.18),transparent 60%),linear-gradient(160deg,#0a0c18,#110a1f 55%,#060e1a);transition:opacity .5s ease,transform .6s ease}.ov.hide{opacity:0;pointer-events:none;transform:scale(1.04)}.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55))}.splash{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:4;transition:opacity .5s ease,transform .5s ease}.splash.out{opacity:0;transform:scale(1.06);pointer-events:none}.lg1{width:128px;height:96px;filter:drop-shadow(0 0 22px rgba(var(--acr),.55));animation:float 3s ease-in-out infinite}.crw{fill:transparent;stroke:var(--ac);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:150;stroke-dashoffset:150;animation:draw 1.2s ease forwards,fillin .7s 1s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}@keyframes fillin{to{fill:var(--ac)}}@keyframes float{50%{transform:translateY(-6px)}}.nm{font-size:40px;font-weight:900;letter-spacing:14px;margin-right:-14px;opacity:0;animation:nmin 1s .5s cubic-bezier(.2,.9,.3,1) forwards}@keyframes nmin{from{opacity:0;letter-spacing:34px;filter:blur(6px)}to{opacity:1;letter-spacing:14px;filter:none}}.cl{font-size:12px;letter-spacing:5px;color:#8a90a2;opacity:0;animation:fin .6s 1.1s forwards}.bar{width:min(340px,70vw);height:6px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:14px;opacity:0;animation:fin .5s 1s forwards}.bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--ac),#fff);box-shadow:0 0 12px var(--ac);transition:width .2s linear}.st{font-size:12px;color:#8a90a2;min-height:16px;letter-spacing:.6px}@keyframes fin{to{opacity:1}}@keyframes pin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.app{position:absolute;inset:0;display:flex;z-index:3;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .5s ease,transform .6s cubic-bezier(.2,.9,.3,1)}.app.on{opacity:1;transform:none;pointer-events:auto}.side{width:236px;flex:none;display:flex;flex-direction:column;padding:20px 12px;background:rgba(7,9,16,.72);border-right:1px solid rgba(255,255,255,.08);backdrop-filter:blur(6px)}.brand{display:flex;align-items:center;gap:12px;padding:4px 10px 22px}.brand svg{width:40px;height:30px;color:var(--ac);flex:none}.brand b{display:block;font-size:17px;font-weight:900;letter-spacing:2px}.brand span{font-size:11px;color:#8a90a2;letter-spacing:.5px}.nv{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;color:#9aa0b4;cursor:pointer;margin-bottom:4px;font-weight:700;transition:background .25s,color .25s,transform .25s}.nv svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.nv:hover{color:#fff;background:rgba(255,255,255,.05);transform:translateX(3px)}.nv.on{color:#fff;background:rgba(var(--acr),.15);box-shadow:inset 3px 0 0 var(--ac)}.sp{flex:1}.ver{padding:10px;font-size:11px;color:#6b7186;line-height:1.5}.page{flex:1;min-width:0;overflow:auto;padding:38px 46px;scrollbar-width:thin;scrollbar-color:#2a2f3a transparent}.pg{animation:pin .45s cubic-bezier(.2,.9,.3,1) both;max-width:1060px}.kick{display:inline-block;font-size:12px;font-weight:800;letter-spacing:3px;color:var(--ac);padding:6px 12px;border:1px solid rgba(var(--acr),.4);border-radius:20px;margin-bottom:18px;text-transform:uppercase}.h1{font-size:clamp(30px,4.4vw,54px);font-weight:900;line-height:1.05;margin:0 0 14px;background:linear-gradient(90deg,#fff,var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}.h2{font-size:26px;font-weight:800;margin:0 0 6px}.sub{color:#9aa0b4;font-size:15px;max-width:640px;margin:0 0 26px}.brow{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}.big{padding:17px 40px;font:800 19px 'Segoe UI',Arial,sans-serif;border-radius:16px;border:0;cursor:pointer;background:var(--ac);color:#000;box-shadow:0 10px 30px rgba(var(--acr),.35);transition:transform .25s cubic-bezier(.3,1.4,.5,1),box-shadow .25s}.big:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 40px rgba(var(--acr),.5)}.big:active{transform:scale(.97)}.big.sec{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18);box-shadow:none}.big.sec:hover{background:rgba(255,255,255,.14)}.sm{padding:9px 16px;font-size:13px;border-radius:10px;border-width:1px}.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;margin-bottom:26px}.sc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:16px 18px;transition:transform .25s,border-color .25s;animation:pin .5s both}.sc:hover{transform:translateY(-3px);border-color:rgba(var(--acr),.45)}.sc span{display:block;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#8a90a2;margin-bottom:6px}.sc b{display:block;font-size:26px;font-weight:800}.box{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:20px 22px;margin-bottom:18px}.box h3{margin:0 0 10px;font-size:15px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}.box h3 em{font-style:normal;font-size:11px;font-weight:800;padding:3px 9px;border-radius:8px;background:var(--ac);color:#000}.box ul{margin:0;padding-left:20px;color:#b4b9cb;line-height:1.7}.nrow{display:flex;align-items:center;justify-content:space-between;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer}.nrow:last-child{border-bottom:0}.swt{width:42px;height:23px;border-radius:12px;background:#222733;position:relative;border:1px solid rgba(255,255,255,.1);flex:none;transition:background .3s}.swt:after{content:'';position:absolute;width:17px;height:17px;border-radius:50%;background:#9aa0b0;top:2px;left:3px;transition:left .3s cubic-bezier(.3,1.4,.5,1),background .3s}.swt.on{background:var(--ac)}.swt.on:after{left:20px;background:#000}.opts{display:flex;gap:8px;flex-wrap:wrap}.ob{padding:8px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.14);font-weight:700;color:#9aa0b4;cursor:pointer;transition:background .2s,color .2s}.ob:hover{color:#fff}.ob.on{background:var(--ac);color:#000;border-color:var(--ac)}.td{width:28px;height:28px;border-radius:9px;border:2px solid transparent;cursor:pointer;transition:transform .2s}.td:hover{transform:scale(1.15)}.td.on{border-color:#fff;transform:scale(1.12)}.lbl{display:block;font-size:12px;letter-spacing:.7px;text-transform:uppercase;color:#8a90a2;margin:14px 0 8px}.inp{width:100%;max-width:320px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#fff;padding:0 12px;font:inherit;outline:none;user-select:text}.inp:focus{border-color:var(--ac)}.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);color:#9aa0b4}.kv b{color:#fff}.av{width:72px;height:72px;border-radius:20px;background:var(--ac);color:#000;display:flex;align-items:center;justify-content:center;flex:none}.av svg{width:40px;height:30px}.prow{display:flex;gap:18px;align-items:center;margin-bottom:12px}.md{position:absolute;inset:0;z-index:6;display:none;align-items:center;justify-content:center;background:rgba(3,4,10,.68)}.md.on{display:flex;animation:fin .25s both}.mb{width:min(540px,92vw);background:#10131f;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:pin .35s cubic-bezier(.2,.9,.3,1) both}.mb h2{margin:0 0 8px;font-size:24px}.mb p{margin:0 0 18px;color:#9aa0b4}.mf{display:flex;gap:10px;justify-content:flex-end;margin-top:22px}.dots{display:flex;gap:6px;margin-bottom:16px}.dots i{width:26px;height:4px;border-radius:3px;background:rgba(255,255,255,.14);transition:background .3s}.dots i.on{background:var(--ac)}.ver{white-space:pre-line}";
+      var WCSS = ":host{all:initial;--ac:#fff;--acr:255,255,255;font:14px/1.4 'Segoe UI',Arial,sans-serif;color:#e8eaf0;user-select:none}*{box-sizing:border-box}.ov{position:fixed;inset:0;z-index:2147482000;overflow:hidden;background:#000;transition:opacity .5s ease,transform .6s ease}.ov.hide{opacity:0;pointer-events:none;transform:scale(1.04)}.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55))}.splash{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:4;transition:opacity .5s ease,transform .5s ease}.splash.out{opacity:0;transform:scale(1.06);pointer-events:none}.lg1{width:128px;height:96px;filter:drop-shadow(0 0 22px rgba(var(--acr),.55));animation:float 3s ease-in-out infinite}.crw{fill:transparent;stroke:var(--ac);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:150;stroke-dashoffset:150;animation:draw 1.2s ease forwards,fillin .7s 1s ease forwards}@keyframes draw{to{stroke-dashoffset:0}}@keyframes fillin{to{fill:var(--ac)}}@keyframes float{50%{transform:translateY(-6px)}}.nm{font-size:40px;font-weight:900;letter-spacing:14px;margin-right:-14px;opacity:0;animation:nmin 1s .5s cubic-bezier(.2,.9,.3,1) forwards}@keyframes nmin{from{opacity:0;letter-spacing:34px;filter:blur(6px)}to{opacity:1;letter-spacing:14px;filter:none}}.cl{font-size:12px;letter-spacing:5px;color:#8a90a2;opacity:0;animation:fin .6s 1.1s forwards}.bar{width:min(340px,70vw);height:6px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:14px;opacity:0;animation:fin .5s 1s forwards}.bar i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--ac),#fff);box-shadow:0 0 12px var(--ac);transition:width .2s linear}.st{font-size:12px;color:#8a90a2;min-height:16px;letter-spacing:.6px}@keyframes fin{to{opacity:1}}@keyframes pin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.app{position:absolute;inset:0;display:flex;z-index:3;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .5s ease,transform .6s cubic-bezier(.2,.9,.3,1)}.app.on{opacity:1;transform:none;pointer-events:auto}.side{width:236px;flex:none;display:flex;flex-direction:column;padding:20px 12px;background:rgba(0,0,0,.6);border-right:1px solid rgba(255,255,255,.08);backdrop-filter:blur(6px)}.brand{display:flex;align-items:center;gap:12px;padding:4px 10px 22px}.brand svg{width:40px;height:30px;color:var(--ac);flex:none}.brand b{display:block;font-size:17px;font-weight:900;letter-spacing:2px}.brand span{font-size:11px;color:#8a90a2;letter-spacing:.5px}.nv{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;color:#9aa0b4;cursor:pointer;margin-bottom:4px;font-weight:700;transition:background .25s,color .25s,transform .25s}.nv svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}.nv:hover{color:#fff;background:rgba(255,255,255,.05);transform:translateX(3px)}.nv.on{color:#fff;background:rgba(var(--acr),.15);box-shadow:inset 3px 0 0 var(--ac)}.sp{flex:1}.ver{padding:10px;font-size:11px;color:#6b7186;line-height:1.5}.page{flex:1;min-width:0;overflow:auto;padding:38px 46px;background:linear-gradient(90deg,rgba(0,0,0,.74),rgba(0,0,0,.5) 55%,rgba(0,0,0,.1));scrollbar-width:thin;scrollbar-color:#2a2f3a transparent}.pg{animation:pin .45s cubic-bezier(.2,.9,.3,1) both;max-width:1060px}.kick{display:inline-block;font-size:12px;font-weight:800;letter-spacing:3px;color:var(--ac);padding:6px 12px;border:1px solid rgba(var(--acr),.4);border-radius:20px;margin-bottom:18px;text-transform:uppercase}.h1{font-size:clamp(30px,4.4vw,54px);font-weight:900;line-height:1.05;margin:0 0 14px;background:linear-gradient(90deg,#fff,var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}.h2{font-size:26px;font-weight:800;margin:0 0 6px}.sub{color:#c4c9d8;text-shadow:0 1px 6px #000;font-size:15px;max-width:640px;margin:0 0 26px}.brow{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}.big{padding:17px 40px;font:800 19px 'Segoe UI',Arial,sans-serif;border-radius:16px;border:0;cursor:pointer;background:var(--ac);color:#000;box-shadow:0 10px 30px rgba(var(--acr),.35);transition:transform .25s cubic-bezier(.3,1.4,.5,1),box-shadow .25s}.big:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 16px 40px rgba(var(--acr),.5)}.big:active{transform:scale(.97)}.big.sec{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18);box-shadow:none}.big.sec:hover{background:rgba(255,255,255,.14)}.sm{padding:9px 16px;font-size:13px;border-radius:10px;border-width:1px}.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}@media(max-width:820px){.cg{grid-template-columns:repeat(2,1fr)}}.sc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:16px 18px;transition:transform .25s,border-color .25s;animation:pin .5s both}.sc:hover{transform:translateY(-3px);border-color:rgba(var(--acr),.45)}.sc span{display:block;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:#8a90a2;margin-bottom:6px}.sc b{display:block;font-size:26px;font-weight:800}.box{background:rgba(8,8,10,.7);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:20px 22px;margin-bottom:18px}.box h3{margin:0 0 10px;font-size:15px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}.box h3 em{font-style:normal;font-size:11px;font-weight:800;padding:3px 9px;border-radius:8px;background:var(--ac);color:#000}.box ul{margin:0;padding-left:20px;color:#d0d4e0;line-height:1.7}.nrow{display:flex;align-items:center;justify-content:space-between;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer}.nrow:last-child{border-bottom:0}.swt{width:42px;height:23px;border-radius:12px;background:#222733;position:relative;border:1px solid rgba(255,255,255,.1);flex:none;transition:background .3s}.swt:after{content:'';position:absolute;width:17px;height:17px;border-radius:50%;background:#9aa0b0;top:2px;left:3px;transition:left .3s cubic-bezier(.3,1.4,.5,1),background .3s}.swt.on{background:var(--ac)}.swt.on:after{left:20px;background:#000}.opts{display:flex;gap:8px;flex-wrap:wrap}.ob{padding:8px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.14);font-weight:700;color:#9aa0b4;cursor:pointer;transition:background .2s,color .2s}.ob:hover{color:#fff}.ob.on{background:var(--ac);color:#000;border-color:var(--ac)}.td{width:28px;height:28px;border-radius:9px;border:2px solid transparent;cursor:pointer;transition:transform .2s}.td:hover{transform:scale(1.15)}.td.on{border-color:#fff;transform:scale(1.12)}.lbl{display:block;font-size:12px;letter-spacing:.7px;text-transform:uppercase;color:#8a90a2;margin:14px 0 8px}.inp{width:100%;max-width:320px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#fff;padding:0 12px;font:inherit;outline:none;user-select:text}.inp:focus{border-color:var(--ac)}.kv{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);color:#9aa0b4}.kv b{color:#fff}.av{width:72px;height:72px;border-radius:20px;background:var(--ac);color:#000;display:flex;align-items:center;justify-content:center;flex:none}.av svg{width:40px;height:30px}.prow{display:flex;gap:18px;align-items:center;margin-bottom:12px}.md{position:absolute;inset:0;z-index:6;display:none;align-items:center;justify-content:center;background:rgba(3,4,10,.68)}.md.on{display:flex;animation:fin .25s both}.mb{width:min(540px,92vw);background:#10131f;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:pin .35s cubic-bezier(.2,.9,.3,1) both}.mb h2{margin:0 0 8px;font-size:24px}.mb p{margin:0 0 18px;color:#9aa0b4}.mf{display:flex;gap:10px;justify-content:flex-end;margin-top:22px}.dots{display:flex;gap:6px;margin-bottom:16px}.dots i{width:26px;height:4px;border-radius:3px;background:rgba(255,255,255,.14);transition:background .3s}.dots i.on{background:var(--ac)}.ver{white-space:pre-line}";
       var NLT = {
         welcome: ["Welcome to Never Lost Client", "Добро пожаловать в Never Lost Client"],
         tag: ["HvH Edition", "HvH Edition"],
@@ -284762,7 +281166,9 @@ void main(void) {
         done: ["Setup complete", "Настройка завершена"], loaded: ["Never Lost loaded", "Never Lost загружен"], saved: ["saved", "сохранено"],
         logAll: ["All", "Все"], logSet: ["Settings", "Настройки"], logGame: ["Game", "Игра"], logCombat: ["Combat", "Бой"], logErr: ["Errors", "Ошибки"], logClear: ["Clear", "Очистить"], logExp: ["Export", "Экспорт"], logEmpty: ["No events yet", "Событий пока нет"],
         s1: ["Loading config", "Загрузка конфига"], s2: ["Registering modules", "Регистрация модулей"], s3: ["Building interface", "Сборка интерфейса"], s4: ["Waiting for the game", "Ожидание игры"], s5: ["Ready", "Готово"],
-        mWord: ["min", "мин"]
+        mWord: ["min", "мин"],
+        hud: ["HUD: FPS, ping, players", "HUD: FPS, пинг, игроки"],
+        backup: ["Settings backup", "Резервная копия настроек"]
       };
       function nlT(k) { var d = NLT[k]; return d ? d[L()] : k; }
       var NLSTY = [["Glass", "Стекло"], ["Solid", "Сплошной"], ["Neon", "Неон"], ["Compact", "Компакт"]];
@@ -284851,7 +281257,7 @@ void main(void) {
       }
 
       // ---------- ресайз окна меню ----------
-      var nlRz = null;
+      var nlRz = null, nlFull = false, nlFullSave = null, nlFullStyle = false;
       function nlClamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
       function initResize() {
         ["n", "s", "e", "w", "ne", "nw", "se", "sw"].forEach(function (d) {
@@ -284895,12 +281301,9 @@ void main(void) {
 
       // ---------- экран приветствия / загрузки ----------
       var NLCH = [
-        { v: "1.1", d: "2026-11-28",
-          en: ["Welcome screen, loading screen and animated logo", "Resizable menu, 4 menu styles and 8 accent colors", "Notifications and a built-in event log", "Cheat-style module names: X-Ray, ESP, Snaplines, Triggerbot, Auto Strafe", "Removed offscreen arrows"],
-          ru: ["Экран приветствия, экран загрузки и анимированный логотип", "Растягиваемое меню, 4 стиля меню и 8 цветов акцента", "Уведомления и встроенный журнал событий", "Читерские названия модулей: X-Ray, ESP, Snaplines, Triggerbot, Auto Strafe", "Убраны стрелки за экраном"] },
-        { v: "1.0", d: "",
-          en: ["Aimbot with prediction, Kalman filter and strafe memory", "Wall-safe prediction, ping compensation, miss self-correction", "Auto strafe, auto weapon swap, auto reload and auto respawn", "X-Ray for buildings, health ESP, tracers and settings autosave"],
-          ru: ["Аимбот с предиктом, фильтром Калмана и памятью стрейфа", "Предикт без стен, учёт пинга, самокоррекция промахов", "Авто-уворот, автосмена оружия, автоперезарядка и автореспавн", "X-Ray для построек, ESP здоровья, линии и автосохранение настроек"] }
+        { v: "1.0", d: "2026-11-28",
+          en: ["Never Lost menu: 4 styles, 8 accent colors, resizable window", "Welcome screen, loading screen and animated logo", "Aimbot with prediction, Kalman filter and strafe memory", "Wall-safe prediction, ping compensation, miss self-correction", "Auto dodge, auto weapon swap, auto reload and auto respawn", "Notifications and a built-in event log", "Auto-save"],
+          ru: ["Меню Never Lost: 4 стиля, 8 цветов акцента, растягиваемое окно", "Экран приветствия, экран загрузки и анимированный логотип", "Аимбот с предиктом, фильтром Калмана и памятью стрейфа", "Предикт без стен, учёт пинга, самокоррекция промахов", "Авто-уворот, автосмена оружия, автоперезарядка и автореспавн", "Уведомления и встроенный журнал событий", "Автосохранение"] }
       ];
       var NLS = { launches: 0, ms: 0, first: 0 };
       try { var nls0 = JSON.parse(localStorage.getItem("nl_stats_v1") || "{}"); for (var nlq in nls0) NLS[nlq] = nls0[nlq]; } catch (e) {}
@@ -284921,7 +281324,7 @@ void main(void) {
         prof: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/>',
         upd: '<path d="M12 3v12M7 10l5 5 5-5M4 21h16"/>'
       };
-      var NAVK = ["home", "play", "set", "stat", "prof", "upd"], NAVT = { home: "nHome", play: "nPlay", set: "nSet", stat: "nStat", prof: "nProf", upd: "nUpd" };
+      var NAVK = ["home", "set", "stat", "prof", "upd"], NAVT = { home: "nHome", set: "nSet", stat: "nStat", prof: "nProf", upd: "nUpd" };
 
       function nlFind(id) { for (var i = 0; i < items.length; i++) { if (items[i].id === id) return items[i]; } return null; }
       function nlApplyW() {
@@ -284972,13 +281375,18 @@ void main(void) {
         wLive[key] = v;
         return c;
       }
+      var nlPT = 0;
+      function nlPingNow() { // настоящий пинг, который игра сама получила от сервера; если давно не обновлялся, не показываем
+        var p = window.__bdPing, tt = window.__bdPingT;
+        return (p > 0 && tt && performance.now() - tt < 20000) ? p : 0;
+      }
       function nlLive() {
         var A = window.__bdAim || {}, fa = nlFpsH.length ? Math.round(nlFpsH.reduce(function (a, b) { return a + b; }, 0) / nlFpsH.length) : 0;
         var pa = nlPingH.length ? Math.round(nlPingH.reduce(function (a, b) { return a + b; }, 0) / nlPingH.length) : 0;
         var tg = items.filter(function (i) { return i.type === "toggle"; }), on = tg.filter(function (i) { return values[i.id]; }).length;
         var d = {
           fps: wFps || "-", fpsA: fa || "-", fpsM: nlFpsH.length ? Math.min.apply(null, nlFpsH) : "-",
-          ping: A.pg > 0 ? Math.round(A.pg) + " ms" : "-", pingA: pa ? pa + " ms" : "-", pingM: nlPingH.length ? Math.round(Math.max.apply(null, nlPingH)) + " ms" : "-",
+          ping: nlPingNow() ? Math.round(nlPingNow()) + " ms" : "-", pingA: pa ? pa + " ms" : "-", pingM: nlPingH.length ? Math.round(Math.max.apply(null, nlPingH)) + " ms" : "-",
           sess: nlDur(Date.now() - nlT0), total: nlDur(nlBase + Date.now() - nlT0), launches: String(NLS.launches),
           acc: A.tot ? Math.round(A.hit * 100 / A.tot) + "% (" + A.hit + "/" + A.tot + ")" : "-",
           mods: on + " / " + tg.length,
@@ -284988,11 +281396,43 @@ void main(void) {
         for (var k in d) if (wLive[k]) wLive[k].textContent = d[k];
       }
 
+      function nlApplyFull() {
+        var sd = wSh && wSh.querySelector(".side"), lw = sd ? Math.round(sd.getBoundingClientRect().width) : 236;
+        var w = Math.max(320, window.innerWidth - lw), h = window.innerHeight;
+        win.style.left = lw + "px"; win.style.top = "0px";
+        win.style.width = w + "px"; win.style.height = h + "px";
+        win.classList.remove("min");
+        win.classList.toggle("narrow", w < 700); win.classList.toggle("wide", w > 1150);
+        if (fxCv) { fxCv.width = w; fxCv.height = h; }
+      }
+      function nlEmbed(on) { // меню на всю область справа от бокового меню приветствия
+        on = !!on;
+        if (on === nlFull) { if (on) nlApplyFull(); return; }
+        ensureUI();
+        if (!win) return;
+        if (!nlFullStyle) {
+          var fs = document.createElement("style");
+          fs.textContent = ".win.full{border-radius:0!important;border:0!important;box-shadow:none!important;transform:none!important}.win.full #nl_x,.win.full #nl_m,.win.full .rz,.win.full .ico{display:none!important}.win.full .hd{cursor:default}";
+          sh.appendChild(fs); nlFullStyle = true;
+        }
+        if (on) {
+          nlFullSave = { l: win.style.left, t: win.style.top };
+          nlFull = true; ui.min = false;
+          win.classList.add("full"); open = true; win.classList.add("open");
+          nlApplyFull(); updateInfo(); startLoop();
+        } else {
+          nlFull = false; win.classList.remove("full");
+          if (nlFullSave) { win.style.left = nlFullSave.l; win.style.top = nlFullSave.t; }
+          open = false; win.classList.remove("open");
+          layout();
+        }
+      }
       function nlPage(name) {
+        nlEmbed(name === "set");
         wPage = name; wLive = {};
         wPg.textContent = "";
         var d = el("div", "pg");
-        if (name === "home") nlPgHome(d); else if (name === "play") nlPgPlay(d); else if (name === "set") nlPgSet(d);
+        if (name === "home") nlPgHome(d); else if (name === "set") { /* здесь меню на весь экран */ }
         else if (name === "stat") nlPgStat(d); else if (name === "prof") nlPgProf(d); else nlPgUpd(d);
         wPg.appendChild(d); wPg.scrollTop = 0;
         Array.prototype.forEach.call(wNav.querySelectorAll(".nv"), function (n) { n.classList.toggle("on", n.getAttribute("data-p") === name); });
@@ -285013,49 +281453,15 @@ void main(void) {
         d.appendChild(el("p", "sub", nlT("sub")));
         var br = el("div", "brow");
         br.appendChild(nlBtn(nlT("start"), "big", nlStart));
-        br.appendChild(nlBtn(nlT("setup"), "big sec", function () { setOpen(true); }));
+        br.appendChild(nlBtn(nlT("setup"), "big sec", function () { nlPage("set"); }));
         d.appendChild(br);
         var cg = el("div", "cg");
-        [["fps", "fps"], ["ping", "ping"], ["sess", "sess"], ["acc", "acc"], ["mods", "mods"], ["mem", "mem"]].forEach(function (c, i) { cg.appendChild(nlStat(c[0], nlT(c[1]), i)); });
+        [["fps", "fps"], ["ping", "ping"], ["sess", "sess"], ["total", "total"], ["mods", "mods"], ["mem", "mem"]].forEach(function (c, i) { cg.appendChild(nlStat(c[0], nlT(c[1]), i)); });
         d.appendChild(cg);
         var lb = el("div", "kick", nlT("last")); lb.style.marginBottom = "12px";
         d.appendChild(lb);
         d.appendChild(nlUpdBox(0));
         d.appendChild(el("p", "sub", nlT("hintKey") + " " + keyName(ui.key) + " " + nlT("hintOpen")));
-      }
-      function nlPgPlay(d) {
-        d.appendChild(el("h2", "h2", nlT("nPlay")));
-        d.appendChild(el("p", "sub", nlT("quickT")));
-        var b = el("div", "box"); b.appendChild(el("h3", null, nlT("quick")));
-        ["aim", "aimauto", "seeInsideBuildings", "autorespawn", "autododge", "autosw", "aimpred"].forEach(function (id) { var r = nlToggleRow(id); if (r) b.appendChild(r); });
-        d.appendChild(b);
-        var br = el("div", "brow");
-        br.appendChild(nlBtn(nlT("start"), "big", nlStart));
-        br.appendChild(nlBtn(nlT("setup"), "big sec", function () { setOpen(true); }));
-        d.appendChild(br);
-      }
-      function nlPgSet(d) {
-        d.appendChild(el("h2", "h2", nlT("nSet")));
-        var b = el("div", "box"); b.appendChild(el("h3", null, nlT("look")));
-        b.appendChild(el("span", "lbl", nlT("language")));
-        b.appendChild(nlOpts(["English", "Русский"], L(), function (i) { ui.lang = i ? "ru" : "en"; saveUI(); chrome(); rebuild(); nlRetext(); }));
-        b.appendChild(el("span", "lbl", nlT("theme")));
-        b.appendChild(nlThemeDots(function (i) { ui.theme = i; saveUI(); applyTheme(); }));
-        b.appendChild(el("span", "lbl", nlT("style")));
-        b.appendChild(nlOpts(NLSTY.map(function (s) { return s[L()]; }), ui.style || 0, function (i) { ui.style = i; saveUI(); applyTheme(); }));
-        d.appendChild(b);
-        var c = el("div", "box"); c.appendChild(el("h3", null, nlT("behav")));
-        c.appendChild(nlPlainRow(nlT("notif"), !!ui.notif, function (v) { ui.notif = v; saveUI(); }));
-        c.appendChild(nlPlainRow(nlT("showW"), !!ui.welcome, function (v) { ui.welcome = v; saveUI(); }));
-        c.appendChild(nlPlainRow(nlT("intro"), !!ui.intro, function (v) { ui.intro = v; saveUI(); }));
-        d.appendChild(c);
-        var br = el("div", "brow");
-        br.appendChild(nlBtn(nlT("openMenu"), "big sec sm", function () { setOpen(true); }));
-        br.appendChild(nlBtn(nlT("resetSize"), "big sec sm", function () { ui.w = 0; ui.h = 0; saveUI(); layout(); notify(nlT("resetSize"), "ok"); }));
-        br.appendChild(nlBtn(nlT("exp"), "big sec sm", exportCfg));
-        br.appendChild(nlBtn(nlT("imp"), "big sec sm", importCfg));
-        br.appendChild(nlBtn(nlT("rst"), "big sec sm", function () { resetCfg(); notify(nlT("rst"), "warn"); }));
-        d.appendChild(br);
       }
       function nlPgStat(d) {
         d.appendChild(el("h2", "h2", nlT("nStat")));
@@ -285077,10 +281483,17 @@ void main(void) {
         col.appendChild(inp);
         pr.appendChild(col); b.appendChild(pr);
         [[nlT("cid"), ui.cid], [nlT("firstL"), new Date(NLS.first).toLocaleDateString()], [nlT("launches"), String(NLS.launches)], [nlT("total"), nlDur(nlBase + Date.now() - nlT0)],
-         [nlT("language"), ui.lang === "ru" ? "Русский" : "English"], [nlT("style"), NLSTY[ui.style || 0][L()]], [nlT("cfgN"), String(Object.keys(values).length)]].forEach(function (p) {
+         [nlT("language"), ui.lang === "ru" ? "Русский" : "English"]].forEach(function (p) {
           var r = el("div", "kv"); r.appendChild(el("span", null, p[0])); r.appendChild(el("b", null, p[1])); b.appendChild(r);
         });
         d.appendChild(b);
+        var bk = el("div", "box"), bb = el("div", "brow");
+        bk.appendChild(el("h3", null, nlT("backup")));
+        bb.appendChild(nlBtn(nlT("exp"), "big sec sm", exportCfg));
+        bb.appendChild(nlBtn(nlT("imp"), "big sec sm", importCfg));
+        bb.appendChild(nlBtn(nlT("rst"), "big sec sm", function () { resetCfg(); notify(nlT("rst"), "warn"); }));
+        bk.appendChild(bb);
+        d.appendChild(bk);
       }
       function nlPgUpd(d) {
         d.appendChild(el("h2", "h2", nlT("nUpd")));
@@ -285135,40 +281548,77 @@ void main(void) {
       }
 
       // ---------- фон в стиле BattleDudes: сетка карты, «дуды», трассеры (лёгкий canvas) ----------
+      // ---------- топографический фон: чёрно-белые изолинии рельефа, медленно текут ----------
+      var nlPerm = (function () { var p = [], i, j, t; for (i = 0; i < 256; i++) p[i] = i; for (i = 255; i > 0; i--) { j = (Math.random() * (i + 1)) | 0; t = p[i]; p[i] = p[j]; p[j] = t; } var r = new Uint8Array(512); for (i = 0; i < 512; i++) r[i] = p[i & 255]; return r; })();
+      function nlLerp(t, a, b) { return a + t * (b - a); }
+      function nlFade(t) { return t * t * t * (t * (t * 6 - 15) + 10); }
+      function nlGrad(h, x, y, z) { h &= 15; var u = h < 8 ? x : y, v = h < 4 ? y : (h === 12 || h === 14 ? x : z); return ((h & 1) ? -u : u) + ((h & 2) ? -v : v); }
+      function nlNoise(x, y, z) {
+        var X = Math.floor(x), Y = Math.floor(y), Z = Math.floor(z);
+        x -= X; y -= Y; z -= Z; X &= 255; Y &= 255; Z &= 255;
+        var u = nlFade(x), v = nlFade(y), w = nlFade(z), P = nlPerm;
+        var A = P[X] + Y, AA = P[A] + Z, AB = P[A + 1] + Z, B = P[X + 1] + Y, BA = P[B] + Z, BB = P[B + 1] + Z;
+        return nlLerp(w, nlLerp(v, nlLerp(u, nlGrad(P[AA], x, y, z), nlGrad(P[BA], x - 1, y, z)), nlLerp(u, nlGrad(P[AB], x, y - 1, z), nlGrad(P[BB], x - 1, y - 1, z))),
+                         nlLerp(v, nlLerp(u, nlGrad(P[AA + 1], x, y, z - 1), nlGrad(P[BA + 1], x - 1, y, z - 1)), nlLerp(u, nlGrad(P[AB + 1], x, y - 1, z - 1), nlGrad(P[BB + 1], x - 1, y - 1, z - 1))));
+      }
+      var nlTF = null, nlTW = 0, nlTH = 0, nlTk = [], nlTa = 0, nlTe = 0, nlTn = 0;
+      function nlTopo(W, H, n) {
+        var tt0 = performance.now(), cs = Math.max(7, Math.round(Math.max(W, H) / 240)) + nlTa, cols = Math.ceil(W / cs) + 1, rows = Math.ceil(H / cs) + 1;
+        if (!nlTF || nlTW !== cols || nlTH !== rows) { nlTF = new Float32Array(cols * rows); nlTW = cols; nlTH = rows; }
+        var t = n / 1000, z = t * 0.045, px = t * 0.004, F = nlTF, sc = 1 / 520, i, j, k;
+        for (j = 0; j < rows; j++) for (i = 0; i < cols; i++) {
+          var wx = i * cs * sc + px, wy = j * cs * sc;
+          F[j * cols + i] = nlNoise(wx, wy, z) + 0.5 * nlNoise(wx * 2 + 17, wy * 2 + 9, z * 1.3) + 0.25 * nlNoise(wx * 4 + 5, wy * 4 + 31, z * 1.7);
+        }
+        var step = 0.085, off = t * 0.012, br = 0.88 + 0.12 * Math.sin(t * 0.5);
+        wCx.fillStyle = "#000"; wCx.fillRect(0, 0, W, H);
+        wCx.lineJoin = "round"; wCx.lineCap = "round";
+        nlTk.length = 0;
+        wCx.beginPath();
+        for (j = 0; j < rows - 1; j++) for (i = 0; i < cols - 1; i++) {
+          var a = F[j * cols + i], b = F[j * cols + i + 1], c = F[(j + 1) * cols + i + 1], d = F[(j + 1) * cols + i];
+          var mn = Math.min(a, b, c, d), mx = Math.max(a, b, c, d);
+          var k0 = Math.ceil((mn - off) / step), k1 = Math.floor((mx - off) / step);
+          for (k = k0; k <= k1; k++) {
+            var lv = k * step + off, cs_ = (a > lv ? 8 : 0) | (b > lv ? 4 : 0) | (c > lv ? 2 : 0) | (d > lv ? 1 : 0);
+            if (cs_ === 0 || cs_ === 15) continue;
+            var tx = (i + (lv - a) / (b - a)) * cs, ty = j * cs;
+            var rx = (i + 1) * cs, ry = (j + (lv - b) / (c - b)) * cs;
+            var bx = (i + (lv - d) / (c - d)) * cs, by = (j + 1) * cs;
+            var lx = i * cs, ly = (j + (lv - a) / (d - a)) * cs;
+            var s1x, s1y, s1z, s1w, s2 = 0, s2x, s2y, s2z, s2w;
+            switch (cs_) {
+              case 1: case 14: s1x = lx; s1y = ly; s1z = bx; s1w = by; break;
+              case 2: case 13: s1x = bx; s1y = by; s1z = rx; s1w = ry; break;
+              case 3: case 12: s1x = lx; s1y = ly; s1z = rx; s1w = ry; break;
+              case 4: case 11: s1x = tx; s1y = ty; s1z = rx; s1w = ry; break;
+              case 6: case 9: s1x = tx; s1y = ty; s1z = bx; s1w = by; break;
+              case 7: case 8: s1x = tx; s1y = ty; s1z = lx; s1w = ly; break;
+              case 5: s1x = tx; s1y = ty; s1z = lx; s1w = ly; s2 = 1; s2x = bx; s2y = by; s2z = rx; s2w = ry; break;
+              default: s1x = tx; s1y = ty; s1z = rx; s1w = ry; s2 = 1; s2x = lx; s2y = ly; s2z = bx; s2w = by; break;
+            }
+            if (((k % 5) + 5) % 5 === 0) { nlTk.push(s1x, s1y, s1z, s1w); if (s2) nlTk.push(s2x, s2y, s2z, s2w); }
+            else { wCx.moveTo(s1x, s1y); wCx.lineTo(s1z, s1w); if (s2) { wCx.moveTo(s2x, s2y); wCx.lineTo(s2z, s2w); } }
+          }
+        }
+        wCx.strokeStyle = "rgba(255,255,255," + (0.30 * br).toFixed(3) + ")"; wCx.lineWidth = 1; wCx.stroke();
+        wCx.beginPath();
+        for (i = 0; i < nlTk.length; i += 4) { wCx.moveTo(nlTk[i], nlTk[i + 1]); wCx.lineTo(nlTk[i + 2], nlTk[i + 3]); }
+        wCx.strokeStyle = "rgba(255,255,255," + (0.05 * br).toFixed(3) + ")"; wCx.lineWidth = 8; wCx.stroke();
+        wCx.strokeStyle = "rgba(255,255,255," + (0.75 * br).toFixed(3) + ")"; wCx.lineWidth = 2.2; wCx.stroke();
+        nlTe = nlTe * 0.9 + (performance.now() - tt0) * 0.1;
+        if (++nlTn % 45 === 0) { if (nlTe > 9 && nlTa < 7) nlTa++; else if (nlTe < 4 && nlTa > 0) nlTa--; } // слабый ПК: сетка крупнее, мощный: мельче
+      }
       function nlBgLoop() {
         if (!wVis) { wRaf = 0; return; }
         var W = window.innerWidth, H = window.innerHeight, n = performance.now();
         if (wBg.width !== W || wBg.height !== H) { wBg.width = W; wBg.height = H; }
-        var rgb = nlHex((THEMES[ui.theme] || THEMES[0]).ac);
-        wCx.clearRect(0, 0, W, H);
-        var off = (n / 1000 * 8) % 56;
-        wCx.strokeStyle = "rgba(255,255,255,.035)"; wCx.lineWidth = 1; wCx.beginPath();
-        for (var x = -56 + off; x < W; x += 56) { wCx.moveTo(x, 0); wCx.lineTo(x, H); }
-        for (var y = -56 + off; y < H; y += 56) { wCx.moveTo(0, y); wCx.lineTo(W, y); }
-        wCx.stroke();
-        for (var i = 0; i < wDots.length; i++) {
-          var p = wDots[i];
-          p.x += p.vx; p.y += p.vy;
-          if (p.x < -30) p.x = W + 30; if (p.x > W + 30) p.x = -30; if (p.y < -30) p.y = H + 30; if (p.y > H + 30) p.y = -30;
-          wCx.fillStyle = "rgba(" + rgb + ",.07)"; wCx.strokeStyle = "rgba(" + rgb + ",.32)"; wCx.lineWidth = 2;
-          wCx.beginPath(); wCx.arc(p.x, p.y, p.r, 0, 6.2832); wCx.fill(); wCx.stroke();
-          wCx.beginPath(); wCx.moveTo(p.x, p.y); wCx.lineTo(p.x + Math.cos(p.a) * p.r * 1.9, p.y + Math.sin(p.a) * p.r * 1.9); wCx.stroke();
-          p.a += 0.004;
-        }
-        for (var j = 0; j < wTr.length; j++) {
-          var t = wTr[j];
-          t.x += t.vx; t.y += t.vy;
-          if (t.x < -200 || t.x > W + 200 || t.y < -200 || t.y > H + 200) { t.x = Math.random() * W; t.y = Math.random() * H; var an = Math.random() * 6.2832, sp = 7 + Math.random() * 7; t.vx = Math.cos(an) * sp; t.vy = Math.sin(an) * sp; }
-          var g = wCx.createLinearGradient(t.x, t.y, t.x - t.vx * 7, t.y - t.vy * 7);
-          g.addColorStop(0, "rgba(" + rgb + ",.8)"); g.addColorStop(1, "rgba(" + rgb + ",0)");
-          wCx.strokeStyle = g; wCx.lineWidth = 2;
-          wCx.beginPath(); wCx.moveTo(t.x, t.y); wCx.lineTo(t.x - t.vx * 7, t.y - t.vy * 7); wCx.stroke();
-        }
+        nlTopo(W, H, n);
         wFr++;
         if (n - wFpsT >= 1000) {
           wFps = Math.round(wFr * 1000 / (n - wFpsT)); wFr = 0; wFpsT = n;
           nlFpsH.push(wFps); if (nlFpsH.length > 120) nlFpsH.shift();
-          var A = window.__bdAim; if (A && A.pg > 0) { nlPingH.push(A.pg); if (nlPingH.length > 120) nlPingH.shift(); }
+          var pn = nlPingNow(); if (pn && window.__bdPingT !== nlPT) { nlPT = window.__bdPingT; nlPingH.push(pn); if (nlPingH.length > 120) nlPingH.shift(); }
           nlLive();
         }
         wRaf = requestAnimationFrame(nlBgLoop);
@@ -285184,7 +281634,7 @@ void main(void) {
         wOv.innerHTML =
           '<canvas class="bg"></canvas><div class="vig"></div>' +
           '<div class="splash" id="w_sp"><svg class="lg1" viewBox="0 0 48 32"><path class="crw" d="M3 28 6 7l11 10L24 3l7 14L42 7l3 21z"/></svg><div class="nm">NEVER LOST</div><div class="cl">CLIENT  ·  HVH EDITION</div><div class="bar"><i id="w_bar"></i></div><div class="st" id="w_st"></div></div>' +
-          '<div class="app" id="w_app"><div class="side"><div class="brand">' + CROWN + '<div><b>NEVER LOST</b><span>Client v' + VERSION + '</span></div></div><div id="w_nav"></div><div class="sp"></div><div class="ver" id="w_ver"></div></div><div class="page" id="w_pg"></div></div>' +
+          '<div class="app" id="w_app"><div class="side"><div class="brand">' + CROWN + '<div><b>NEVER LOST</b><span>Client v' + VERSION + '</span></div></div><div id="w_nav"></div><div class="sp"></div></div><div class="page" id="w_pg"></div></div>' +
           '<div class="md" id="w_md"></div>';
         wSh.appendChild(wOv);
         wBg = wOv.querySelector(".bg"); wCx = wBg.getContext("2d");
@@ -285196,7 +281646,6 @@ void main(void) {
           n.onclick = function () { nlPage(k); };
           wNav.appendChild(n);
         });
-        wSh.getElementById("w_ver").textContent = "HvH Edition\nBattleDudes";
         ["mousedown", "mouseup", "click", "wheel", "contextmenu", "touchstart", "pointerdown", "pointerup", "dblclick"].forEach(function (ev) { wHost.addEventListener(ev, function (e) { e.stopPropagation(); }, false); });
         for (var i = 0; i < 16; i++) wDots.push({ x: Math.random() * 1600, y: Math.random() * 900, r: 8 + Math.random() * 12, vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35, a: Math.random() * 6.28 });
         for (var j = 0; j < 9; j++) wTr.push({ x: Math.random() * 1600, y: Math.random() * 900, vx: 9, vy: 0 });
@@ -285205,6 +281654,7 @@ void main(void) {
       }
       function nlStart() {
         if (!wHost) return;
+        nlEmbed(false);
         nlModalOff();
         wOv.classList.add("hide"); wVis = false;
         nlLog("Game started from welcome screen", "game");
@@ -285217,6 +281667,7 @@ void main(void) {
         if (ui.first) setTimeout(nlOffer, 600);
       }
       function nlOpenW(page) {
+        if (open && !nlFull) setOpen(false);
         nlBuildW();
         if (!wHost) return;
         wHost.style.display = "";
@@ -285292,7 +281743,7 @@ void main(void) {
         onChange: function (v) { window.__bdHouse.seeInside = !!v; window.__bdHouse.applyAll(); }
       });
 
-      var D = window.__bdDbg = { o: 0, w: 3, b: 0, r: 0, d: 0 }, M = window.__bdMenu;
+      var D = window.__bdDbg = { o: 0, w: 3, b: 0, r: 0, d: 0, hb: 0 }, M = window.__bdMenu;
       window.__bdZ = 1;
       window.__bdIn = function (c, x, y) {
         var z = window.__bdZ;
@@ -285329,11 +281780,6 @@ void main(void) {
         G.clear();
         H.clear();
         var A_ = window.__bdAim;
-        if (A_ && f && (A_.lnAim || A_.lnMove)) {
-          if (A_.lnAim && A_.last) G.lineStyle(1, 16777215, 0.9).moveTo(f.x, f.y).lineTo(A_.last.ax, A_.last.ay);
-          if (A_.lnMove) for (var vi = 0; vi < A_.vis.length; vi++) { var q_ = A_.vis[vi]; G.lineStyle(2, 4491519, 0.9).moveTo(q_.x, q_.y).lineTo(q_.x + q_.vx, q_.y + q_.vy); }
-          G.lineStyle(0);
-        }
         PD = PD.filter(function (e) {
           if (e.i.dt > e.s - 600) { fx(e.t, e.x, e.y); return false; }
           return n - e.s < 500;
@@ -285360,12 +281806,14 @@ void main(void) {
         }
         t.ShDsLb.forEach(function (p) {
           if (!(p instanceof Ii)) return;
-          var h = Math.max(0, Math.round(p.yuPXTa)), q = Math.min(1, h / 100), x = p.x, y = p.y, en = p !== f && p.team !== t.jMbnnD;
+          var h = Math.max(0, Math.round(p.yuPXTa)), q = Math.min(1, h / 100), x = p.x, y = p.y, en = p !== f && !(p.team === t.jMbnnD && t.jMbnnD !== 0);
           if (D.o && f && p !== f) {
-            var ds = Math.hypot(x - f.x, y - f.y), al = Math.max(0.25, Math.min(0.9, 1 - ds / 2500)), lc = en ? 16711680 : 3906559;
-            G.lineStyle(D.w, lc, al).moveTo(f.x, f.y).lineTo(x, y);
-            G.lineStyle(0).beginFill(16777215, al).drawCircle(x, y, D.w + 2).endFill();
+            var lc = en ? 0xFF2D2D : 0x2F7CFF;
+            G.lineStyle(D.w + 2, 0x000000, 0.35).moveTo(f.x, f.y).lineTo(x, y);
+            G.lineStyle(D.w, lc, 1).moveTo(f.x, f.y).lineTo(x, y);
+            G.lineStyle(0).beginFill(lc, 1).drawCircle(x, y, D.w + 2).endFill();
           }
+          if (D.hb) { G.lineStyle(3, en ? 0xFF2D2D : 0x2F7CFF, 1).drawCircle(x, y, 35); G.lineStyle(0); }
           var tc = cl(q), pl = q < 0.25 ? 0.65 + 0.35 * Math.sin(n / 120) : 1;
           p.tr = p.tr == null || p.tr < q ? q : p.tr - (p.tr - q) * 0.08;
           if (D.b) {
@@ -285411,9 +281859,10 @@ void main(void) {
       M.addSection("Линии");
       M.addToggle({ id: "tr", label: "Линии до игроков (враги красные, свои синие)", default: false, onChange: function (v) { D.o = v; } });
       M.addSlider({ id: "lw", label: "Толщина линий", min: 1, max: 10, step: 1, default: 3, onChange: function (v) { D.w = v; } });
+      M.addToggle({ id: "hb", label: "Хитбоксы игроков (враги красные, свои и я синие)", default: false, onChange: function (v) { D.hb = v ? 1 : 0; } });
 
       // ===== AIM =====
-      var AIM = window.__bdAim = { bsMeas: true, spikeK: 1.6, jitK: 1, lagGain: 0.15, lagMax: 400, pg: 0, pgS: 0, pgJ: 0, pgRaw: 0, netComp: true, netHold: true, kqE: 0, bt: new Map(), bsM: {}, hit: 0, tot: 0, autoLag: true, hud: false, hudT: 0, hudEl: null, on: true, hold: false, fov: 0, maxDist: 0, predict: true, pmul: 1, lag: 150, kalman: true, kq: 800, autoBs: true, defBs: 1500, auto: false, fireRange: 0, autoRespawn: true, bw: 6, nearM: 4, wallPred: true, mbw: 10, strafe: true, str: new Map(), lnAim: false, lnMove: false, jmode: 0, jspd: 45, jst: 0, last: null, vis: [], strict: true, tol: 25, autoReload: true, relAt: 0, relIdle: false, hadTarget: false, lastRel: 0, fire: false, bs: {}, trk: new Map() };
+      var AIM = window.__bdAim = { bsMeas: true, spikeK: 1.6, jitK: 1, lagGain: 0.15, lagMax: 400, pg: 0, pgS: 0, pgJ: 0, pgRaw: 0, netComp: true, netHold: true, kqE: 0, bt: new Map(), bsM: {}, hit: 0, tot: 0, autoLag: true, hud: false, hudT: 0, hudEl: null, on: true, hold: false, fov: 0, maxDist: 0, predict: true, pmul: 1, lag: 150, kalman: true, kq: 800, autoBs: true, defBs: 1500, auto: false, fireRange: 0, autoRespawn: true, bw: 6, nearM: 4, wallPred: true, mbw: 10, strafe: true, strK: 1.5, strMin: 0.15, str: new Map(), lnAim: false, lnMove: false, jmode: 0, jspd: 45, jst: 0, jint: 150, jt: 0, jr: 0.5, last: null, vis: [], strict: true, tol: 25, autoReload: true, relAt: 0, relIdle: false, hadTarget: false, lastRel: 0, fire: false, bs: {}, trk: new Map() };
       // фильтр Калмана на одну ось: состояние [позиция, скорость], модель постоянной скорости
       function kfNew(z) { return { p: z, v: 0, p00: 4, p01: 0, p11: 10000 }; }
       function kfStep(s, z, dt, q, r) {
@@ -285455,7 +281904,7 @@ void main(void) {
       // память стрейфа: как враг разворачивается, когда по нему летят мои пули
       AIM.learn = function (id, k, now, mine) {
         var s = AIM.str.get(id);
-        if (!s) { s = { dx: 0, dy: 0, last: 0, per: 0, n: 0, fire: 0 }; AIM.str.set(id, s); }
+        if (!s) { s = { dx: 0, dy: 0, last: 0, per: 0, n: 0, fire: 0, rv: [] }; AIM.str.set(id, s); }
         for (var i = 0; i < mine.length; i++) {
           var b = mine[i], rx = k.lx - b.x, ry = k.ly - b.y;
           if (Math.hypot(rx, ry) < 450 && (rx * b.vx + ry * b.vy) > 0) { s.fire = now; break; }
@@ -285465,7 +281914,7 @@ void main(void) {
           var ux = vx / sp, uy = vy / sp;
           if (s.dx || s.dy) {
             if (ux * s.dx + uy * s.dy < -0.4) {
-              var smp = now - s.last;
+              var smp = now - s.last; if (smp > 60) s.rv.push(now);
               if (now - s.fire < 900 && smp > 90 && smp < 1500) { s.per = s.n ? s.per * 0.6 + smp * 0.4 : smp; s.n++; }
               s.last = now; s.dx = ux; s.dy = uy;
             } else {
@@ -285475,6 +281924,34 @@ void main(void) {
           } else { s.dx = ux; s.dy = uy; s.last = now; }
         }
         return s;
+      };
+      // стрейф: чем чаще враг разворачивается (WSWS/ADAD), тем сильнее режем упреждение, пуля всё равно придёт примерно в центр качания
+      AIM.strScale = function (s, T, now) {
+        while (s.rv.length && now - s.rv[0] > 1500) s.rv.shift();
+        var n = s.rv.length;
+        if (n < 2) return 1;
+        var hp = (s.rv[n - 1] - s.rv[0]) / (n - 1) / 1000;
+        if ((now - s.rv[n - 1]) / 1000 > hp * 1.6) return 1;
+        return Math.max(AIM.strMin, Math.min(1, hp / (T * AIM.strK)));
+      };
+      // стрейф вверх-вниз / влево-вправо: если путь за 0.7 с намного длиннее смещения, а размах мал, целимся в центр качания
+      // (+ медленный дрейф центра), а не в текущую фазу, поэтому пули приходят в середину колебания
+      AIM.strafeAim = function (k, p, T, now, ppm) {
+        var h = k.h, n = h.length, i = k.hi;
+        if (n - i < 24) return null;
+        var t0 = h[i], x0 = h[i + 1], y0 = h[i + 2], px = x0, py = y0, path = 0, sx = 0, sy = 0, cnt = 0, mnx = x0, mxx = x0, mny = y0, mxy = y0;
+        for (; i < n; i += 3) {
+          var qx = h[i + 1], qy = h[i + 2], dx = qx - px, dy = qy - py;
+          path += Math.sqrt(dx * dx + dy * dy); px = qx; py = qy; sx += qx; sy += qy; cnt++;
+          if (qx < mnx) mnx = qx; if (qx > mxx) mxx = qx; if (qy < mny) mny = qy; if (qy > mxy) mxy = qy;
+        }
+        var span = (h[n - 3] - t0) / 1000;
+        if (span < 0.45 || path < 0.6 * ppm || Math.max(mxx - mnx, mxy - mny) > 1.6 * ppm) return null;
+        var net = Math.hypot(px - x0, py - y0), R = path / Math.max(net, 0.15 * ppm);
+        var w = Math.min(1, (R - Math.max(1.3, 3 - 0.7 * AIM.strK)) / 1.2);
+        if (w <= 0) return null;
+        var vx = (px - x0) / span * 0.7, vy = (py - y0) / span * 0.7, ah = span / 2 + T;
+        return { x: sx / cnt + vx * ah - p.x, y: sy / cnt + vy * ah - p.y, w: w };
       };
       AIM.strDisp = function (s, vx, vy, T, now) {
         if (!AIM.strafe || !s || s.n < 2 || now - s.fire > 900 || s.per < 120 || s.per > 1500 || now - s.last > s.per * 2) return null;
@@ -285487,28 +281964,34 @@ void main(void) {
         return { x: dX, y: dY };
       };
       // джитер: куда «смотрит» моя модель, пока я не стреляю
-      AIM.jitter = function (bx, by) {
-        var base = Math.atan2(by, bx), m = AIM.jmode, a = base, st = ++AIM.jst, sp = AIM.jspd * Math.PI / 180;
-        if (m === 1) a = base + Math.PI;
-        else if (m === 2) a = base + (st % 2 ? Math.PI : 0);
-        else if (m === 3) a = st * sp;
-        else if (m === 4) a = Math.random() * Math.PI * 2;
-        else if (m === 5) a = base + (st % 2 ? 1 : -1) * Math.PI / 2;
-        else if (m === 6) a = base + Math.PI + (Math.random() - 0.5) * Math.PI * 0.66;
-        return { x: Math.cos(a) * 400, y: Math.sin(a) * 400 };
+      AIM.jitter = function () { // рандомный угол, меняется раз в jint мс
+        var now = performance.now();
+        if (now - AIM.jt >= AIM.jint) { AIM.jt = now; AIM.jr = Math.random(); }
+        var a = AIM.jr * Math.PI * 2;
+        return { x: Math.cos(a) * 150, y: Math.sin(a) * 150 };
       };
       // ===== стены: только ближние (без лагов) + не целиться в стену =====
-      AIM.nearWalls = function (t, x, y) {
+      // что останавливает пули: стены, ломающиеся предметы (столы, окна, ежи), любой транспорт; игроки нет
+      AIM.solid = function (w, isStatic) {
+        if (!w.body) return false;
+        if (isStatic) return true;
+        if (w instanceof Ii) return false;
+        return !!(w.PiCdeg || w instanceof IO || w instanceof ma);
+      };
+      AIM.nearWalls = function (t, x, y, ex1, ex2) {
         var l = [], R = 600;
-        var add = function (w) {
-          if (w.PiCdeg && w.body && (typeof w.x !== "number" || (Math.abs(w.x - x) < R && Math.abs(w.y - y) < R))) l.push(w.body);
+        var add = function (w, st) {
+          if (!AIM.solid(w, st)) return;
+          if (!st && w.id != null && (w.id === ex1 || w.id === ex2)) return;
+          if (typeof w.x !== "number" || (Math.abs(w.x - x) < R && Math.abs(w.y - y) < R)) l.push(w.body);
         };
-        t.mglBiC.forEach(add); t.ShDsLb.forEach(add);
+        t.mglBiC.forEach(function (w) { add(w, true); });
+        t.ShDsLb.forEach(function (w) { add(w, false); });
         return l;
       };
       AIM.nearList = function (k, t, x, y, now) {
         var nw = k.nw;
-        if (!nw || now - nw.t > 200) nw = k.nw = { t: now, l: AIM.nearWalls(t, x, y) };
+        if (!nw || now - nw.t > 200) nw = k.nw = { t: now, l: AIM.nearWalls(t, x, y, k.exv1, k.exv2) };
         return nw.l;
       };
       AIM.clampCached = function (k, t, cam, ex, ey, dX, dY, ppm, now, key) {
@@ -285560,8 +282043,22 @@ void main(void) {
         return !!(AIM.netHold && AIM.pgS && AIM.pg > AIM.pgS * AIM.spikeK + 40);
       };
       // ===== телеметрия пуль: реальная скорость, попадания, автоподстройка задержки =====
+      var NLQ = { t: 0, f: 0, now: 0, wid: 0, mp: 0, mx: 0, my: 0, p: 0, c: [], m: [], e: [], n1: 0, n2: 0 };
+      function pbd(s, o) { if (!AIM.sn.has(o)) { AIM.bt.delete(o); AIM.bulletDone(s, NLQ.p); } }
+      function ptr(k, id) { if (NLQ.now - k.t > 3000) { AIM.trk.delete(id); AIM.str.delete(id); } }
+      function pcnt(p) { if (p instanceof Ii) NLQ.n1++; else if (p instanceof IO) NLQ.n2++; }
+      function pcmp(a, b) {
+        var pm = AIM.prio, ph = AIM.prioHp;
+        if (pm === 1) {
+          var ha = a.p.yuPXTa, hb = b.p.yuPXTa;
+          if (ph > 0) { var la = ha <= ph, lb = hb <= ph; if (la !== lb) return la ? -1 : 1; if (!la) return a.d2 - b.d2; }
+          return (ha - hb) || (a.d2 - b.d2);
+        }
+        if (pm === 2) return (a.wd - b.wd) || (a.d2 - b.d2);
+        return a.d2 - b.d2;
+      }
       AIM.trackBullets = function (mine, enemies, now, ppm, wid) {
-        var seen = new Set(), i, j;
+        var seen = AIM.sn, i, j; seen.clear(); NLQ.p = ppm;
         for (i = 0; i < mine.length; i++) {
           var b = mine[i], o = b.p; seen.add(o);
           var s = AIM.bt.get(o);
@@ -285587,8 +282084,7 @@ void main(void) {
             }
           }
         }
-        AIM.bt.forEach(function (s, o) { if (!seen.has(o)) { AIM.bt.delete(o); AIM.bulletDone(s, ppm); } });
-        if (AIM.bt.size > 300) AIM.bt.clear();
+        AIM.bt.forEach(pbd);
         AIM.hudTick(now, wid);
       };
       AIM.bulletDone = function (s, ppm) {
@@ -285600,7 +282096,7 @@ void main(void) {
         if (AIM.autoLag && s.md < 250 && vm > 120) {
           var par = (s.rx * s.evx + s.ry * s.evy) / vm; // + пуля впереди цели, - позади
           var et = Math.max(-0.3, Math.min(0.3, -par / vm)); // сек: сколько не хватило упреждения
-          AIM.lag = Math.max(0, Math.min(AIM.lagMax, AIM.lag + et * 1000 * AIM.lagGain));
+          (AIM.w2on && AIM.cwi === 1 ? AIM.w2 : AIM.b).lag = Math.max(0, Math.min(AIM.lagMax, AIM.lag + et * 1000 * AIM.lagGain));
         }
       };
       AIM.hudTick = function (now, wid) {
@@ -285616,7 +282112,8 @@ void main(void) {
         }
         el.style.display = "block";
         var pc = AIM.tot ? Math.round(AIM.hit * 100 / AIM.tot) : 0;
-        el.textContent = "Попал " + AIM.hit + "/" + AIM.tot + " (" + pc + "%)\nлаг " + Math.round(AIM.lag) + " мс · пуля " + Math.round(AIM.bsM[wid] || AIM.bs[wid] || AIM.defBs) + " px/с\nпинг " + Math.round(AIM.pg) + " (обычно " + Math.round(AIM.pgS) + ", дрожит ±" + Math.round(AIM.pgJ) + ")" + (AIM.netSpike() ? " СКАЧОК" : "");
+        var T = L() ? ["Попал", "лаг", "мс", "пуля", "px/с", "пинг", "обычно", "дрожит", "СКАЧОК"] : ["Hit", "lag", "ms", "bullet", "px/s", "ping", "usual", "jitter", "SPIKE"];
+        el.textContent = T[0] + " " + AIM.hit + "/" + AIM.tot + " (" + pc + "%)\n" + T[1] + " " + Math.round(AIM.lag) + " " + T[2] + " · " + T[3] + " " + Math.round(AIM.bsM[wid] || AIM.bs[wid] || AIM.defBs) + " " + T[4] + "\n" + T[5] + " " + Math.round(AIM.pg) + " (" + T[6] + " " + Math.round(AIM.pgS) + ", " + T[7] + " ±" + Math.round(AIM.pgJ) + ")" + (AIM.netSpike() ? " " + T[8] : "");
       };
       // автоперезарядка
       // автосвитч: патронов нет (<= порога) и враг на экране -> 2-е оружие вместо перезарядки; враг убит/ушёл с экрана -> возвращаем прежнее, дальше автоперезарядка
@@ -285633,16 +282130,17 @@ void main(void) {
       AIM.swTick = function (t) {
         var cam = t.bbLHOq, f = cam && cam.fuNwWX, d = t.hSfrGc && t.hSfrGc.currentFollowedEntityData;
         if (!f || !d) { AIM.swPrev = -1; AIM.swTgt = null; return; }
+        AIM.cwi = d.currentWeaponIndex;
         if (AIM.swPrev >= 0) {
           var tg = t.ShDsLb.get(AIM.swTgt);
           if (tg && tg.visible && tg.parent && tg.yuPXTa > 0) return;
           var nx = AIM.swFind(t, f);
           if (nx) { AIM.swTgt = nx.id; return; }
-          t.NffdZM.$emit("change-weapon", AIM.swPrev); nlLogT("swb", "Auto swap: back to main weapon", "combat", 500);
+          if (AIM.swPrev <= 2) t.NffdZM.$emit("change-weapon", AIM.swPrev); nlLogT("swb", "Auto swap: back to main weapon", "combat", 500);
           AIM.swPrev = -1; AIM.swTgt = null;
           return;
         }
-        if (!(f.HMosms > 0) || f.eKXQqO > AIM.swAmmo || d.currentWeaponIndex === 1) return;
+        if (!(f.HMosms > 0) || f.eKXQqO > AIM.swAmmo || d.currentWeaponIndex === 1 || d.currentWeaponIndex > 2) return; // 4-й слот (гранаты и т.п.) не трогаем
         var e = AIM.swFind(t, f);
         if (!e) return;
         AIM.swPrev = d.currentWeaponIndex; AIM.swTgt = e.id;
@@ -285662,21 +282160,44 @@ void main(void) {
       };
       // авто-уворот: летит вражеская пуля -> шаг вбок; граната рядом -> отбегаем за её радиус
       AIM.autoDodge = true; AIM.dgR = 0.9; AIM.dgT = 450; AIM.dgAng = null; AIM.dgUntil = 0; AIM.dgSide = 1;
+      AIM.oF = [0, 60, -60, 120, -120]; AIM.oD = [0, 180, 60, -60];
+      AIM.wf = function (t) {
+        var n = performance.now();
+        if (n - AIM.wcT > 100) {
+          AIM.wcT = n; AIM.wc.length = 0; AIM.wcId.length = 0; AIM.wlc = {};
+          t.mglBiC.forEach(function (w) { if (AIM.solid(w, true)) { AIM.wc.push(w.body); AIM.wcId.push(null); } });
+          t.ShDsLb.forEach(function (w) { if (AIM.solid(w, false)) { AIM.wc.push(w.body); AIM.wcId.push(w.id); } });
+        }
+      };
+      AIM.wl = function (a, b) {
+        if (!a && !b) return AIM.wc;
+        var k = a + "_" + b, r = AIM.wlc[k];
+        if (!r) { r = AIM.wlc[k] = []; for (var i = 0; i < AIM.wc.length; i++) { var d = AIM.wcId[i]; if (d == null || (d !== a && d !== b)) r.push(AIM.wc[i]); } }
+        return r;
+      };
+      AIM.ray = function (cam, w, ax, ay, bx, by, p) { return cam.CxrUat.raycast([ax / p, ay / p], [bx / p, by / p], w, { body: null, closestIntersection: 0, closestDistance: 0 }); };
+      AIM.free = function (cam, w, f, a, p, o) {
+        for (var i = 0; i < o.length; i++) { var r = (a + o[i]) * Math.PI / 180; if (!AIM.ray(cam, w, f.x, f.y, f.x + Math.cos(r) * 1.5 * p, f.y + Math.sin(r) * 1.5 * p, p)) return a + o[i]; }
+        return a;
+      };
       AIM.dodge = function (t) {
         if (!AIM.autoDodge && !AIM.grFlee) return null;
         var cam = t.bbLHOq, f = cam && cam.fuNwWX, now = performance.now();
         if (!f) return null;
         var ppm = uS().pixelsPerMeter;
+        AIM.wf(t);
+        var wl = AIM.wl(f.nBrUuF);
         if (AIM.grFlee) {
-          var gx = 0, gy = 0, gn = 0, gr = (AIM.grR + 1.2) * ppm;
+          var gx = 0, gy = 0, gn = 0, ex = 0, ey = 0, gr = (AIM.grR + 1.2) * ppm;
           t.ShDsLb.forEach(function (p) {
-            if (!(p instanceof EX || p instanceof EN)) return;
+            var g = p instanceof EX || p instanceof EN;
+            if (!g && !(p instanceof Ii && p !== f && !(p.team === t.jMbnnD && t.jMbnnD !== 0))) return;
             var dx = f.x - p.x, dy = f.y - p.y, d = Math.hypot(dx, dy);
             if (d >= gr) return;
             var w = (gr - d) / gr + 0.2;
-            gx += (dx / (d || 1)) * w; gy += (dy / (d || 1)) * w; gn++;
+            if (g) { gx += (dx / (d || 1)) * w; gy += (dy / (d || 1)) * w; gn++; } else { ex += (dx / (d || 1)) * w * 0.5; ey += (dy / (d || 1)) * w * 0.5; }
           });
-          if (gn) { AIM.dgAng = Math.atan2(gy, gx) * 180 / Math.PI; AIM.dgUntil = now + 160; return AIM.dgAng; }
+          if (gn) { AIM.dgAng = AIM.free(cam, wl, f, Math.atan2(gy + ey, gx + ex) * 180 / Math.PI, ppm, AIM.oF); AIM.dgUntil = now + 160; return AIM.dgAng; }
         }
         if (AIM.autoDodge) {
           var hr = AIM.dgR * ppm, hz = AIM.dgT / 1000, best = null, bt = 1e9;
@@ -285690,53 +282211,98 @@ void main(void) {
             if (tc < 0 || tc > hz) return;
             var mx = rx + vx * tc, my = ry + vy * tc;
             if (mx * mx + my * my > hr * hr) return;
-            if (tc < bt) { bt = tc; best = { vx: vx, vy: vy, rx: rx, ry: ry }; }
+            if (tc < bt && !AIM.ray(cam, wl, p.x, p.y, p.x + vx * tc, p.y + vy * tc, ppm)) { bt = tc; best = { vx: vx, vy: vy, rx: rx, ry: ry }; }
           });
           if (best) {
             var vl = Math.hypot(best.vx, best.vy), nx = -best.vy / vl, ny = best.vx / vl;
             var lat = -(best.rx * nx + best.ry * ny);
             if (Math.abs(lat) < 2) lat = AIM.dgSide; else AIM.dgSide = lat > 0 ? 1 : -1;
             var sg = lat > 0 ? 1 : -1;
-            AIM.dgAng = Math.atan2(ny * sg, nx * sg) * 180 / Math.PI;
+            AIM.dgAng = AIM.free(cam, wl, f, Math.atan2(ny * sg, nx * sg) * 180 / Math.PI, ppm, AIM.oD);
             AIM.dgUntil = now + 160;
             nlLogT("dodge", "Auto strafe: dodging a bullet", "combat", 2000);
           }
         }
         return now < AIM.dgUntil ? AIM.dgAng : null;
       };
+      // перезарядка всех оружий по очереди: врага нет на экране relDelay мс -> берём каждое оружие, где последний раз было не полно, перезаряжаем, в конце возвращаем прежнее
+      AIM.relAll = true; AIM.relDelay = 1000; AIM.relList = [1, 2]; AIM.relChk = 0; AIM.relEn = false; AIM.wAm = {}; AIM.wTry = {}; AIM.wcT = 0; AIM.wc = []; AIM.wcId = []; AIM.wlc = {}; AIM.sn = new Set(); AIM.vis = []; AIM.dxT = 0;
+      AIM.rl = { st: 0, i: 0, t: 0, ms: 0, rs: 0, orig: -1, exp: -1, q: [], done: false, seen: 0 };
+      AIM.relCycle = function (t, f, now) {
+        var R = AIM.rl, cw = AIM.cwi;
+        if (now - AIM.relChk > 100) { AIM.relChk = now; AIM.relEn = !!AIM.swFind(t, f); }
+        if (f.HMosms > 0) AIM.wAm[cw] = f.eKXQqO < f.HMosms && now - (AIM.wTry[cw] || -1e9) > 30000;
+        if (AIM.relEn || now - AIM.fireT < 400) {
+          R.seen = now; R.done = false;
+          if (R.st) { if (R.orig !== cw) t.NffdZM.$emit("change-weapon", R.orig); R.st = 0; }
+          return false;
+        }
+        if (!R.st) {
+          if (R.done || now - R.seen < AIM.relDelay || AIM.swPrev >= 0 || f.zGqxCM > 0) return false;
+          R.q = AIM.relList.filter(function (i) { return AIM.wAm[i]; }).sort(function (a, b) { return (b === cw) - (a === cw); });
+          if (!R.q.length) { R.done = true; return false; }
+          R.orig = cw; R.i = 0; R.st = 1; R.exp = -1; R.ms = 0; R.rs = 0;
+        }
+        if (R.i >= R.q.length) { if (cw !== R.orig) t.NffdZM.$emit("change-weapon", R.orig); R.st = 0; R.done = true; return false; }
+        var idx = R.q[R.i];
+        if (cw !== idx) {
+          if (R.ms) { R.st = 0; R.done = true; return false; } // оружие сменил сам игрок: не мешаем
+          if (R.exp !== idx) { R.exp = idx; R.t = now; t.NffdZM.$emit("change-weapon", idx); return true; }
+          if (now - R.t > 1500) { AIM.wTry[idx] = now; AIM.wAm[idx] = false; R.i++; R.exp = -1; return true; } // слота нет / не переключилось
+          return true;
+        }
+        if (!R.ms) { R.ms = now; return true; }
+        if (now - R.ms < 500) return true; // даём доиграть смене оружия и обновиться патронам
+        if (!R.rs) {
+          if (!(f.eKXQqO < f.HMosms)) { AIM.wAm[idx] = false; R.i++; R.exp = -1; R.ms = 0; return true; }
+          if (!(f.zGqxCM > 0)) { AIM.lastRel = now; t.NffdZM.$emit("reload"); nlLogT("rel", "Auto reload: all weapons", "combat", 800); }
+          R.rs = 1; R.t = now; return true;
+        }
+        if (f.zGqxCM > 0) return true;
+        if (now - R.t > 700) { AIM.wTry[idx] = now; AIM.wAm[idx] = false; R.i++; R.exp = -1; R.ms = 0; R.rs = 0; }
+        return true;
+      };
       AIM.tick = function (t) {
+        var dn = performance.now();
+        if (dn - AIM.dxT > 1500) {
+          AIM.dxT = dn; NLQ.n1 = NLQ.n2 = 0;
+          try { t.ShDsLb.forEach(pcnt); } catch (e) {}
+          AIM.diag = { t: dn, players: NLQ.n1, vehicles: NLQ.n2, me: !!(t.bbLHOq && t.bbLHOq.fuNwWX), walls: AIM.wc.length };
+        }
+        AIM.cwi = ((t.hSfrGc || {}).currentFollowedEntityData || {}).currentWeaponIndex;
         if (AIM.autoSw) AIM.swTick(t);
         if (!AIM.autoReload) return;
         var cam = t.bbLHOq, f = cam && cam.fuNwWX, now = performance.now();
         if (AIM.mouseFire || AIM.fire) AIM.fireT = now;
+        if (AIM.relAll && f && AIM.relCycle(t, f, now)) return;
         if (!f || now - AIM.lastRel < 600) return;
         if (!(f.HMosms > 0) || f.zGqxCM > 0) return;
         if (now - AIM.fireT < 1200 && f.eKXQqO > 0) return; // стреляю сам или автофаер: не перезаряжаем, пока в магазине есть патроны
         var low = f.eKXQqO <= AIM.relAt;
         var idle = AIM.relIdle && f.eKXQqO < f.HMosms;
-        if ((low || idle) && !AIM.swFind(t, f)) { AIM.lastRel = now; t.NffdZM.$emit("reload"); nlLogT("rel", "Auto reload", "combat", 800); }
+        if ((low || idle) && (!AIM.swFind(t, f) || AIM.cwi === 1)) { AIM.lastRel = now; t.NffdZM.$emit("reload"); nlLogT("rel", "Auto reload", "combat", 800); }
       };
-      AIM.pick = function (t, mp, mx, my) {
-        AIM.vis = []; AIM.last = null;
-        AIM.fire = false;
-        var cam = t.bbLHOq, f = cam && cam.fuNwWX;
-        if (!f) return null;
-        var ppm = uS().pixelsPerMeter, now = performance.now(), wid = f.lmIFmF, cands = [], mine = [], enemies = [];
-        AIM.netTick(t);
-        if (AIM.trk.size > 200) AIM.trk.clear();
-        t.ShDsLb.forEach(function (p) {
+      function pscan(p) {
+        var Z = NLQ, f = Z.f, t = Z.t, now = Z.now, wid = Z.wid, mp = Z.mp, mx = Z.mx, my = Z.my, ppm = Z.pp, cands = Z.c, mine = Z.m, enemies = Z.e;
+        if (p instanceof IO) Z.n2++;
           if (p instanceof Ii) {
             if (p === f) return;
+            var pv = p.nBrUuF ? t.ShDsLb.get(p.nBrUuF) : null; // враг в машине/танке: целимся в транспорт
+            if (pv && pv.parent) {
+              var po = p;
+              p = { id: po.id, x: pv.x, y: pv.y, yuPXTa: po.yuPXTa, team: po.team, visible: true, parent: pv.parent, nBrUuF: po.nBrUuF, PwEAat: function () { try { return pv.getGlobalPosition(); } catch (e) { return po.PwEAat(); } } };
+            }
             // скорость врага (px/сек): Калман по смещению позиции, либо простое сглаживание
             var k = AIM.trk.get(p.id);
-            if (!k) { k = { x: kfNew(p.x), y: kfNew(p.y), t: now, lx: p.x, ly: p.y, vx: 0, vy: 0, ox: 0, oy: 0, ot: now, acc: 0 }; AIM.trk.set(p.id, k); }
+            if (!k) { k = { x: kfNew(p.x), y: kfNew(p.y), t: now, lx: p.x, ly: p.y, vx: 0, vy: 0, ox: 0, oy: 0, ot: now, acc: 0, h: [], hi: 0, ht: 0 }; AIM.trk.set(p.id, k); }
             else {
               var dt = (now - k.t) / 1000;
               if (dt > 0.3 || Math.abs(p.x - k.lx) + Math.abs(p.y - k.ly) > 400) {
-                k.x = kfNew(p.x); k.y = kfNew(p.y); k.vx = 0; k.vy = 0; k.lx = p.x; k.ly = p.y; k.t = now; k.ox = 0; k.oy = 0; k.ot = now; k.acc = 0;
+                k.x = kfNew(p.x); k.y = kfNew(p.y); k.vx = 0; k.vy = 0; k.lx = p.x; k.ly = p.y; k.t = now; k.ox = 0; k.oy = 0; k.ot = now; k.acc = 0; k.h = []; k.hi = 0;
               } else if (dt >= 0.004) {
                 kfStep(k.x, p.x, dt, AIM.kqE || AIM.kq, 1);
                 kfStep(k.y, p.y, dt, AIM.kqE || AIM.kq, 1);
+                if (now - k.ht >= 16) { k.ht = now; k.h.push(now, p.x, p.y); while (k.h[k.hi] < now - 700) k.hi += 3; if (k.hi > 240) { k.h = k.h.slice(k.hi); k.hi = 0; } }
                 k.vx = k.vx * 0.6 + ((p.x - k.lx) / dt) * 0.4;
                 k.vy = k.vy * 0.6 + ((p.y - k.ly) / dt) * 0.4;
                 k.lx = p.x; k.ly = p.y; k.t = now;
@@ -285761,13 +282327,25 @@ void main(void) {
             var wd = Math.hypot(p.x - f.x, p.y - f.y);
             if (AIM.maxDist > 0 && wd > AIM.maxDist * ppm) return;
             cands.push({ p: p, k: k, dx: dx, dy: dy, d2: d2, wd: wd });
-          } else if (p.skTFaF === t.NRptyf && isFinite(p.velocityX) && isFinite(p.velocityY)) {
+          } else if ((p.skTFaF === t.NRptyf || (f.nBrUuF && p.skTFaF === f.nBrUuF)) && isFinite(p.velocityX) && isFinite(p.velocityY)) {
             mine.push({ p: p, x: p.x, y: p.y, vx: p.velocityX, vy: p.velocityY });
             // калибровка: скорость своей последней пули для текущего оружия
             var sp = Math.hypot(p.velocityX, p.velocityY);
             if (AIM.autoBs && !(AIM.bsMeas && AIM.bsM[wid]) && sp > 300 && sp < 20000) AIM.bs[wid] = sp;
           }
-        });
+              }
+      AIM.pick = function (t, mp, mx, my) {
+        AIM.vis.length = 0; AIM.last = null;
+        AIM.fire = false;
+        var cam = t.bbLHOq, f = cam && cam.fuNwWX;
+        if (!f) return null;
+        var ppm = uS().pixelsPerMeter, now = performance.now(), wid = f.nBrUuF ? "veh" : f.lmIFmF, cands = NLQ.c, mine = NLQ.m, enemies = NLQ.e;
+        cands.length = mine.length = enemies.length = 0;
+        NLQ.t = t; NLQ.f = f; NLQ.now = now; NLQ.wid = wid; NLQ.mp = mp; NLQ.mx = mx; NLQ.my = my; NLQ.pp = ppm; NLQ.n1 = NLQ.n2 = 0;
+        AIM.netTick(t);
+        AIM.trk.forEach(ptr);
+        t.ShDsLb.forEach(pscan);
+        if (now - AIM.dxT > 1000) AIM.diag = { t: now, players: NLQ.n1, vehicles: NLQ.n2, me: true, walls: AIM.wc.length }, AIM.dxT = now;
         AIM.trackBullets(mine, enemies, now, ppm, wid);
         if (!cands.length) { AIM.hadTarget = false; return null; }
         for (var li = 0; li < cands.length; li++) {
@@ -285776,32 +282354,20 @@ void main(void) {
           AIM.vis.push({ x: cc.p.x, y: cc.p.y, vx: cc.k.x.v, vy: cc.k.y.v });
         }
         // приоритет цели: 0 ближайший к прицелу, 1 наименьшее HP (добивание), 2 ближайший ко мне
-        var pm = AIM.prio, ph = AIM.prioHp;
-        cands.sort(function (a, b) {
-          if (pm === 1) {
-            var ha = a.p.yuPXTa, hb = b.p.yuPXTa;
-            if (ph > 0) { var la = ha <= ph, lb = hb <= ph; if (la !== lb) return la ? -1 : 1; if (!la) return a.d2 - b.d2; }
-            return (ha - hb) || (a.d2 - b.d2);
-          }
-          if (pm === 2) return (a.wd - b.wd) || (a.d2 - b.d2);
-          return a.d2 - b.d2;
-        });
+        cands.sort(pcmp);
         // залипание: после выбора цели держимся за неё минимум stick мс, чтобы прицел не прыгал между врагами
         if (AIM.stick > 0 && AIM.lockId != null && now - AIM.lockT < AIM.stick) {
           for (var lkI = 1; lkI < cands.length; lkI++) {
             if (cands[lkI].p.id === AIM.lockId) { cands.unshift(cands.splice(lkI, 1)[0]); break; }
           }
         }
-        var bs = (AIM.autoBs && ((AIM.bsMeas && AIM.bsM[wid]) || AIM.bs[wid])) || AIM.defBs, walls = null, res = null;
+        var bs = (AIM.autoBs && ((AIM.bsMeas && AIM.bsM[wid]) || AIM.bs[wid])) || AIM.defBs, res = null;
         for (var i = 0; i < cands.length; i++) {
           var c = cands[i];
-          if (!walls) {
-            walls = [];
-            t.mglBiC.forEach(function (w) { if (w.PiCdeg && w.body) walls.push(w.body); });
-            t.ShDsLb.forEach(function (w) { if (w.PiCdeg && w.body) walls.push(w.body); });
-          }
+          AIM.wf(t);
           // стены: луч враг -> я упирается в стену, значит пропускаем цель
-          if (AIM.blocked(cam, walls, c.p.x, c.p.y, f.x, f.y, ppm)) continue;
+          c.k.exv1 = f.nBrUuF; c.k.exv2 = c.p.nBrUuF;
+          if (AIM.blocked(cam, AIM.wl(f.nBrUuF, c.p.nBrUuF), c.p.x, c.p.y, f.x, f.y, ppm)) continue;
           var ox = c.dx, oy = c.dy, err = 0, dX = 0, dY = 0, sm;
           if (AIM.predict) {
             // упреждение = задержка отрисовки/сети + время полёта пули (растёт с дистанцией)
@@ -285818,13 +282384,13 @@ void main(void) {
             var sc = Math.hypot(c.dx, c.dy) / (c.wd || 1); // экранных px на мировой px
             var adx = 0.5 * ax * T * T, ady = 0.5 * ay * T * T, am = Math.hypot(adx, ady), vm = Math.hypot(vx * T, vy * T) * 0.6 + 8;
             if (am > vm) { adx *= vm / am; ady *= vm / am; } // ускорение не должно перебивать скорость
-            dX = vx * T + adx; dY = vy * T + ady; sm = AIM.strDisp(c.s, vx, vy, T, now);
-            if (sm) { dX = sm.x; dY = sm.y; }
+            var ss = AIM.strScale(c.s, T, now); dX = (vx * T + adx) * ss; dY = (vy * T + ady) * ss; sm = AIM.strDisp(c.s, vx, vy, T, now);
+            var sa = null; if (sm) { dX = sm.x; dY = sm.y; } else { sa = AIM.strafeAim(c.k, c.p, T, now, ppm); if (sa) { dX = dX * (1 - sa.w) + sa.x * sa.w; dY = dY * (1 - sa.w) + sa.y * sa.w; } }
             if (AIM.wallPred && (dX || dY)) { var cm = AIM.clampCached(c.k, t, cam, c.p.x, c.p.y, dX, dY, ppm, now, "a"); dX = cm.x; dY = cm.y;
               if (dX || dY) { var fw_ = AIM.aimWall(c.k, t, cam, f, c.p, dX, dY, ppm, now); dX *= fw_; dY *= fw_; } }
             ox += dX * sc;
             oy += dY * sc;
-            err = 0.5 * c.k.acc * T * T; // ожидаемая ошибка из-за манёвра цели, px
+            err = 0.5 * c.k.acc * T * T * (sa ? 1 - sa.w * 0.8 : 1); // ожидаемая ошибка из-за манёвра цели, px
           }
           res = { x: ox, y: oy, wd: c.wd, err: err };
           if (AIM.lockId !== c.p.id) { AIM.lockId = c.p.id; AIM.lockT = now; }
@@ -285836,6 +282402,12 @@ void main(void) {
         if (res && AIM.auto && (AIM.fireRange <= 0 || res.wd <= AIM.fireRange * ppm) && (!AIM.strict || res.err <= AIM.tol) && !AIM.netSpike()) AIM.fire = true;
         return res;
       };
+      // профиль аима для 2-го оружия: те же поля AIM.x, но значения берутся из нужного набора по оружию в руках
+      AIM.w2on = false; AIM.cwi = 0; AIM.b = {}; AIM.w2 = {};
+      ["fov", "maxDist", "hold", "predict", "kq", "pmul", "lag", "strK", "strMin", "tol", "auto", "fireRange", "prio", "stick"].forEach(function (k) {
+        AIM.b[k] = AIM[k]; AIM.w2[k] = AIM[k];
+        Object.defineProperty(AIM, k, { get: function () { return AIM.w2on && AIM.cwi === 1 ? AIM.w2[k] : AIM.b[k]; }, set: function (v) { AIM.b[k] = v; }, configurable: true, enumerable: true });
+      });
       M.addSection("Аим");
       M.addToggle({ id: "aim", label: "Аим", default: true, onChange: function (v) { AIM.on = !!v; } });
       M.addToggle({ id: "aimhold", label: "Только при зажатой ЛКМ", default: false, onChange: function (v) { AIM.hold = !!v; } });
@@ -285847,6 +282419,8 @@ void main(void) {
       M.addSlider({ id: "aimkq", label: "Калман: резкость манёвров", min: 50, max: 3000, step: 50, default: 800, onChange: function (v) { AIM.kq = v; } });
       M.addSlider({ id: "aimpmul", label: "Сила предикта (полёт пули)", min: 0, max: 3, step: 0.1, default: 1, onChange: function (v) { AIM.pmul = v; } });
       M.addSlider({ id: "aimlag", label: "Компенсация задержки (мс)", min: 0, max: 400, step: 10, default: 150, onChange: function (v) { AIM.lag = v; } });
+      M.addSlider({ id: "aimstrk", label: "Стрейф: урезание предикта", min: 0.5, max: 4, step: 0.1, default: 1.5, onChange: function (v) { AIM.strK = v; } });
+      M.addSlider({ id: "aimstrm", label: "Стрейф: мин. предикт (%)", min: 0, max: 100, step: 5, default: 15, onChange: function (v) { AIM.strMin = v / 100; } });
       M.addToggle({ id: "aimautobs", label: "Авто-скорость пули (по своим выстрелам)", default: true, onChange: function (v) { AIM.autoBs = !!v; } });
       M.addSlider({ id: "aimbs", label: "Скорость пули по умолч. (px/с)", min: 300, max: 4000, step: 50, default: 1500, onChange: function (v) { AIM.defBs = v; } });
       M.addSlider({ id: "aimbw", label: "Толщина пули для стен (px)", min: 0, max: 30, step: 1, default: 6, onChange: function (v) { AIM.bw = v; } });
@@ -285856,6 +282430,8 @@ void main(void) {
       M.addToggle({ id: "aimreload", label: "Автоперезарядка", default: true, onChange: function (v) { AIM.autoReload = !!v; } });
       M.addSlider({ id: "aimrelat", label: "Перезаряжать при патронах ≤", min: 0, max: 30, step: 1, default: 0, onChange: function (v) { AIM.relAt = v; } });
       M.addToggle({ id: "aimrelidle", label: "Перезаряжать, когда нет целей", default: false, onChange: function (v) { AIM.relIdle = !!v; } });
+      M.addToggle({ id: "aimrelall", label: "Перезаряжать ВСЕ оружия по очереди, когда врага нет на экране", default: true, onChange: function (v) { AIM.relAll = !!v; } });
+      M.addSlider({ id: "aimreldelay", label: "Все оружия: начинать, когда врага нет (мс)", min: 300, max: 5000, step: 100, default: 1000, onChange: function (v) { AIM.relDelay = v; } });
       M.addToggle({ id: "aimauto", label: "Автофаер", default: false, onChange: function (v) { AIM.auto = !!v; } });
       M.addSlider({ id: "aimfire", label: "Дальность автофаера (м, 0 = любая)", min: 0, max: 100, step: 1, default: 0, onChange: function (v) { AIM.fireRange = v; } });
       M.addToggle({ id: "autorespawn", label: "Автореспавн", default: true, onChange: function (v) { AIM.autoRespawn = !!v; } });
@@ -285868,6 +282444,22 @@ void main(void) {
       M.addToggle({ id: "bsmeas", label: "Измерять скорость пули по её полёту (иначе брать из игры)", default: true, onChange: function (v) { AIM.bsMeas = !!v; } });
       M.addSlider({ id: "laggain", label: "Автоподстройка задержки: сила (больше = быстрее учится)", min: 0.05, max: 0.5, step: 0.05, default: 0.15, onChange: function (v) { AIM.lagGain = v; } });
       M.addSlider({ id: "lagmax", label: "Автоподстройка задержки: максимум (мс)", min: 100, max: 600, step: 50, default: 400, onChange: function (v) { AIM.lagMax = v; } });
+      M.addSection("Аим: 2-е оружие");
+      M.addToggle({ id: "w2on", label: "Отдельные настройки аима, когда в руках 2-е оружие", default: false, onChange: function (v) { AIM.w2on = !!v; } });
+      M.addToggle({ id: "w2hold", label: "2-е: только при зажатой ЛКМ", default: false, onChange: function (v) { AIM.w2.hold = !!v; } });
+      M.addSlider({ id: "w2fov", label: "2-е: FOV (px, 0 = весь экран)", min: 0, max: 2000, step: 50, default: 0, onChange: function (v) { AIM.w2.fov = v; } });
+      M.addSlider({ id: "w2dist", label: "2-е: макс. дистанция (м, 0 = любая)", min: 0, max: 100, step: 1, default: 0, onChange: function (v) { AIM.w2.maxDist = v; } });
+      M.addToggle({ id: "w2pred", label: "2-е: предикт (упреждение)", default: true, onChange: function (v) { AIM.w2.predict = !!v; } });
+      M.addSlider({ id: "w2kq", label: "2-е: Калман, резкость манёвров", min: 50, max: 3000, step: 50, default: 800, onChange: function (v) { AIM.w2.kq = v; } });
+      M.addSlider({ id: "w2pmul", label: "2-е: сила предикта", min: 0, max: 3, step: 0.1, default: 1, onChange: function (v) { AIM.w2.pmul = v; } });
+      M.addSlider({ id: "w2lag", label: "2-е: компенсация задержки (мс)", min: 0, max: 400, step: 10, default: 150, onChange: function (v) { AIM.w2.lag = v; } });
+      M.addSlider({ id: "w2strk", label: "2-е: стрейф, урезание предикта", min: 0.5, max: 4, step: 0.1, default: 1.5, onChange: function (v) { AIM.w2.strK = v; } });
+      M.addSlider({ id: "w2strm", label: "2-е: стрейф, мин. предикт (%)", min: 0, max: 100, step: 5, default: 15, onChange: function (v) { AIM.w2.strMin = v / 100; } });
+      M.addSlider({ id: "w2prio", label: "2-е: приоритет цели (0 к прицелу, 1 мин. HP, 2 ближайший)", min: 0, max: 2, step: 1, default: 1, onChange: function (v) { AIM.w2.prio = v; } });
+      M.addSlider({ id: "w2stick", label: "2-е: залипание на цели (мс)", min: 0, max: 1000, step: 50, default: 300, onChange: function (v) { AIM.w2.stick = v; } });
+      M.addToggle({ id: "w2auto", label: "2-е: автофаер", default: false, onChange: function (v) { AIM.w2.auto = !!v; } });
+      M.addSlider({ id: "w2fire", label: "2-е: дальность автофаера (м, 0 = любая)", min: 0, max: 100, step: 1, default: 0, onChange: function (v) { AIM.w2.fireRange = v; } });
+      M.addSlider({ id: "w2tol", label: "2-е: допуск ошибки (px)", min: 5, max: 100, step: 5, default: 25, onChange: function (v) { AIM.w2.tol = v; } });
       M.addSection("Автосвитч оружия");
       M.addToggle({ id: "autosw", label: "Нет патронов + враг на экране -> 2-е оружие вместо перезарядки, после убийства назад", default: true, onChange: function (v) { AIM.autoSw = !!v; } });
       M.addSlider({ id: "swammo", label: "Переключаться на 2-е оружие при патронах ≤", min: 0, max: 20, step: 1, default: 0, onChange: function (v) { AIM.swAmmo = v; } });
@@ -285893,12 +282485,9 @@ void main(void) {
       M.addSlider({ id: "aimmbw", label: "Ширина врага для стен (px)", min: 0, max: 30, step: 1, default: 10, onChange: function (v) { AIM.mbw = v; } });
       M.addSlider({ id: "aimnear", label: "Слабее предикт вплотную (м, 0 = выкл)", min: 0, max: 15, step: 0.5, default: 4, onChange: function (v) { AIM.nearM = v; } });
       M.addToggle({ id: "aimstrafe", label: "Запоминать, как враг стрейфит от моих пуль", default: true, onChange: function (v) { AIM.strafe = !!v; } });
-      M.addSection("Линии аима");
-      M.addToggle({ id: "lnaim", label: "Белая линия: куда целится аим", default: false, onChange: function (v) { AIM.lnAim = !!v; } });
-      M.addToggle({ id: "lnmove", label: "Синяя линия: где враг будет через 1 сек", default: false, onChange: function (v) { AIM.lnMove = !!v; } });
       M.addSection("Джитер (пока не стреляю)");
-      M.addSlider({ id: "jmode", label: "Режим: 0 выкл, 1 спиной к врагу, 2 быстрый 180/0, 3 вращение, 4 рандом, 5 качели 90, 6 рандом у 180", min: 0, max: 6, step: 1, default: 0, onChange: function (v) { AIM.jmode = v; } });
-      M.addSlider({ id: "jspd", label: "Скорость вращения (градусов за тик)", min: 5, max: 180, step: 5, default: 45, onChange: function (v) { AIM.jspd = v; } });
+      M.addToggle({ id: "jitter", label: "Джитер: модель крутится рандомно, пока не стреляю", default: false, onChange: function (v) { AIM.jmode = v ? 4 : 0; } });
+      M.addSlider({ id: "jint", label: "Как часто менять угол (мс)", min: 30, max: 600, step: 10, default: 150, onChange: function (v) { AIM.jint = v; } });
 
       // ===== читерские названия модулей =====
 
@@ -285914,7 +282503,7 @@ void main(void) {
 
         aimpred: ["Predict", "Предикт"], aimkalman: ["Kalman Predictor", "Калман-предиктор"], aimkq: ["Kalman Agility", "Резкость Калмана"], aimpmul: ["Lead Strength", "Сила упреждения"],
 
-        aimlag: ["Latency Resolver", "Резолвер задержки"], aimstrict: ["Hit Chance Gate", "Гейт шанса попадания"], aimtol: ["Hit Chance Tolerance", "Допуск шанса попадания"],
+        aimlag: ["Latency Resolver", "Резолвер задержки"], aimstrk: ["Strafe Cut", "Урезание при стрейфе"], aimstrm: ["Strafe Min Lead", "Мин. предикт при стрейфе"], aimstrict: ["Hit Chance Gate", "Гейт шанса попадания"], aimtol: ["Hit Chance Tolerance", "Допуск шанса попадания"],
 
         aimauto: ["Triggerbot", "Триггербот"], aimfire: ["Trigger Range", "Дальность триггера"], autolag: ["Auto Resolver", "Авто-резолвер"],
 
@@ -285922,9 +282511,9 @@ void main(void) {
 
         autododge: ["Auto Strafe", "Авто-стрейф"], grflee: ["Nade Dodge", "Бег от гранат"], dgshow: ["Danger ESP", "ESP опасности"], aimprio: ["Target Selection", "Выбор цели"],
 
-        aimwall: ["Wallcheck Predict", "Предикт с проверкой стен"], aimstrafe: ["Strafe Resolver", "Резолвер стрейфа"], lnaim: ["Aim Tracer", "Трейсер аима"], lnmove: ["Path ESP", "ESP пути врага"],
+        aimwall: ["Wallcheck Predict", "Предикт с проверкой стен"], aimstrafe: ["Strafe Resolver", "Резолвер стрейфа"],
 
-        jmode: ["Anti-Aim Mode", "Режим антиаима"], jspd: ["Anti-Aim Speed", "Скорость антиаима"]
+        jitter: ["Jitter", "Джитер"], jint: ["Change Interval", "Как часто менять угол"]
 
       };
 
@@ -285938,15 +282527,13 @@ void main(void) {
 
         "Автосвитч оружия": ["Auto Swap", "Авто-свап"], "Авто-уворот": ["Auto Strafe", "Авто-стрейф"], "Опасные объекты (красные круги)": ["Danger ESP", "ESP опасности"],
 
-        "Аим: цель и точность": ["Targeting", "Выбор цели"], "Предикт: стены, вплотную, стрейф": ["Smart Predict", "Умный предикт"], "Линии аима": ["Aim Tracers", "Трейсеры аима"],
-
-        "Джитер (пока не стреляю)": ["Anti-Aim", "Антиаим"]
+        "Аим: цель и точность": ["Targeting", "Выбор цели"], "Предикт: стены, вплотную, стрейф": ["Smart Predict", "Умный предикт"], "Джитер (пока не стреляю)": ["Jitter", "Джитер"]
 
       };
 
       for (var nls in NLSEC) { if (SEC[nls]) { SEC[nls][0] = NLSEC[nls][0]; SEC[nls][1] = NLSEC[nls][1]; } }
 
-      TABS[0].en = "Rage"; TABS[0].ru = "Рейдж"; TABS[1].en = "Visuals"; TABS[1].ru = "Визуал"; TABS[2].en = "Defense"; TABS[2].ru = "Защита"; TABS[3].en = "Misc"; TABS[3].ru = "Прочее";
+      TABS[0].en = "Rage"; TABS[0].ru = "Рейдж"; TABS[1].en = "Visuals"; TABS[1].ru = "Визуал"; TABS[2].en = "Defense"; TABS[2].ru = "Защита"; TABS[3].en = "Menu"; TABS[3].ru = "Меню";
 
 
 
@@ -285970,20 +282557,13 @@ void main(void) {
         this.visibilityAngleRange = C.hqUFR(Math.PI, 5);
       }
       addHouseShadows(sS) {
-        if (C.yRkPV !== "etzwd") {
+        {var sC,sv;{
           sS.forEach((sH, sC2) => {
             var sv2 = new EJ(this.TOrUkn, sH, sC2);
             this.xdfCBf.addChild(sv2);
             this.collisionSystem.insert(sv2.collisionBody);
           });
-        } else {
-          var sC = M2[n2];
-          var sv = X[p2 + 1];
-          u = sC < N ? sC : I2;
-          m2 = sv < q2 ? sv : E2;
-          w2 = sC > h2 ? sC : o2;
-          s2 = sv > x2 ? sv : G2;
-        }
+        }}
       }
       update() {
         var sB;
@@ -286141,13 +282721,8 @@ void main(void) {
     }
     const Ei = {};
     Object.keys(Cu).forEach(function (sS, sB) {
-      if (C.Viulc === "OOWhr") {
+      {
         Ei[sS] = Cu[sS];
-      } else {
-        B.update(H);
-        if (!C.VItlxm) {
-          this.removeMinimapPlayer(v);
-        }
       }
     });
     class EU {
@@ -286246,7 +282821,7 @@ void main(void) {
         this.insertEntityIntoGrid(sS);
       }
       getEntityById(sS) {
-        if (C.lfLJP === "dhrCx") {
+        {
           return this.mglBiC.get(sS);
         }
         if (C.DOMParser) {
@@ -286513,13 +283088,11 @@ void main(void) {
       }
       update(sS) {
         this.bNkPNh.forEach(sC => {
-          if (C.NVxcI("qQDCs", "Omsal")) {
+          {
             sC.update(sS);
             if (sC.toBeDeleted) {
               this.removeParticle(sC);
             }
-          } else {
-            t(this);
           }
         });
         this.SKGqZA.forEach(sC => {
@@ -286589,22 +283162,11 @@ void main(void) {
         }
       }
       createStaticDecor(sS, sB, sH, sC) {
-        if (C.uqXPz === "SDsld") {
-          this.$globalEventBus.$emit("open-skin-shop");
-        } else {
+        {
           if (this.bNkPNh.getCount() < this.maxStaticParticlesCount) {
-            if (C.bUijw("ctELM", "ctELM")) {
+            {
               var sv = new sS(uK.getNewId(), this.TOrUkn, this.resources.entities.JsRwiq, sB, sH, sC);
               return this.bNkPNh.add(sv);
-            } else {
-              if (!this.weaponItem || !this.weaponItem.id) {
-                return;
-              }
-              const sd = this.$store.getters.getGoldenWeaponPreference(this.weaponItem.id);
-              this.$store.commit("changeGoldenWeaponPreference", {
-                weaponId: this.weaponItem.id,
-                preference: !sd
-              });
             }
           }
           return null;
@@ -286860,13 +283422,7 @@ void main(void) {
           {
             const sB = w1.getInstance(sS);
             if (sB && !sB.dontUseTransform) {
-              if (C.YlWtV("yyNtC", "yyNtC")) {
-                if (B % 2 == 0) {
-                  return H;
-                } else {
-                  return C.inverse(v);
-                }
-              }
+              ;
               {
                 const sC = this.worldTransform;
                 sS.context.setTransform(sC.a, sC.b, sC.c, sC.d, sC.tx * sS.resolution, sC.ty * sS.resolution);
@@ -287214,25 +283770,12 @@ void main(void) {
         return this;
       }
       tileAnimX(sS, sB) {
-        if (C.cOyrp === "MAcAq") {
-          var sC = N(I2);
-          if (C.ZUEeJ(m2, q2, E2, sC)) {
-            var sv = F2();
-            var sf = z2(y2);
-            var sV = C.PWAoO("mutation " + Y2.type, sv);
-            W2(D2, sV, J2);
-            i2.log("%c prev state", C.sOvwK, U2(O2));
-            a02.log(C.rsxXR, "color: #03A9F4; font-weight: bold", sf);
-            a12.log("%c next state", "color: #4CAF50; font-weight: bold", a22(sC));
-            a32(a4);
-          }
-          K2 = sC;
-        } else {
+        {var sC,sv,sf,sV;{
           if (this.lastModifiedTilemap) {
             this.lastModifiedTilemap.tileAnimX(sS, sB);
           }
           return this;
-        }
+        }}
       }
       tileAnimY(sS, sB) {
         if (this.lastModifiedTilemap) {
@@ -287338,7 +283881,7 @@ void main(void) {
         }
       }
       isModified(sS) {
-        if (C.TYwgj !== "gBxvz") {
+        {
           const sB = this.children;
           if (this.modificationMarker !== sB.length) {
             return true;
@@ -287349,8 +283892,6 @@ void main(void) {
             }
           }
           return false;
-        } else {
-          return t.error;
         }
       }
       clearModify() {
@@ -287469,7 +284010,7 @@ void main(void) {
         this.maxTextures = 0;
       }
       constructor(sS) {
-        if (C.lwcoa === C.lwcoa) {
+        {
           super(new Mn(`#version 100
 precision highp float;
 attribute vec2 aVertexPosition;
@@ -287578,24 +284119,12 @@ else `;
               sB.uniforms.uSamplerSize = sV;
             }
           })(this, this.maxTextures);
-        } else {
-          return t();
         }
       }
     }
     class w9 extends Pi {
       __init2() {
-        if (C.EdQrX !== "qHOVb") {
-          if (k === 0) {
-            return 0;
-          } else if (R === 1) {
-            return 1;
-          } else if ((P *= 2) < 1) {
-            return M2.pow(2, (n2 - 1) * 10) * -0.5 * X.sin((p2 - 1.1) * 5 * u.PI);
-          } else {
-            return N.pow(2, (I2 - 1) * -10) * 0.5 * m2.sin((q2 - 1.1) * 5 * E2.PI) + 1;
-          }
-        }
+        ;
         this.vertSize = 13;
       }
       __init3() {
@@ -287701,9 +284230,7 @@ else `;
       makeTextiles() {
         if (!(w22.TEXTILE_UNITS <= 1)) {
           for (let sH = 0; sH < w22.TEXTILE_UNITS; sH++) {
-            if (C.ccyBh !== "kyopj") {
-              return t(1.5, 1.5, [-0.5, 0]);
-            }
+            ;
             {
               if (this.textiles[sH]) {
                 continue;
@@ -288235,22 +284762,12 @@ else `;
         };
       }
       rotatePolygonByPivot(sS, sB, sH, sC) {
-        if (C.qnnTW("BzGuB", "gqYeK")) {
+        {
           sS.forEach(sv => {
             let sf = this.rotatePointByPivot(sv[0], sv[1], sB, sH, sC);
             sv[0] = sf.x;
             sv[1] = sf.y;
           });
-        } else {
-          return function (sf, sV) {
-            var sd = sf.reserve(5);
-            var sA = sf.buffer;
-            sA[sd++] = Q;
-            sA[sd++] = sV >>> 24;
-            sA[sd++] = sV >>> 16;
-            sA[sd++] = sV >>> 8;
-            sA[sd] = sV;
-          };
         }
       }
       populateMap(sS, sB, sH, sC) {
@@ -288263,26 +284780,7 @@ else `;
           let sR = sS.height * C.ePZpl(kd).metersPerTile / 2 * uS().pixelsPerMeter;
           for (var sv of sS.layers) {
             if (sv.name.includes("Terrain_")) {
-              if (C.YBoCL("kZFny", "kZFny")) {
-                if (!m2(q2.data.on) || !E2(w2.data.on)) {
-                  var sM = W2.data.on || {};
-                  var sn = D2.data.on || {};
-                  J2 = i2.elm;
-                  (function (sX) {
-                    if (sM(sX[sn])) {
-                      var sp = ar2 ? "change" : "input";
-                      sX[sp] = [].concat(sX[ak2], sX[sp] || []);
-                      delete sX[aR2];
-                    }
-                    if (af2(sX[aV2])) {
-                      sX.change = [].concat(sX[ad2], sX.change || []);
-                      delete sX[aA2];
-                    }
-                  })(sM);
-                  a7(sM, sn, a8, a9, aa2, at2.context);
-                  aQ2 = undefined;
-                }
-              } else {
+              {var sM,sn;{
                 var sf = sv.name.replace("Terrain_", "");
                 if ((sf = this.lowercaseFirstLetter(sf)) === "whiteLine") {
                   (sV = this.getLayerPolygons("WhiteLine", sS)).forEach(sM2 => {
@@ -288293,19 +284791,14 @@ else `;
                   var sV = this.getLayerPolygons(sv.name, sS);
                   try {
                     sV.forEach(sM2 => {
-                      if (C.ZHVaL("FgPap", "FgPap")) {
-                        for (var sX = 0; sX < B.parts.length; sX++) {
-                          H.parts[sX]();
-                        }
-                        delete C[v.id];
-                      } else {
+                      {var sX;{
                         this.rotatePolygonByPivot(sM2, sk, sR, sC);
-                      }
+                      }}
                     });
                     this.drawPolygons(sV, sB, sH, this[sf + C.OlqVF]);
                   } catch {}
                 }
-              }
+              }}
             }
           }
           var sd = this.tilemapParser.getLayerTiles(sS, C.zJSlx, "Buildings.tsx");
@@ -288515,12 +285008,7 @@ else `;
     });
     class wP extends PH {
       constructor(sS, sB, sH, sC, sv, sf, sV) {
-        if (C.lssHk !== "fgzqm") {
-          this.Dtylzr = Q.now();
-          if (this.YllwDe) {
-            this.YllwDe.send(C.PQfKV(S).Jcjwgi);
-          }
-        } else {
+        {
           super();
           this.TOrUkn = sS;
           this.id = sB;
@@ -288710,41 +285198,7 @@ else `;
     }
     class wn extends PH {
       constructor(sS, sB, sH, sC, sv, sf) {
-        if (C.bjxME !== "dejch") {
-          var sR = this;
-          if (!this._load) {
-            if (S !== undefined) {
-              this.createBitmap = B;
-            }
-            this._load = new H(function (sP, sM) {
-              var sX = sR.source;
-              sR.url = sX.src;
-              var sp = function () {
-                if (!sR.destroyed) {
-                  sX.onload = null;
-                  sX.onerror = null;
-                  sR.resize(sX.width, sX.height);
-                  sR._load = null;
-                  if (sR.createBitmap) {
-                    sP(sR.process());
-                  } else {
-                    sP(sR);
-                  }
-                }
-              };
-              if (sX.complete && sX.src) {
-                sp();
-              } else {
-                sX.onload = sp;
-                sX.onerror = function (su) {
-                  sM(su);
-                  sR.onError.emit(su);
-                };
-              }
-            });
-          }
-          return this._load;
-        } else {
+        {var sR;{
           super();
           this.TOrUkn = sS;
           this.id = sB;
@@ -288781,7 +285235,7 @@ else `;
           this.arrow.anchor.set(0.5);
           this.arrow.scale.set(0.9);
           this.addChild(this.arrow);
-        }
+        }}
       }
       update(sS, sB) {
         this.updateArrowRotation(sB);
@@ -288870,7 +285324,7 @@ else `;
     }
     class wu {
       constructor(sS, sB, sH, sC, sv) {
-        if (C.qTPjQ !== "wcgqV") {
+        {
           this.TOrUkn = sS;
           this.kdaoyT = sB;
           this.resources = sH;
@@ -288883,39 +285337,16 @@ else `;
           this.flagReturnIndicator = new wp(this.TOrUkn, 1, this.resources.entities.JsRwiq, 0, 0);
           this.staticUIContainer.addChild(this.flagReturnIndicator);
           this.updateFlagUi();
-        } else {
-          return H.all.number(C, v) && C.MjaDZ(f2, V);
         }
       }
       update(sS) {
         if (this.TOrUkn.vMXSVe % 5 == 0 && this.TOrUkn.jTRAiD.store.state.RxKHLd === "payload") {
           this.TOrUkn.ShDsLb.forEach(sH => {
-            if (C.lDLfM("wgpqZ", "VtlDX")) {
+            {var sf,sV,sd,sA,sr;{
               if (sH instanceof q22) {
                 this.updateFlagUiFromNetwork(sH.id, C.pWQSx(2, sH.x), sH.y * 2, sH.team);
               }
-            } else {
-              var sf = m2(q2.attribName, true);
-              var sV = sf.prefix;
-              var sd = sf.local;
-              if (sV === "xmlns") {
-                if (sd === "xml" && E2.attribValue !== w2) {
-                  h2(o2, `${"xml: prefix must be bound to " + s2}
-Actual: ${x2.attribValue}`);
-                } else if (sd === "xmlns" && G2.attribValue !== c2) {
-                  e2(T2, `${"xmlns: prefix must be bound to " + Z2}
-Actual: ${g2.attribValue}`);
-                } else {
-                  var sA = W2.tag;
-                  var sr = D2.tags[J2.tags.length - 1] || i2;
-                  if (sA.ns === sr.ns) {
-                    sA.ns = U2.create(sr.ns);
-                  }
-                  sA.ns[sd] = O2.attribValue;
-                }
-              }
-              z2.attribList.push([y2.attribName, Y2.attribValue]);
-            }
+            }}
           });
         }
         this.updateFlagUi(sS);
@@ -288923,7 +285354,7 @@ Actual: ${g2.attribValue}`);
       }
       updateFlagCarrierUi() {
         for (var sS = this.flagUiContainer.children, sB = 0; sB < sS.length; sB++) {
-          if (C.QGDAO("Orlur", C.lGwuh)) {
+          {
             var sH = sS[sB];
             if (C.xmZGd(sH, wn)) {
               var sC = this.TOrUkn.ShDsLb.get(sH.id);
@@ -288947,8 +285378,6 @@ Actual: ${g2.attribValue}`);
                 }
               }
             }
-          } else {
-            return !!S && (!("__initialize" in B) || !C.lzLis(this.name, H.prototype.name));
           }
         }
         this.flagReturnIndicator.visible = false;
@@ -289009,47 +285438,22 @@ Actual: ${g2.attribValue}`);
         }
       }
       createFlagReturnPoints() {
-        if (C.tyWol === "TvrIN") {
+        {
           var sS = [];
           var sB = this.TOrUkn.wiAHmd.getLayerPolygons(C.dWeFW);
           for (var sH of sB) {
-            if (C.WDbey !== "cDszo") {
+            {var sV,sd,sA,sr;{
               var sC = wv()([sH], 2);
               sS.push({
                 x: sC[0],
                 y: sC[1]
               });
-            } else {
-              var sV = 0;
-              var sd = P.toLowerCase();
-              var sA = M2[sd] || (n2[sd] = new X("([\\s\\S]*?)(</" + sd + "[^>]*>)", "i"));
-              var sr = p2.replace(sA, function (sk, sR, sP) {
-                sV = sP.length;
-                if (!sV(sd) && sd !== "noscript") {
-                  sR = sR.replace(/<!\--([\s\S]*?)-->/g, "$1").replace(/<!\[CDATA\[([\s\S]*?)]]>/g, "$1");
-                }
-                if (sd(sd, sR)) {
-                  sR = sR.slice(1);
-                }
-                if (sA.chars) {
-                  sr.chars(sR);
-                }
-                return "";
-              });
-              q2 += E2.length - sr.length;
-              w2 = sr;
-              h2(sd, o2 - sV, s2);
-            }
+            }}
           }
           if (this.TOrUkn.jTRAiD.store.state.RxKHLd === "footballCtf") {
             sS = sS.reverse();
           }
           return sS;
-        } else {
-          this.$globalEventBus.$on("verylow-graphics", () => {
-            this.isEnabledMinimap = false;
-            this.graphicsResolution = 70;
-          });
         }
       }
       onGameRestart() {
@@ -289186,16 +285590,11 @@ void main(void){
         return this._distance;
       }
       set distance(sS) {
-        if (C.HnvUJ === "WuBMi") {
+        {var sH;{
           this._distance = sS;
           this._updatePadding();
           this._updateShift();
-        } else {
-          var sH = H.attributes[C];
-          if (C.cMLUj(0, sH.buffer) === v) {
-            f2 += sH.size * V[sH.type] / 4;
-          }
-        }
+        }}
       }
       get rotation() {
         return this.angle / Ry;
@@ -289208,57 +285607,33 @@ void main(void){
         return this._tintFilter.uniforms.alpha;
       }
       set alpha(sS) {
-        if (C.QVciX !== "NWicy") {
-          return Q.listeners(S).length;
-        }
+        ;
         this._tintFilter.uniforms.alpha = sS;
       }
       get color() {
         return BT(this._tintFilter.uniforms.color);
       }
       set color(sS) {
-        if (C.zduQD === C.zduQD) {
+        {
           C.XErOk(BG, sS, this._tintFilter.uniforms.color);
-        } else {
-          this.list = this.list.filter(sH => sH.state !== 2);
         }
       }
       get blur() {
         return this._blurFilter.blur;
       }
       set blur(sS) {
-        if (C.PxGtV === "oFJSv") {
+        {var sH;{
           this._blurFilter.blur = sS;
           this._updatePadding();
-        } else {
-          if (!Q) {
-            return false;
-          }
-          var sH = this.$store.state.dailyChallengeStats["CompletedChallenge_" + S.id];
-          return !!sH && sH === true;
-        }
+        }}
       }
       get quality() {
         return this._blurFilter.quality;
       }
       set quality(sS) {
-        if (C.gwKDn === "rGzGY") {
-          var sH = v.keys(f2.attributeData);
-          sH.sort(function (sv, sf) {
-            if (sv > sf) {
-              return 1;
-            } else {
-              return -1;
-            }
-          });
-          for (var sC = 0; sC < sH.length; sC++) {
-            V.attributeData[sH[sC]].location = sC;
-            d.bindAttribLocation(A, sC, sH[sC]);
-          }
-          r.linkProgram(k);
-        } else {
+        {var sH,sC;{
           this._blurFilter.quality = sS;
-        }
+        }}
       }
     }
     class wI {
@@ -289471,18 +285846,12 @@ void main(void)
           return sV;
         };
         (function (sC, sv) {
-          if (C.vQbkK(C.QzdJn, "tIqch")) {
+          {
             let sf = function () {
               this.constructor = sC;
             };
             wh(sC, sv);
             sC.prototype = sv === null ? Object.create(sv) : (sf.prototype = sv.prototype, new sf());
-          } else {
-            try {
-              return B.self !== H.top;
-            } catch {
-              return true;
-            }
           }
         })(sH, sS);
         sH.prototype.apply = function (sC, sv, sf, sV) {
@@ -290022,11 +286391,8 @@ void main() {
           Math.pow(sd / 100, 3);
         });
         window.addEventListener("beforeunload", () => {
-          if (C.cPYrK("puYtA", "ABZVc")) {
+          {
             localStorage.setItem("dg_gameplay_time_ms", this.gameplayTimeMs.toString());
-          } else {
-            B.FupubX = H;
-            C("gamePlayerBody", v.FupubX);
           }
         });
         window.addEventListener("resize", this.resize.bind(this));
@@ -290120,35 +286486,7 @@ void main() {
         this.kdaoyT.view.hidden = false;
         this.WxbKlC = /* @__PURE__ */new Map();
         try {
-          if (C.hHqNQ("UEEna", "fQEVC")) {
-            this.TOrUkn = v;
-            this.kdaoyT = f2;
-            this.resources = V;
-            this.ShDsLb = d;
-            this.cIfAaP = A;
-            this.collisionSystem = new r.Collisions();
-            this.tvKipd = new k();
-            this.store = this.TOrUkn.jTRAiD.getStore();
-            this.UgOaFB = this.TOrUkn.UgOaFB;
-            this.uiHealth = 100;
-            this.uiArmor = 100;
-            this.uiInventorySlotIndex = undefined;
-            this.uiCurrentAmmo = 0;
-            this.uiMaxAmmo = 0;
-            this.uiGasmaskLeft = 0;
-            this.XJGfDx = 0;
-            this.ubwhHp = false;
-            this.wdCnnZ = false;
-            this.uiIsDowned = false;
-            this.killCountInThisGame = 0;
-            this.downCountInThisGame = 0;
-            this.uavTimer = 0;
-            this.uavActive = false;
-            this.brCircle = null;
-            this.brCircleData = null;
-            this.updatePerFrameCount = 2;
-            this.currentFollowedEntityData = null;
-          } else if (window.CrazyGames != null && this.UKjsAh == r1().GpEDfA) {
+          if (window.CrazyGames != null && this.UKjsAh == r1().GpEDfA) {
             window.CrazyGames.CrazySDK.getInstance().gameplayStart();
           }
         } catch (sC) {
@@ -290269,38 +286607,9 @@ void main() {
         this.gwCCpd.eZHdPU(sB.id);
       }
       QurCyE(sS) {
-        if (C.icEnr === "rndBK") {
+        {var sC,sv,sf;{
           this.gwCCpd.FKLVfs(sS.id, this.jTRAiD.store.state.egnOOc);
-        } else {
-          if (this.jTRAiD.store.state.IgXvXf) {
-            this.jTRAiD.commitChange("endGameTeamScores", H);
-          } else {
-            var sC = [];
-            var sv = 0;
-            var sf = null;
-            d[0].forEach((sV, sd) => {
-              var sA = this.WxbKlC.get(sV[0]);
-              if (sA) {
-                sC.push([sA.name, sV[1]]);
-              }
-              if (sV[0] === this.NRptyf) {
-                sv = sV[1];
-                sf = sd;
-              }
-            });
-            this.jTRAiD.commitChange("endGameFfaScores", {
-              ffaScores: sC,
-              ownScore: sv,
-              ownPlace: sf
-            });
-          }
-          this.jTRAiD.commitChange("endGamePlayerStats", v);
-          this.jTRAiD.commitChange("setBlackBars", true);
-          this.YAkHWm = f2(() => {
-            this.jTRAiD.commitChange("changeGameState", "gameover");
-            this.HcGuFB.ZkCcJs();
-          }, V().endGameSlowMotionTime);
-        }
+        }}
       }
       OdeSSD() {
         {
@@ -290454,9 +286763,7 @@ void main() {
         HU();
       }
       onVideoAdEnd() {
-        if (C.mAtku("eKjsm", "VRgyB")) {
-          this.onVideoAdComplete(this);
-        } else {
+        {
           rC.log("Ending video ad - unmuting sound");
           HO();
         }
@@ -290550,9 +286857,7 @@ void main() {
       }
       nYoGUV(sS) {
         sS.forEach(sB => {
-          if (C.xvjDe === "nAUZn") {
-            return new Q(S);
-          }
+          ;
           var sH = this.WxbKlC.get(sB[0]);
           if (sH) {
             if (sB[2] > (sH.deaths | 0)) sH.dt = performance.now();
@@ -290680,6 +286985,7 @@ void main() {
         }.bind(this));
         this.lZNHON.add(sA => {
           this.zacWmT(sA);
+          window.__bdHud();
         }, Pf.NORMAL);
         this.lZNHON.start();
         this.created = true;
@@ -291173,7 +287479,7 @@ void main() {
           this.$refs.kill_feed.addItem(sS, sB, sH, sC);
         },
         setServerPlayerCount(sS) {
-          this.serverPlayerCount = sS;
+          this.serverPlayerCount = sS; window.__bdPlayers = sS;
         },
         setKillCount(sS) {
           this.killCount = sS;
@@ -291386,9 +287692,7 @@ void main() {
           document.addEventListener("keyup", this.onKeyUp);
         },
         hide() {
-          if (C.ywpBD !== "eAHWa") {
-            return H(this, C, v, f2(0), V("0xffffffffffffffff"));
-          }
+          ;
           this.showingScreen = false;
           document.removeEventListener("keyup", this.onKeyUp);
         },
@@ -291415,16 +287719,11 @@ void main() {
         },
         onLockedItemClick() {},
         onKeyUp(sS) {
-          if (C.eiTIx === "YKNpc") {
+          {var sH;{
             if (C.TeYFQ === sS.key) {
               this.hide();
             }
-          } else {
-            for (var sH in B) {
-              H[sH] = C[sH];
-            }
-            return v;
-          }
+          }}
         }
       }
     };
@@ -291562,28 +287861,7 @@ void main() {
         },
         nativeOn: {
           click: function (sv) {
-            if (C.MLRNL("QjxSo", "xvWGb")) {
-              return p2("div", {
-                key: u
-              }, [N("div", {
-                staticClass: "party_player ui_rounded menu_element_hard_shadow"
-              }, [I2("div", {
-                staticClass: "row"
-              }, [m2("div", {
-                staticClass: "party_player_logo",
-                class: "party_player_logo_" + q2,
-                style: {
-                  background: E2.partyMemberColors[w2]
-                }
-              }), h2._v(" "), o2("div", [s2._v(x2._s(G2.name))])]), c2._v(" "), e2("ProgressBar", {
-                staticClass: "party_member_health_bar",
-                attrs: {
-                  progress: T2.healthValueToDisplayHealth(Z2.yuPXTa),
-                  backgroundBarColor: "rgba(100, 100, 100, 0.8)",
-                  frontBarColor: g2.partyMemberColors[l2]
-                }
-              })], 1)]);
-            } else {
+            {
               return sB.onEmotesSelectClick(0);
             }
           }
@@ -291877,7 +288155,7 @@ void main() {
           return C.uEoIX(sv, sf2);
         }
       };
-      if (C.Fckbc === "CYlVo") {
+      {var sf,sV,sd,sA,sr;{
         var sB = this;
         var sH = sB.$createElement;
         var sC = sB._self._c || sH;
@@ -292024,42 +288302,7 @@ void main() {
         } else {
           return sB._e();
         }
-      } else {
-        if (!z2.strict) {
-          y2.attribName = Y2.attribName[W2.looseCase]();
-        }
-        if (D2.attribList.indexOf(J2.attribName) !== -1 || i2.tag.attributes.hasOwnProperty(U2.attribName)) {
-          O2.attribName = a02.attribValue = "";
-        } else {
-          if (aq2.opt.xmlns) {
-            var sf = t5(t6.attribName, true);
-            var sV = sf.prefix;
-            var sd = sf.local;
-            if (sS.hEjnr === sV) {
-              if (sd === "xml" && t7.attribValue !== t8) {
-                t9(ta, "xml: prefix must be bound to " + tt + sS.GnFie + tQ.attribValue);
-              } else if (sd === "xmlns" && tS.attribValue !== tB) {
-                tH(tC, sS.OKihk("xmlns: prefix must be bound to " + tv, sS.GnFie) + tf.attribValue);
-              } else {
-                var sA = tX.tag;
-                var sr = tp.tags[sS.wRSUa(tu.tags.length, 1)] || tN;
-                if (sA.ns === sr.ns) {
-                  sA.ns = tI.create(sr.ns);
-                }
-                sA.ns[sd] = tm.attribValue;
-              }
-            }
-            tP.attribList.push([tM.attribName, tn.attribValue]);
-          } else {
-            aJ.tag.attributes[ai.attribName] = aU.attribValue;
-            sS.iDnTJ(aO, t0, "onattribute", {
-              name: t1.attribName,
-              value: t2.attribValue
-            });
-          }
-          t3.attribName = t4.attribValue = "";
-        }
-      }
+      }}
     };
     h5._withStripped = true;
     const h6 = {
@@ -292142,15 +288385,7 @@ void main() {
     t(57);
     const h7 = Sb(h6, h5, [], false, null, "1eefd38b", null).exports;
     var h8 = function () {
-      if (C.vfAKI === "Zffpc") {
-        if (C.ezdcE(Q, 32)) {
-          return 1;
-        } else if (S <= 65535) {
-          return 3;
-        } else {
-          return 5;
-        }
-      }
+      ;
       var sS = this;
       var sB = sS.$createElement;
       var sH = sS._self._c || sB;
@@ -292243,10 +288478,8 @@ void main() {
           this.$globalEventBus.$emit("open-chest-shop");
         },
         onPlayerSkinsClick() {
-          if (C.duFOQ === "YazEI") {
+          {
             this.$globalEventBus.$emit("open-skin-shop");
-          } else {
-            H.push([C.x + v.x, f2.y + V.y]);
           }
         },
         onEmotesClick() {
@@ -292634,7 +288867,7 @@ void main() {
         this.$globalEventBus.$on("show-username-form", this.showUsernameForm);
       },
       mounted() {
-        if (C.astPF(C.UCKCA, "zUfaA")) {
+        {
           window.androidLoginError = sS => {
             this.$loading(false);
             this.$loginHandler.onError(sS, this);
@@ -292648,10 +288881,6 @@ void main() {
           window.startIosLogin = sS => {
             this.startIosLogin(sS);
           };
-        } else if (this.selectedItem && this.selectedItem.type === t().HAT) {
-          return this.$store.state.FupubX.src;
-        } else {
-          return null;
         }
       },
       methods: {
@@ -292785,12 +289014,10 @@ void main() {
           }
         },
         startLogInFacebook() {
-          if (C.LIxYr === "IJimC") {
+          {
             this.$loading(true);
             var sS = (window.DG_GAMETYPE == 2 ? hS.gameServiceIpRoyaleDudes : hS.gameServiceIp) + "/auth/facebook?gameType=" + window.DG_GAMETYPE;
             this.startLogin(sS);
-          } else {
-            this.cb = t;
           }
         },
         startLogInTwitch() {
@@ -292866,33 +289093,7 @@ void main() {
     const hH = hB;
     t(5249);
     var hC = Sb(hH, hQ, [function () {
-      if (C.HLBdu("lmrSm", "lmrSm")) {
-        if (X === undefined) {
-          p2 = 1;
-        }
-        if (u === undefined) {
-          N = 0;
-        }
-        if (I2 === undefined) {
-          m2 = 0;
-        }
-        if (q2 === undefined) {
-          E2 = 1;
-        }
-        if (w2 === undefined) {
-          h2 = 0;
-        }
-        if (C.xWXWE(undefined, o2)) {
-          s2 = 0;
-        }
-        this.array = null;
-        this.a = x2;
-        this.b = G2;
-        this.c = c2;
-        this.d = e2;
-        this.tx = T2;
-        this.ty = Z2;
-      } else {
+      {
         var sS = this;
         var sB = sS.$createElement;
         var sH = sS._self._c || sB;
@@ -293194,43 +289395,8 @@ void main() {
           this.isShowing = true;
         },
         tryExit() {
-          if (C.wYDDg !== "foCfw") {
+          {
             this.isShowing = false;
-          } else {
-            let sB = this.jTRAiD.store.state.IgXvXf;
-            this.KgCPGf = sB ? [[], []] : [[]];
-            this.WxbKlC.forEach((sH, sC) => {
-              if (sH.team == 4) {
-                return;
-              }
-              let sv = {
-                username: sH.name,
-                xp: sH.xp ? sH.xp : 0,
-                kills: sH.kills ? sH.kills : 0,
-                deaths: sH.deaths ? sH.deaths : 0,
-                hat: sB.skinsMap.get(sH.NfGODw).fileName,
-                body: H.bodiesMap.get(sH.body).fileName
-              };
-              if (sB) {
-                if (sH.team === 1) {
-                  this.KgCPGf[0].push(sv);
-                } else {
-                  this.KgCPGf[1].push(sv);
-                }
-              } else {
-                this.KgCPGf[0].push(sv);
-              }
-            });
-            this.KgCPGf.forEach(sH => {
-              sH.sort((sC, sv) => sv.xp - sC.xp);
-            });
-            if (this.jMbnnD === 2) {
-              let sH = this.KgCPGf[0];
-              let sC = this.KgCPGf[1];
-              this.KgCPGf[0] = sC;
-              this.KgCPGf[1] = sH;
-            }
-            this.NffdZM.$emit("update-scoreboard", this.KgCPGf);
           }
         }
       }
@@ -293296,9 +289462,7 @@ void main() {
           },
           on: {
             click: function (sf) {
-              if (C.gBRHf !== "yscHU") {
-                Q(S + 1);
-              } else {
+              {
                 return sB.hide();
               }
             }
@@ -293335,10 +289499,8 @@ void main() {
           },
           on: {
             exit: function (sf) {
-              if (C.GhCzR === "ZafjA") {
+              {
                 return sB.hide();
-              } else {
-                return this.type === t.ELEMENT_ARRAY_BUFFER;
               }
             }
           }
@@ -293448,13 +289610,7 @@ void main() {
           this.showingScreen = true;
         },
         hide() {
-          if (C.IpTJl === "dmyEf") {
-            if (this.isInit) {
-              this.gl.__proto__.createTexture = this.realGLCreateTexture;
-              this.gl.__proto__.deleteTexture = this.realGLDeleteTexture;
-            }
-            this.isInit = false;
-          } else {
+          {
             this.showingScreen = false;
           }
         }
@@ -294429,9 +290585,7 @@ void main() {
       mounted() {
         var sS = this;
         this.$globalEventBus.$on("confirm-bp-purchase", function (sB) {
-          if (C.geNyB("DocvN", "DocvN")) {
-            S.brCircleTimeLeft = B.brCircleChangeDate - H.now();
-          } else {
+          {
             sS.selectedItem = sB;
             sS.show();
           }
@@ -294714,7 +290868,7 @@ void main() {
         },
         on: {
           change: function (sv) {
-            if (C.IqvNA("xLCBH", "IGobN")) {
+            {
               var sf = sB.isEnabledBulletTrails;
               var sV = sv.target;
               var sd = !!sV.checked;
@@ -294730,8 +290884,6 @@ void main() {
               } else {
                 sB.isEnabledBulletTrails = sd;
               }
-            } else {
-              return Q <= S;
             }
           }
         }
@@ -294755,15 +290907,7 @@ void main() {
         },
         on: {
           change: function (sv) {
-            if (C.RYSnr === "NhFdz") {
-              var sk = {
-                id: B[0],
-                x: H[1],
-                y: C[2],
-                ztjMJo: v[3]
-              };
-              this.TOrUkn.JsKJNK.XSGDxB(sk);
-            } else {
+            {var sk;{
               var sf = sB.isEnabledMinimap;
               var sV = sv.target;
               var sd = !!sV.checked;
@@ -294779,7 +290923,7 @@ void main() {
               } else {
                 sB.isEnabledMinimap = sd;
               }
-            }
+            }}
           }
         }
       })]), sB._v(" "), sC("div", {
@@ -294802,17 +290946,7 @@ void main() {
         },
         on: {
           change: function (sv) {
-            if (C.uKRPm("kqJhf", "kqJhf")) {
-              if (this instanceof V) {
-                var sk = X.apply(this, p2.concat(u.call(arguments)));
-                if (N(sk) === sk) {
-                  return sk;
-                } else {
-                  return this;
-                }
-              }
-              return R.apply(P, M2.concat(n2.call(arguments)));
-            } else {
+            {var sk;{
               var sf = sB.isEnabledHitmarkers;
               var sV = sv.target;
               var sd = !!sV.checked;
@@ -294828,7 +290962,7 @@ void main() {
               } else {
                 sB.isEnabledHitmarkers = sd;
               }
-            }
+            }}
           }
         }
       })]), sB._v(" "), sB._m(1), sB._v(" "), sC("div", {
@@ -294933,22 +291067,9 @@ void main() {
           this.$store.commit("musicVolume", this.musicVolume);
         },
         isPlayerNamesVisible() {
-          if (C.rWYBP !== "NSHHO") {
-            A();
-            var sH = r.$options[k];
-            var sC = R + " hook";
-            if (sH) {
-              for (var sv = 0, sf = sH.length; sv < sf; sv++) {
-                P(sH[sv], M2, null, n2, sC);
-              }
-            }
-            if (X._hasHookEvent) {
-              p2.$emit("hook:" + u);
-            }
-            N();
-          } else {
+          {var sH,sC,sv,sf;{
             this.$store.commit("isPlayerNamesVisible", this.isPlayerNamesVisible);
-          }
+          }}
         },
         isEnabledLookAhead() {
           this.$store.commit("isEnabledLookAhead", this.isEnabledLookAhead);
@@ -295087,7 +291208,7 @@ void main() {
       },
       created() {},
       mounted() {
-        if (C.RuTeD !== "AdWZi") {
+        {
           window.addEventListener("beforeunload", function () {
             var sV = {
               zPUxY: C.VEXTA
@@ -295115,14 +291236,7 @@ void main() {
           var sH;
           var sC = sB !== "crazygames";
           window.addEventListener("CookiebotOnConsentReady", sd => {
-            if (C.oVslU === "ekcSL") {
-              if (S[this._name]) {
-                this.ensureNonAliasedItems();
-                this.remove(B);
-                this.items.push(H);
-              }
-              return this;
-            }
+            ;
             this.initializeAds();
           }, false);
           window.addEventListener("CookiebotOnDialogInit", sd => {
@@ -295132,20 +291246,11 @@ void main() {
           }, false);
           if (sC) {
             this.loadCookieBot(() => {
-              if (C.DdauI !== "SGmNJ") {
+              {var sA;{
                 sH = setTimeout(() => {
                   this.initializeAds();
                 }, 2000);
-              } else {
-                var sA = this.WxbKlC.get(f2[0]);
-                if (sA) {
-                  V.push([sA.name, d[1]]);
-                }
-                if (A[0] === this.NRptyf) {
-                  r = k[1];
-                  R = P;
-                }
-              }
+              }}
             }, () => {
               rC.error("Cookiebot error");
               if (typeof Cookiebot !== "undefined") {
@@ -295159,33 +291264,18 @@ void main() {
           try {
             if (this.$store.state.customSdk !== "crazygames") {
               this.detectAdblock(sd => {
-                if (C.mBSNG("BrTzm", "BrTzm")) {
-                  this.showingFullscreenLoadingText = false;
-                } else if (sd === true) {
+                if (sd === true) {
                   this.onAdblockDetect();
                 }
               });
             }
           } catch {}
           setInterval(() => {
-            if (C.SrWuI !== "iSpAi") {
+            {
               this.adsCacheBuster = Math.random();
               if (this.$store.state.gameState != "playing" && this.$store.state.rISQED != "Stats" && this.$store.state.rISQED != "Profile" && this.$store.state.rISQED != "ChristmasEvent" && this.$store.state.rISQED != "BattlePass" && this.$store.state.eJgCLu) {
                 this.adsCacheBuster;
               }
-            } else {
-              return V("div", {
-                key: d,
-                staticClass: "time_range_button hover_scale_button menu_element_hard_shadow ui_rounded",
-                class: {
-                  blue: A.selectedTimeRange == "season" + (r + 3)
-                },
-                on: {
-                  click: function (sk) {
-                    X.selectTimeRange("season" + (p2 + 3));
-                  }
-                }
-              }, [P._v("Season " + M2._s(n2 + 3))]);
             }
           }, 500);
           this.$globalEventBus.$on("open-melee-shop", this.onMeleeShopOpen);
@@ -295220,8 +291310,6 @@ void main() {
           window.mobileSetLoading = sA => {
             this.$loading(sA);
           };
-        } else {
-          return t(5, 3);
         }
       },
       methods: {
@@ -295266,161 +291354,11 @@ void main() {
           st.textContent = '[id$="_300x250"],[id$="_728x90"],[id$="_970x250"],[id*="preroll"],.video_ad_background,iframe[id^="aip"],ins.adsbygoogle{display:none!important}';
           document.head.appendChild(st);
         },
-        initializeAdsOld() {
-          if (!this.isAdsInitialized) {
-            this.isAdsInitialized = true;
-            if (this.$store.state.customSdk === "crazygames") {
-              this.initCrazygamesAds();
-            } else {
-              this.initAdinplayAds(() => {
-                this.initAdsenseAds();
-              });
-            }
-          }
-        },
         isInIframe() {
           try {
             return window.self !== window.top;
           } catch {
             return true;
-          }
-        },
-        initCrazygamesAds() {
-          this.loadScript("https://sdk.crazygames.com/crazygames-sdk-v1.js", () => {
-            const sH = window.CrazyGames.CrazySDK.getInstance();
-            sH.init();
-            sH.addEventListener("bannerRendered", sv => {});
-            sH.addEventListener("bannerError", sv => {});
-            this.$globalEventBus.$on("refresh-banner-ads", () => {
-              if (!this.DG_MOBILE) {
-                try {
-                  sH.requestBanner([{
-                    containerId: this.multisizeRightBannerString,
-                    size: "300x250"
-                  }, {
-                    containerId: this.bottomBannerString,
-                    size: "728x90"
-                  }]);
-                } catch {}
-              }
-            });
-            if (this.$store.state.eJgCLu) {
-              this.$globalEventBus.$emit("refresh-banner-ads");
-            }
-            var sC = "midgame";
-            this.$store.commit("setShowManyVideoAds", true);
-            sH.addEventListener("adStarted", () => {
-              this.pOnKib(this);
-            });
-            sH.addEventListener("adFinished", () => {
-              this.onVideoAdComplete(this);
-              if (sC == "rewarded") {
-                this.onRewardAdGranted();
-              }
-            });
-            sH.addEventListener(C.mqfPJ, () => {
-              this.onVideoAdComplete(this);
-            });
-            this.$globalEventBus.$on("play-video-ad", () => {
-              if (C.JdwPt("FtoGY", "JwTNx")) {
-                return !this.isDestroyed;
-              }
-              if (this.$store.state.eJgCLu && C.JdwPt("true", localStorage.getItem("dg_toShowGifts"))) {
-                localStorage.setItem("dg_toShowGifts", "false");
-                try {
-                  sC = "midgame";
-                  sH.requestAd("midgame");
-                } catch {}
-              }
-            });
-            this.$globalEventBus.$on("show-reward-ad", () => {
-              try {
-                sC = "rewarded";
-                sH.requestAd("rewarded");
-              } catch {}
-            });
-          });
-        },
-        initAdsenseAds() {
-          this.$store.commit("setShowManyVideoAds", true);
-          this.$globalEventBus.$on("play-video-ad", sB => {
-            if (!this.$store.state.eJgCLu || localStorage.getItem("dg_toShowGifts") !== "true") {
-              return;
-            }
-            localStorage.setItem("dg_toShowGifts", "false");
-            let sH = "next";
-            if (sB) {
-              sH = sB;
-            }
-            try {
-              window.adBreak({
-                type: sH,
-                name: "bd_interstitial",
-                beforeAd: () => {
-                  this.pOnKib(this);
-                },
-                afterAd: () => {
-                  this.onVideoAdComplete(this);
-                },
-                adBreakDone: () => {
-                  this.onVideoAdComplete(this);
-                }
-              });
-            } catch {
-              this.onVideoAdComplete(this);
-            }
-          });
-          this.$globalEventBus.$on("show-reward-ad", () => {
-            try {
-              window.adBreak({
-                type: "reward",
-                name: "reward_main",
-                beforeAd: () => {
-                  this.$loading(true);
-                  this.pOnKib(this);
-                },
-                afterAd: () => {
-                  this.$loading(false);
-                  this.onVideoAdComplete(this);
-                },
-                beforeReward: sB => {
-                  sB();
-                },
-                adDismissed: () => {},
-                adViewed: () => {
-                  this.onRewardAdGranted();
-                },
-                adBreakDone: sB => {}
-              });
-            } catch {
-              this.onVideoAdComplete(this);
-            }
-          });
-        },
-        initAdinplayAds(sS) {
-          if (aiptag) {
-            var sB = this;
-            this.$store.commit("setShowManyVideoAds", true);
-            sB.$globalEventBus.$on("refresh-banner-ads", function () {
-              var sC = Date.now();
-              if (!(C.WDZUA(sC, sB.lastAdsRefreshDate) < 30000)) {
-                if (sB.DG_MOBILE) {
-                  sB.$store.commit("setShowManyVideoAds", true);
-                } else {
-                  aiptag.cmd.display.push(function () {
-                    aipDisplayTag.display(sB.multisizeRightBannerString);
-                  });
-                  aiptag.cmd.display.push(function () {
-                    aipDisplayTag.display(sB.bottomBannerString);
-                  });
-                }
-                sB.lastAdsRefreshDate = sC;
-              }
-            });
-            if (sB.$store.state.eJgCLu) {
-              sB.$globalEventBus.$emit("refresh-banner-ads");
-            }
-            sS();
           }
         },
         loadScript(sS, sB) {
@@ -295435,7 +291373,7 @@ void main() {
         loadCookieBot(sS, sB) {
           this.initializeAds();
           return;
-          if (C.wMbUR("uxjqG", "mwJEF")) {
+          {
             var sH = document.createElement("script");
             sH.type = "text/javascript";
             sH.id = "Cookiebot";
@@ -295449,8 +291387,6 @@ void main() {
             };
             sH.src = "https://consent.cookiebot.com/uc.js";
             document.getElementsByTagName("head")[0].appendChild(sH);
-          } else {
-            return this._readableState.flowing;
           }
         },
         pOnKib(sS) {
@@ -295558,10 +291494,8 @@ void main() {
           });
         },
         onGemsShopItemSelect(sS) {
-          if (C.uTItZ !== "jJIig") {
+          {
             this.$globalEventBus.$emit("confirm-real-currency-purchase", sS);
-          } else {
-            return H(C, v, f2, V);
           }
         },
         onServiceError(sS) {
@@ -295589,25 +291523,7 @@ void main() {
           });
         },
         onGenericNotification(sS, sB) {
-          if (C.rEqsw === "ZyfBa") {
-            var sv = this.transform._worldID;
-            if (this._transformID !== sv) {
-              this._transformID = sv;
-              var sf = this.transform.worldTransform;
-              var sV = sf.a;
-              var sd = sf.b;
-              var sA = sf.c;
-              var sr = sf.d;
-              var sk = sf.tx;
-              var sR = sf.ty;
-              for (var sP = this._geometry.points, sM = this.vertexData, sn = 0, sX = 0; sX < sP.length; sX += 2) {
-                var sp = sP[sX];
-                var su = sP[sX + 1];
-                sM[sn++] = sV * sp + sA * su + sk;
-                sM[sn++] = sr * su + sd * sp + sR;
-              }
-            }
-          } else {
+          {var sv,sf,sV,sd,sA,sr,sk,sR,sP,sM,sn,sX,sp,su;{
             this.$loading(false);
             this.$notify({
               group: "master",
@@ -295616,7 +291532,7 @@ void main() {
               text: sB,
               duration: 10000
             });
-          }
+          }}
         },
         onXsollaGetItemListError(sS) {
           var sB;
@@ -295637,9 +291553,7 @@ void main() {
           this.showingFullscreenLoadingText = false;
         },
         onShowFullscreenLoading(sS) {
-          if (C.PAPBt !== C.PAPBt) {
-            return this._roundPixels;
-          }
+          ;
           this.showingFullscreenBlackBars = true;
           if (sS) {
             setTimeout(sS, 550);
@@ -295656,9 +291570,7 @@ void main() {
           this.$store.commit("showingScrollBlockingView", this.scoreboardVisible);
         },
         onSettingsToggle() {
-          if (C.OdIvf("rDIVQ", "rDIVQ")) {
-            return t.onLoadoutClick(C.sWmfJ);
-          }
+          ;
           this.settingsVisible = !this.settingsVisible;
           this.$store.commit("showingScrollBlockingView", this.settingsVisible);
         },
@@ -295684,11 +291596,8 @@ void main() {
           this.$refs.emotes_shop_display.show();
         },
         onEmotesShopItemSelect(sS) {
-          if (C.cjqvU("nmaBG", "nmaBG")) {
+          {
             this.$globalEventBus.$emit("confirm-item-purchase", sS);
-          } else if (!S.slotScope) {
-            B.parent = H;
-            return true;
           }
         },
         onEmotesSelectOpen(sS) {
@@ -296051,14 +291960,9 @@ void main() {
       computed: {
         isShownInLeaderboardsComputed: {
           get() {
-            if (C.olxlp !== "yLkeI") {
-              var sB = Q.create(null);
-              return function (sH) {
-                return sB[sH] ||= sB(sH);
-              };
-            } else {
+            {var sB;{
               return this.$store.state.tgBwuM;
-            }
+            }}
           },
           set(sS) {
             this.$loading(true);
@@ -296184,38 +292088,10 @@ void main() {
           this.loadingStats = sS;
         },
         formattedPlayTime(sS) {
-          if (C.sMEXW(C.KApCY, "CBWVm")) {
-            var sv;
-            this.removeAllListeners();
-            this._internalStop();
-            if (this._gain) {
-              this._gain.disconnect();
-              this._gain = null;
-            }
-            if (this._media) {
-              this._media.context.events.off("refresh", this.refresh, this);
-              this._media.context.events.off("refreshPaused", this.refreshPaused, this);
-              this._media = null;
-            }
-            if ((sv = this._filters) !== null && sv !== undefined) {
-              sv.forEach(function (sf) {
-                return sf.disconnect();
-              });
-            }
-            this._filters = null;
-            this._end = null;
-            this._speed = 1;
-            this._volume = 1;
-            this._loop = false;
-            this._elapsed = 0;
-            this._duration = 0;
-            this._paused = false;
-            this._muted = false;
-            this._pausedReal = false;
-          } else {
+          {var sv;{
             var sH = Math.floor(sS / 60);
             return sH + "h " + (sS - C.xXGWy(60, sH)) + "m";
-          }
+          }}
         }
       }
     };
@@ -296241,40 +292117,7 @@ void main() {
         }, [sS._v(sS._s(sS.$store.state.username))])]), sS._v(" "), sS.$store.state.SvxEej ? sH("div", {
           staticClass: "stats_content"
         }, sS._l(sS.statsTimeIntervals, function (sC, sv) {
-          if (C.XqXem("ujOzJ", "ujOzJ")) {
-            if (!N) {
-              I2 = 0;
-            }
-            if (!m2) {
-              q2 = 0;
-            }
-            if (!E2) {
-              w2 = 0;
-            }
-            let sA = h2.width * o2().metersPerTile / 2 * s2().pixelsPerMeter;
-            let sr = x2.height * G2().metersPerTile / 2 * c2().pixelsPerMeter;
-            if (e2) {
-              T2.forEach(sk => {
-                var sR = this.tilesetParser.getClassNameFromTileId(sk.tileId);
-                let sP;
-                sP = (sR = sR.charAt(0).toLowerCase() + sR.substring(1)) == "railroadHole" ? this.rotatePointByPivot(sk.position[0] - 39, sk.position[1] - 133, sA, sr, sA) : this.rotatePointByPivot(sk.position[0], sk.position[1], sA, sr, sr);
-                var sM = this.resources.entities.JsRwiq.vvnkQF["entities/buildings/" + sR];
-                var sn = 0;
-                if (sk.angle == y2.PI * 0.5) {
-                  sn = 6;
-                }
-                if (sk.angle == Y2.PI) {
-                  sn = 4;
-                }
-                if (sk.angle == W2.PI * 1.5) {
-                  sn = 2;
-                }
-                this.mapTilesContainer.tile(sM, sP.x + D2, sP.y + J2, {
-                  rotate: sn
-                });
-              });
-            }
-          } else {
+          {
             return sH("div", {
               key: sC
             }, [sH("div", {
@@ -296523,7 +292366,7 @@ void main() {
       }),
       created() {
         rX[C.EeGEB + rX.currentSeason + C.GHnNT].forEach(sS => {
-          if (C.IqvNA("upuyD", "xliML")) {
+          {
             if (sS.item) {
               this.itemList.push(sS);
             } else if (sS.gems) {
@@ -296536,19 +292379,6 @@ void main() {
                 }
               });
             }
-          } else {
-            C = v.setPrototypeOf || {
-              __proto__: []
-            } instanceof f2 && function (sH, sC) {
-              sH.__proto__ = sC;
-            } || function (sH, sC) {
-              for (var sv in sC) {
-                if (sC.hasOwnProperty(sv)) {
-                  sH[sv] = sC[sv];
-                }
-              }
-            };
-            return V(d, A);
           }
         });
       },
@@ -296606,7 +292436,7 @@ void main() {
     }], false, null, "da5f866c", null);
     const or = oA.exports;
     var ok = function () {
-      if (C.WOgQG("QuMPu", "QuMPu")) {
+      {var sv,sf,sV;{
         var sS = this;
         var sB = sS.$createElement;
         var sH = sS._self._c || sB;
@@ -296682,230 +292512,7 @@ void main() {
             }
           });
         }
-      } else {
-        var sv = this;
-        var sf = sv.$createElement;
-        var sV = sv._self._c || sf;
-        return C.XcTlh(sV, "div", [this.$store.state.eJgCLu ? sV("div", {
-          directives: [{
-            name: "show",
-            rawName: "v-show",
-            value: this.isShowingAds && !this.DG_MOBILE,
-            expression: "this.isShowingAds && !this.DG_MOBILE"
-          }],
-          staticClass: "gift_right gifts menu_element_hard_shadow",
-          class: {
-            super_hide_gifts: !this.isShowingAds,
-            gift_right_side: this.isAdOnRightSide,
-            gift_right_gameover: this.$store.state.gameState === "gameover"
-          },
-          attrs: {
-            id: this.multisizeRightBannerString
-          }
-        }, [this.$store.state.LtXDTa ? C.uPeab(sV, "a", {
-          staticClass: "gameindex_anchor",
-          attrs: {
-            href: "https://gameindex.io",
-            target: "_blank"
-          }
-        }, [sV("img", {
-          staticClass: "blocker_message_container",
-          attrs: {
-            src: "/assets/sprites/ui/gameindex_logo.png"
-          }
-        })]) : sv._e(), sv._v(" "), this.$store.state.LtXDTa ? sV(C.MjhKO, {
-          staticClass: "blocker_message_container",
-          attrs: {
-            src: "/assets/sprites/ui/blocker_message.png"
-          }
-        }) : sv._e()]) : sv._e(), sv._v(" "), this.$store.state.eJgCLu ? sV(C.IEfHU, {
-          directives: [{
-            name: "show",
-            rawName: "v-show",
-            value: this.isShowingAds && this.isShowingBottomBannerAd && !this.DG_MOBILE,
-            expression: "this.isShowingAds && this.isShowingBottomBannerAd && !this.DG_MOBILE"
-          }],
-          staticClass: C.UHvLP,
-          class: {
-            super_hide_gifts: !this.isShowingAds
-          },
-          attrs: {
-            id: this.bottomBannerString
-          }
-        }) : sv._e(), sv._v(" "), sV("Scoreboard", {
-          directives: [{
-            name: C.LbDGG,
-            rawName: "v-show",
-            value: this.scoreboardVisible,
-            expression: C.SrfvI
-          }],
-          ref: "scoreboard"
-        }), sv._v(" "), sV("SettingsMenu", {
-          directives: [{
-            name: "show",
-            rawName: C.IWpud,
-            value: this.settingsVisible,
-            expression: "this.settingsVisible"
-          }],
-          ref: C.PdDaD
-        }), sv._v(" "), sV("LoadoutDisplay"), sv._v(" "), C.PjvZw(sV, "WeaponStatsDisplay"), sv._v(" "), sV("ItemShopDisplay", {
-          ref: "skin_shop_display",
-          attrs: {
-            inventoryItemList: sv.$store.state.KaCQGf,
-            buttonText: "Buy",
-            showVirtualWallet: true,
-            backgroundSrc: sv.$store.state.FupubX.src
-          },
-          on: {
-            itemSelect: sv.onSkinShopItemSelect
-          }
-        }), sv._v(" "), sV("ChestShopDisplay", {
-          ref: "chest_shop_display",
-          attrs: {
-            inventoryItemList: sv.itemList.lootChests,
-            buttonText: "Buy",
-            title: C.TjfCZ,
-            showVirtualWallet: true
-          },
-          on: {
-            itemSelect: sv.onChestShopItemSelect
-          }
-        }), sv._v(" "), sV("ItemShopDisplay", {
-          ref: "skin_select_display",
-          attrs: {
-            inventoryItemList: sv.$store.state.olkQOm,
-            buttonText: "Select",
-            showPrice: false,
-            backgroundSrc: sv.$store.state.FupubX.src
-          },
-          on: {
-            itemSelect: sv.onSkinSelectItemSelect
-          }
-        }), sv._v(" "), sV("ItemShopDisplay", {
-          ref: "body_select_display",
-          attrs: {
-            inventoryItemList: sv.$store.state.ncTsCJ,
-            showPrice: false,
-            title: "Bodies",
-            buttonText: "Select"
-          },
-          on: {
-            itemSelect: sv.onBodySelectItemSelect
-          }
-        }), sv._v(" "), sV("ItemShopDisplay", {
-          ref: "handskin_select_display",
-          attrs: {
-            inventoryItemList: sv.$store.state.MwPAmg,
-            showPrice: false,
-            title: "Hands",
-            buttonText: C.nyNhK
-          },
-          on: {
-            itemSelect: sv.onHandSkinSelectItemSelect
-          }
-        }), sv._v(" "), C.tfnle(sV, C.CEjqX, {
-          ref: "emotes_shop_display",
-          attrs: {
-            inventoryItemList: sv.$store.state.hdloKG,
-            imageZoom: 0.8,
-            title: "Emotes",
-            showVirtualWallet: true,
-            buttonText: "Buy"
-          },
-          on: {
-            itemSelect: sv.onEmotesShopItemSelect
-          }
-        }), sv._v(" "), sV(C.CEjqX, {
-          ref: "emotes_select_display",
-          attrs: {
-            inventoryItemList: sv.$store.state.Gscwud,
-            showPrice: false,
-            imageZoom: 0.8,
-            title: C.EmXeM,
-            buttonText: "Select"
-          },
-          on: {
-            itemSelect: sv.onEmotesSelectItemSelect
-          }
-        }), sv._v(" "), sV("ItemShopDisplay", {
-          ref: C.tKcWi,
-          attrs: {
-            showVirtualWallet: true,
-            inventoryItemList: sv.$store.state.jutYqH,
-            imageZoom: 0.8,
-            title: "Melee",
-            buttonText: "Buy"
-          },
-          on: {
-            itemSelect: sv.onMeleeShopItemSelect
-          }
-        }), sv._v(" "), sV("BattlePassPurchaseConfirmDisplay"), sv._v(" "), C.EurQD(sV, "ItemShopDisplay", {
-          ref: "gems_shop_display",
-          attrs: {
-            showVirtualWallet: true,
-            inventoryItemList: sv.virtualCurrencyItemsList,
-            imageZoom: 0.8,
-            infoText: "Buying Gems will remove ads in the game! Also you will be able to use emoji in your nickname!",
-            title: "Gems",
-            buttonText: "Buy"
-          },
-          on: {
-            itemSelect: sv.onGemsShopItemSelect
-          }
-        }), sv._v(" "), sV("ItemPurchaseConfirmDisplay", {
-          ref: "item_purchase_confirm_display"
-        }), sv._v(" "), C.GVwes(sV, "ChestPurchaseConfirmDisplay", {
-          ref: "chest_purchase_confirm_display"
-        }), sv._v(" "), sV("RealCurrencyItemsPurchaseDisplay", {
-          ref: C.HyezE
-        }), sv._v(" "), C.RAQQQ(sV, "transition", {
-          attrs: {
-            name: "fast_fade"
-          }
-        }, [sV(C.LDHkG, {
-          ref: "new_item_unlocked_display"
-        })], 1), sv._v(" "), sV(C.zxvaX, {
-          attrs: {
-            name: "fast_fade"
-          }
-        }, [sV("NewChestUnlockedDisplay")], 1), sv._v(" "), sV("Login"), sv._v(" "), sV("transition", {
-          ref: "black_bars_transition",
-          attrs: {
-            name: "loading_black_bar_top_transition"
-          },
-          on: {
-            "after-enter": sv.afterEnterBlackBars,
-            leave: sv.onLeaveBlackBars
-          }
-        }, [sv.showingFullscreenBlackBars ? C.SkwPC(sV, "div", {
-          staticClass: "loading_black_bar black_bar_top"
-        }) : sv._e()]), sv._v(" "), sV("transition", {
-          attrs: {
-            name: "loading_black_bar_bottom_transition"
-          }
-        }, [sv.showingFullscreenBlackBars ? C.jEOpl(sV, "div", {
-          staticClass: "loading_black_bar black_bar_bottom"
-        }) : sv._e()]), sv._v(" "), sV("transition", {
-          attrs: {
-            name: "fast_fade"
-          }
-        }, [sv.showingFullscreenLoadingText ? sV("div", {
-          staticClass: "loading_screen"
-        }, [C.qbMCZ(sV, "div", {
-          staticClass: "loading_screen_text"
-        }, [sv._v(C.BVvtq)])]) : sv._e()]), sv._v(" "), sV(C.zxvaX, {
-          attrs: {
-            name: "fast_fade"
-          }
-        }, [sv.showingVideoAd ? sV(C.IEfHU, {
-          staticClass: C.QWdvJ
-        }) : sv._e()]), sv._v(" "), sV("div", {
-          ref: "preroll",
-          attrs: {
-            id: C.NHAeV
-          }
-        })], 1);
-      }
+      }}
     };
     ok._withStripped = true;
     const oR = {
@@ -297021,19 +292628,10 @@ void main() {
           this.$globalEventBus.$emit(C.DZQPk, sS);
         },
         isAprilFoolsDay() {
-          if (C.YOSoE !== "gLznQ") {
-            var sH = this.buffer;
-            var sC = this.offset;
-            B = null;
-            if (C.KPjwd(false, H) && sC === 0 && sH.length === 8 && C(sH)) {
-              return sH;
-            } else {
-              return v(sH, sC);
-            }
-          } else {
+          {var sH,sC;{
             const sH2 = /* @__PURE__ */new Date();
             return sH2.getMonth() === 3 && C.AnskD(1, sH2.getDate());
-          }
+          }}
         }
       }
     };
@@ -297338,10 +292936,7 @@ void main() {
         staticClass: C.kFuvn,
         on: {
           click: function (sC) {
-            if (C.qBjWH !== "rvgvu") {
-              Q.writable = true;
-              S.emit("drain");
-            } else {
+            {
               return sS.pressedBack();
             }
           }
@@ -297500,20 +293095,14 @@ void main() {
         staticClass: "version"
       }, [sS._v("[v1.10.0] - 2023-07-23")]), sS._v(" "), sH("ul", [sH("li", [sS._v("Season 10 released!")]), sS._v(" "), sH("li", [sS._v("Added new cosmetics")]), sS._v(" "), sH("li", [sS._v("Added new emotes")]), sS._v(" "), sH("li", [sS._v("Added new weapon - Shuriken")]), sS._v(" "), sH("li", [sS._v("Added a new gamemode - Football CTF")]), sS._v(" "), sH("li", [sS._v("Added a new gamemode - Delta TDM")]), sS._v(" "), sH("li", [sS._v("Reworked Mines - they now ignore bullets and must be destroyed by melee weapons")]), sS._v(" "), sH("li", [sS._v("Added new perk - Berserker")]), sS._v(" "), sH("li", [sS._v("Reworked Repair gun - now you can repair all kinds of structures with it")]), sS._v(" "), sH("li", [sS._v("Payload timer now only ticks down if no friendly players are pushing the cart")]), sS._v(" "), sH("li", [sS._v("Control Points now ticks score for the team which owns Majority of points")]), sS._v(" "), sH("li", [sS._v("BattleCorp engineers added additional armor to jeeps to prevent effective missile strikes")]), sS._v(" "), sH("li", [sS._v("Jeeps now don't kill players if destroyed by rockets")]), sS._v(" "), sH("li", [sS._v("Extended magazines don't apply to pump and sawed shotguns")]), sS._v(" "), sH("li"), sS._v(" "), sH("li", [sS._v("Nerfed 75 Auto slightly")]), sS._v(" "), sH("li", [sS._v("Buff C4 slightly")]), sS._v(" "), sH("li", [sS._v("Nerfed car damage to players slightly")]), sS._v(" "), sH("li", [sS._v("Increased Famas damage falloff")]), sS._v(" "), sH("li", [sS._v("Nerf auto shotgun")]), sS._v(" "), sH("li", [sS._v("Increase crossbow accuracy, make single action, reduce knockback, reduce fire rate")]), sS._v(" "), sH("li", [sS._v("Reduce Deagle falloff")]), sS._v(" "), sH("li", [sS._v("Increase Pirate pistol accuracy")]), sS._v(" "), sH("li", [sS._v("Rework Piercing Sniper - second shot now deals double damage")]), sS._v(" "), sH("li", [sS._v("SCAR decreased accuracy, increase damage and reduce bullet speed")]), sS._v(" "), sH("li", [sS._v("Increased Falcon bullet speed")]), sS._v(" "), sH("li", [sS._v("Lowered HealthPack range")]), sS._v(" "), sH("li"), sS._v(" "), sH("li", [sS._v("Fixed Trophy system inconsistency when it would explode after 2 interceptions instead of 3")]), sS._v(" "), sH("li", [sS._v("Trophy system removed after each match in 1v1")])])]);
     }, function () {
-      if (C.LHxHo("AixmP", C.zmWFX)) {
-        var sv = A.extraData[r][k];
-        var sf = R(P, M2, sv, n2({
-          appId: X
-        }, p2));
-        u = `${N}${sf}`;
-      } else {
+      {var sv,sf;{
         var sS = this;
         var sB = sS.$createElement;
         var sH = sS._self._c || sB;
         return sH("section", [C.UPyDr(sH, "div", {
           staticClass: "version"
         }, [sS._v("[v1.9.3] - 2023-03-28")]), sS._v(" "), sH("ul", [sH("li", [sS._v("Fixed a bug where game server would sometimes crash when selecting Rocket Mayhem gamemode")])])]);
-      }
+      }}
     }, function () {
       var sS = this;
       var sB = sS.$createElement;
@@ -297529,15 +293118,13 @@ void main() {
         staticClass: "version"
       }, [sS._v("[v1.9.1] - 2023-03-17")]), sS._v(" "), sH("ul", [sH("li", [sS._v("Fixed Piercing Sniper bullets going through objects sometimes or not colliding with objects sometimes")]), sS._v(" "), sH("li", [sS._v(C.FIujq)])])]);
     }, function () {
-      if (C.iQgvY !== "hEWaS") {
+      {
         var sS = this;
         var sB = sS.$createElement;
         var sH = sS._self._c || sB;
         return sH("section", [sH(C.IEfHU, {
           staticClass: C.hVpXO
         }, [sS._v("[v1.9.0] - 2023-03-15")]), sS._v(" "), sH("ul", [sH("li", [sS._v("Season 9 released!")]), sS._v(" "), C.MfuKb(sH, "li", [sS._v("Added DAILY CHALLENGES")]), sS._v(" "), sH("li", [sS._v("Added new cosmetics")]), sS._v(" "), sH("li", [sS._v(C.JYnwf)]), sS._v(" "), sH("li", [sS._v("Added new weapon - Piercing Sniper")]), sS._v(" "), sH("li", [sS._v("Added a new map - Campsite")]), sS._v(" "), sH("li", [sS._v("Added a new gamemode - Rocket Mayhem")]), sS._v(" "), sH("li"), sS._v(" "), sH("li", [sS._v("Slight nerf P50 damage and accuracy")]), sS._v(" "), sH("li", [sS._v("Slight nerf AK47 damage")]), sS._v(" "), sH("li", [sS._v("Slight nerf MP5 damage")]), sS._v(" "), sH("li", [sS._v("Slight nerf M4 damage")])])]);
-      } else {
-        this.$globalEventBus.$on("open-loadout", this.show);
       }
     }, function () {
       var sS = this;
@@ -297575,11 +293162,7 @@ void main() {
         staticClass: "version"
       }, [sS._v("[v1.8.0] - 2022-08-31")]), sS._v(" "), C.tPTYf(sH, "ul", [C.XJzdh(sH, "li", [sS._v("Season 8 released!")]), sS._v(" "), sH("li", [sS._v("Added new cosmetics")]), sS._v(" "), sH("li", [sS._v("Added new emotes")]), sS._v(" "), sH("li", [sS._v("Added new melee weapon skins")]), sS._v(" "), sH("li", [sS._v("Added new weapon - Ballistic Shield")]), sS._v(" "), sH("li", [sS._v(C.PZXLQ)]), sS._v(" "), sH("li"), sS._v(" "), sH("li", [sS._v("***TRANSMISSION DECODED***")]), sS._v(" "), sH("li", [sS._v("***TRANSMISSION START***")]), sS._v(" "), sH("li", [sS._v("Due to weather control experimentation THE ISLANDS have experienced a sewere weather event")]), sS._v(" "), sH("li", [sS._v("Water has frozen over the whole territory")]), sS._v(" "), sH("li", [sS._v("Thus we conclude that our chem-trail experiment was a success")]), sS._v(" "), sH("li", [sS._v("*REDACT* Even though this outcome is not what we expected")]), sS._v(" "), sH("li", [sS._v(C.wAnsf)]), sS._v(" "), sH("li"), sS._v(" "), sH("li", [sS._v("Payload now rolls backwards if not touched by the advancing team for some time")]), sS._v(" "), sH("li", [sS._v("Fixed roofs of destroyed buildings not disappearing")]), sS._v(" "), sH("li", [sS._v("Flintlock pistol now has server-interpolated bullets")]), sS._v(" "), sH("li", [sS._v("Flintlock pistol bullets can now kill after owner death")]), sS._v(" "), sH("li", [sS._v(C.EBwFo)]), sS._v(" "), sH("li", [sS._v("Added a westlands map variation - with vehicles")]), sS._v(" "), sH("li", [sS._v("Fixed Jeep and Atv not getting damage from grenades")]), sS._v(" "), sH("li", [sS._v("Added a Colored Bullets accessibility feature in the settings")]), sS._v(" "), sH("li", [sS._v(C.qQyzN)]), sS._v(" "), sH("li"), sS._v(" "), sH("li", [sS._v("Nerfed M249 accuracy, damage")]), sS._v(" "), sH("li", [sS._v("Nerfed Sawed Shotgun range and damage")]), sS._v(" "), sH("li", [sS._v(C.Vupwa)]), sS._v(" "), sH("li", [sS._v(C.PQPGB)]), sS._v(" "), C.twItS(sH, "li", [sS._v("Boosted FAL damage and lowered bullet speed")]), sS._v(" "), C.VEIds(sH, "li", [sS._v("Rebalanced M1")]), sS._v(" "), sH("li", [sS._v(C.dWUlP)]), sS._v(" "), sH("li", [sS._v("Boosted Revolver damage and increased reload time")]), sS._v(" "), sH("li", [sS._v("Nerfed Under Pressure and Sprinter perks")]), sS._v(" "), sH("li", [sS._v("Nerfed Express Ammo and Kevlar perks")]), sS._v(" "), sH("li")])]);
     }, function () {
-      if (C.MCjNY("xqvfz", C.xxrMS)) {
-        if (this.handlers[Q]) {
-          this.handlers[S] = null;
-        }
-      } else {
+      {
         var sS = this;
         var sB = sS.$createElement;
         var sH = sS._self._c || sB;
@@ -297686,28 +293269,14 @@ void main() {
         staticClass: "version"
       }, [sS._v("[v1.4.7] - 2021-11-03")]), sS._v(" "), sH("ul", [sH("li", [sS._v("Fixed RoyaleDudes BattleDrops and Loadouts")]), sS._v(" "), sH("li", [sS._v("Added a kill feed to RoyaleDudes")])])]);
     }, function () {
-      if (C.OsoOj !== C.aujZR) {
+      {var sf;{
         var sB = this;
         var sH = sB.$createElement;
         var sC = sB._self._c || sH;
         return sC(C.mWFYx, [sC("div", {
           staticClass: "version"
         }, [sB._v("[v1.4.6] - 2021-10-30")]), sB._v(" "), sC("ul", [sC("li", [sB._v("Fixed RoyaleDudes login")])])]);
-      } else {
-        var sf = S((B.TERM_PROGRAM_VERSION || "").split(".")[0], 10);
-        switch (H.TERM_PROGRAM) {
-          case "iTerm.app":
-            if (sf >= 3) {
-              return 3;
-            } else {
-              return 2;
-            }
-          case "Hyper":
-            return 3;
-          case "Apple_Terminal":
-            return 2;
-        }
-      }
+      }}
     }, function () {
       var sS = this;
       var sB = sS.$createElement;
@@ -297898,17 +293467,14 @@ void main() {
         staticClass: "version"
       }, [sS._v("[v1.0.4] - 2020-11-21")]), sS._v(" "), sH("ul", [sH("li", [sS._v("Added settings option to disable minimized minimap")]), sS._v(" "), sH("li", [sS._v(C.fSLCL)]), sS._v(" "), sH("li", [sS._v(C.ckbso)]), sS._v(" "), C.dxApC(sH, "li", [sS._v("Disabled voting for the same map and gamemode as just played")]), sS._v(" "), sH("li", [sS._v("Added Quick Switch button (Q by default) that switches between your primary and secondary weapons")]), sS._v(" "), sH("li", [sS._v(C.IxoRQ)]), sS._v(" "), sH("li", [sS._v("Fixed audio disappearing after a game for some users")]), sS._v(" "), sH("li", [sS._v("Fixed some small bugs")])])]);
     }, function () {
-      if (C.OkFgl !== C.zNhCt) {
+      {var sf;{
         var sB = this;
         var sH = sB.$createElement;
         var sC = sB._self._c || sH;
         return sC("section", [sC("div", {
           staticClass: C.hVpXO
         }, [sB._v(C.eNseq)]), sB._v(" "), sC("ul", [sC("li", [sB._v("Added a party system to play with friends in the same game")]), sB._v(" "), sC("li", [sB._v("Buffed some weaker pistols")]), sB._v(" "), sC("li", [sB._v("Slightly buffed heavy sniper")]), sB._v(" "), sC("li", [sB._v("Buffed healthpack")]), sB._v(" "), C.gqYxb(sC, "li", [sB._v(C.iWRLf)])])]);
-      } else {
-        var sf = S.start + B;
-        this.indicesUint16[sf] = this.indicesUint16[sf] - H.attribStart;
-      }
+      }}
     }, function () {
       var sS = this;
       var sB = sS.$createElement;
@@ -298062,10 +293628,8 @@ void main() {
       return !!this._rawModule.namespaced;
     };
     oj.prototype.addChild = function (sS, sB) {
-      if (C.hXxmt(C.QxmPJ, "qbPyF")) {
+      {
         this._children[sS] = sB;
-      } else {
-        this.onError(t);
       }
     };
     oj.prototype.removeChild = function (sS) {
@@ -298189,7 +293753,7 @@ void main() {
         return sV.call(sf, sk, sR);
       };
       this.commit = function (sk, sR, sP) {
-        if (C.eiouF("kjDxd", C.IgnEk)) {
+        {
           return sd.call(sf, sk, sR, sP);
         }
         (X = p2({}, u))._normalized = true;
@@ -298212,9 +293776,7 @@ void main() {
       });
       if (sS.devtools !== undefined ? sS.devtools : oK.config.devtools) {
         (function (sk) {
-          if (C.MZqlH("UlnUV", "FwvNp")) {
-            return new t();
-          }
+          ;
           if (ol) {
             sk._devtoolHook = ol;
             ol.emit("vuex:init", sk);
@@ -298288,7 +293850,7 @@ void main() {
           return sP(sV);
         })) : sA[0](sV);
         return new Promise(function (sP, sM) {
-          if (C.EVlgc("rQkWF", "XHpzu")) {
+          {
             sr.then(function (sX) {
               try {
                 sC._actionSubscribers.filter(function (su) {
@@ -298308,8 +293870,6 @@ void main() {
               } catch {}
               sM(sX);
             });
-          } else {
-            return t.selectMenu("Stats");
           }
         });
       }
@@ -298325,29 +293885,17 @@ void main() {
     oF.prototype.watch = function (sS, sB, sH) {
       var sC = this;
       return this._watcherVM.$watch(function () {
-        if (C.thFUI === "AIvEO") {
+        {
           return C.SkwPC(sS, sC.state, sC.getters);
-        } else if (S === undefined) {
-          return B;
-        } else {
-          return H;
         }
       }, sB, sH);
     };
     oF.prototype.replaceState = function (sS) {
-      if (C.qIQBL !== "qDEnJ") {
+      {
         var sB = this;
         this._withCommit(function () {
           sB._vm._data.$$state = sS;
         });
-      } else {
-        t.requestBanner([{
-          containerId: this.multisizeRightBannerString,
-          size: "300x250"
-        }, {
-          containerId: this.bottomBannerString,
-          size: "728x90"
-        }]);
       }
     };
     oF.prototype.registerModule = function (sS, sB, sH = {}) {
@@ -298443,7 +293991,7 @@ void main() {
     var oW = CV(function (sS, sB) {
       var sH = {};
       Cf(sB).forEach(function (sC) {
-        if (C.phltI === "eUXfN") {
+        {var sd;{
           var sv = sC.key;
           var sf = sC.val;
           sf = sS + sf;
@@ -298453,15 +294001,7 @@ void main() {
             }
           };
           sH[sv].vuex = true;
-        } else {
-          var sd = Q.allWeaponsMap.get(this.lmIFmF).fileName;
-          if (this.nBrUuF && !this.VozEqb || this.fBSHab && !this.VozEqb) {
-            sd = "Hands";
-          }
-          if (!(this.wVGsLE instanceof S[sd]) || this.wVGsLE.rarity !== this.YahFmj) {
-            this.KGENWc(sd);
-          }
-        }
+        }}
       });
       return sH;
     });
@@ -299144,9 +294684,7 @@ void main() {
         },
         setGamemode: (sS, sB) => sS.RxKHLd = sB,
         personalStats: (sS, sB) => {
-          if (C.SvqGA("vijFc", C.UnheZ)) {
-            return !Q[S];
-          }
+          ;
           sS.SvxEej = sB;
           sS.ALcHzb = sB.totalXp;
           sS.eLglOL = sB[C.GIHkO("season", rX.currentSeason) + "Xp"];
@@ -299248,9 +294786,7 @@ void main() {
           if (sH !== -1) {
             var sC = sS.keyBindings[sH];
           } else {
-            if (C.awlMl === "wAHIY") {
-              return t;
-            }
+            ;
             sH = s0.findIndex(sV => sV.type === sB.type);
             var sv = s0.find(sV => sV.type === sB.type);
             sS.keyBindings.splice(sH, 0, sv);
@@ -299447,9 +294983,7 @@ void main() {
         }
       }
       logOut(sS) {
-        if (C.uTVHg !== "DTXzy") {
-          delete this._children[t];
-        } else {
+        {
           rs()({
             method: C.uSIRw,
             url: C.OmdiJ(window.DG_GAMETYPE == 2 ? os.gameServiceIpRoyaleDudes : os.gameServiceIp, C.VTvWM),
@@ -299475,7 +295009,7 @@ void main() {
         }
       }
       onSuccessLogin(sS) {
-        if (C.rkpCR === "PHxYn") {
+        {
           this.$store.commit("isLoadingLogin", false);
           sS.$notify({
             group: "master",
@@ -299484,13 +295018,6 @@ void main() {
             text: "Logged in as " + this.$store.state.username,
             duration: 3000
           });
-        } else {
-          this.color = 16777215;
-          this.alpha = 1;
-          this.texture = t.WHITE;
-          this.matrix = null;
-          this.visible = false;
-          this.reset();
         }
       }
       onError(sS, sB) {
